@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T01:46:46.792702+00:00",
+  "generated_at": "2026-11-29T11:13:07.748969+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23336,
-  "article_total": 14042674,
+  "journal_total": 23337,
+  "article_total": 14049315,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23336
+      "value": 23337
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14042674,
+      "value": 14049315,
       "detail": "Global DOAJ article total"
     },
     {
@@ -867,7 +867,7 @@
       "items": [
         {
           "name": "No",
-          "value": 14582
+          "value": 14583
         },
         {
           "name": "Yes",
@@ -881,7 +881,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15119
+          "value": 15120
         },
         {
           "name": "No",
@@ -941,7 +941,7 @@
       "items": [
         {
           "name": "Europe",
-          "value": 10404
+          "value": 10405
         },
         {
           "name": "Asia",
@@ -971,11 +971,11 @@
       "items": [
         {
           "name": "EN",
-          "value": 19666
+          "value": 19667
         },
         {
           "name": "ES",
-          "value": 4060
+          "value": 4061
         },
         {
           "name": "PT",
@@ -1063,7 +1063,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12104
+          "value": 12105
         },
         {
           "name": "CC BY-NC-ND",
@@ -1109,7 +1109,7 @@
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6376
+          "value": 6377
         },
         {
           "name": "Unspecified peer review",
@@ -1131,7 +1131,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20031
+          "value": 20032
         },
         {
           "name": "Handles",
@@ -1801,7 +1801,7 @@
             170,
             245,
             158,
-            184
+            185
           ]
         }
       ]
@@ -1992,7 +1992,7 @@
         },
         {
           "name": "SE",
-          "value": 70
+          "value": 71
         },
         {
           "name": "NG",
@@ -2382,7 +2382,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-11-29T01:46:45.422183+00:00",
+    "fetched_at": "2026-11-29T11:13:06.664234+00:00",
     "providers": {
       "open.er-api.com": 30,
       "Frankfurter API": 24
