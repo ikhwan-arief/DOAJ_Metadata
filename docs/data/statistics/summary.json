@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T19:17:15.023716+00:00",
+  "generated_at": "2026-11-29T01:46:46.792702+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23332,
-  "article_total": 14042413,
+  "journal_total": 23336,
+  "article_total": 14042674,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23332
+      "value": 23336
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14042413,
+      "value": 14042674,
       "detail": "Global DOAJ article total"
     },
     {
@@ -867,11 +867,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14581
+          "value": 14582
         },
         {
           "name": "Yes",
-          "value": 8751
+          "value": 8754
         }
       ]
     },
@@ -881,7 +881,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15115
+          "value": 15119
         },
         {
           "name": "No",
@@ -895,7 +895,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2692
+          "value": 2696
         },
         {
           "name": "GB",
@@ -945,7 +945,7 @@
         },
         {
           "name": "Asia",
-          "value": 6927
+          "value": 6931
         },
         {
           "name": "South America",
@@ -971,7 +971,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19662
+          "value": 19666
         },
         {
           "name": "ES",
@@ -987,7 +987,7 @@
         },
         {
           "name": "ID",
-          "value": 1780
+          "value": 1782
         },
         {
           "name": "RU",
@@ -1025,7 +1025,7 @@
         },
         {
           "name": "Education",
-          "value": 836
+          "value": 838
         },
         {
           "name": "Social sciences (General)",
@@ -1037,11 +1037,11 @@
         },
         {
           "name": "Language and Literature",
-          "value": 629
+          "value": 630
         },
         {
           "name": "Medicine (General)",
-          "value": 619
+          "value": 620
         },
         {
           "name": "Special aspects of education",
@@ -1071,7 +1071,7 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5127
+          "value": 5128
         },
         {
           "name": "CC BY-NC-SA",
@@ -1079,7 +1079,7 @@
         },
         {
           "name": "CC BY-SA",
-          "value": 2037
+          "value": 2040
         },
         {
           "name": "CC BY-ND",
@@ -1105,11 +1105,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15334
+          "value": 15337
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6375
+          "value": 6376
         },
         {
           "name": "Unspecified peer review",
@@ -1131,7 +1131,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20027
+          "value": 20031
         },
         {
           "name": "Handles",
@@ -1169,7 +1169,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1929
+          "value": 1931
         },
         {
           "name": "PMC",
@@ -1801,7 +1801,7 @@
             170,
             245,
             158,
-            180
+            184
           ]
         }
       ]
@@ -1812,7 +1812,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2692
+          "value": 2696
         },
         {
           "name": "GB",
@@ -2382,7 +2382,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-11-28T19:17:13.999638+00:00",
+    "fetched_at": "2026-11-29T01:46:45.422183+00:00",
     "providers": {
       "open.er-api.com": 30,
       "Frankfurter API": 24
