@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T14:09:19.841507+00:00",
+  "generated_at": "2026-12-04T22:16:28.558967+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23382,
-  "article_total": 14081865,
+  "article_total": 14083107,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14081865,
+      "value": 14083107,
       "detail": "Global DOAJ article total"
     },
     {
@@ -882,11 +882,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15161
+          "value": 15162
         },
         {
           "name": "No",
-          "value": 8221
+          "value": 8220
         }
       ]
     },
@@ -996,7 +996,7 @@
         },
         {
           "name": "DE",
-          "value": 912
+          "value": 911
         },
         {
           "name": "IT",
@@ -1064,11 +1064,11 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12125
+          "value": 12126
         },
         {
           "name": "CC BY-NC-ND",
-          "value": 5166
+          "value": 5165
         },
         {
           "name": "CC BY-NC",
@@ -1106,11 +1106,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15375
+          "value": 15374
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6385
+          "value": 6386
         },
         {
           "name": "Unspecified peer review",
@@ -1170,7 +1170,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1941
+          "value": 1942
         },
         {
           "name": "PMC",
@@ -1215,12 +1215,12 @@
           "value": 205
         },
         {
-          "name": "Sciendo",
+          "name": "KeAi Communications Co., Ltd.",
           "value": 143
         },
         {
-          "name": "KeAi Communications Co., Ltd.",
-          "value": 143
+          "name": "Sciendo",
+          "value": 140
         }
       ]
     },
@@ -2385,7 +2385,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-04T14:09:18.760087+00:00",
+    "fetched_at": "2026-12-04T22:16:27.262031+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
