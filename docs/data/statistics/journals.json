@@ -1,8 +1,474 @@
 {
-  "generated_at": "2026-12-05T05:02:15.162069+00:00",
+  "generated_at": "2026-12-05T22:05:53.098822+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23381,
+  "item_count": 23382,
   "items": [
+    {
+      "id": "3ca0fad9a2644e438d20dfe4e27226cb",
+      "title": "پژوهش ادبیات معاصر جهان",
+      "publisher_name": "University of Tehran",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Language and Literature"
+      ],
+      "subject_display": "Language and Literature",
+      "languages": [
+        "EN",
+        "FA"
+      ],
+      "language_display": "EN, FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "12000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": 12.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-02-07T07:40:58Z",
+      "created_year": 2025,
+      "created_month": "2025-02",
+      "last_updated": "2026-12-05T15:44:00Z",
+      "website": "https://jor.ut.ac.ir/?lang=en",
+      "author_guidelines_url": "https://jor.ut.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "university of tehran ir asia language and literature en fa cc by nc"
+    },
+    {
+      "id": "303b58e0f92d4ea98e196616c3fbb9c8",
+      "title": "Advanced Medical Journal",
+      "publisher_name": "Kurdistan Higher Council Of Medical Specialties",
+      "country": "IQ",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "250000 IQD",
+      "apc_max_eur": 152.25,
+      "apc_max_usd": 165.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2025-04-13T10:58:52Z",
+      "created_year": 2025,
+      "created_month": "2025-04",
+      "last_updated": "2026-12-05T15:21:15Z",
+      "website": "https://amj.khcms.edu.krd/index.php/main",
+      "author_guidelines_url": "https://amj.khcms.edu.krd/index.php/main/information/authors",
+      "article_records_exposed": null,
+      "search_text": "advanced medical journal kurdistan higher council of medical specialties iq asia medicine en cc by nc sa"
+    },
+    {
+      "id": "e991215f8e2c42feadda58672df7a951",
+      "title": "مطالعات فقه اسلامی و مبانی حقوق",
+      "publisher_name": "Al-Mustafa International University",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Islamic law"
+      ],
+      "subject_display": "Islamic law",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "10000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": 10.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-04-28T12:09:15Z",
+      "created_year": 2024,
+      "created_month": "2024-04",
+      "last_updated": "2026-12-05T14:39:28Z",
+      "website": "http://fvh.journals.miu.ac.ir/?lang=en",
+      "author_guidelines_url": "http://fvh.journals.miu.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "al mustafa international university ir asia islamic law fa cc by"
+    },
+    {
+      "id": "defaf1c07f6f427caad7541dafb2102d",
+      "title": "دراسات: العلوم التربوية",
+      "publisher_name": "Deanship of Scientific Research (DSR), the University of Jordan",
+      "country": "JO",
+      "continent": "Asia",
+      "subjects": [
+        "Education"
+      ],
+      "subject_display": "Education",
+      "languages": [
+        "AR",
+        "EN"
+      ],
+      "language_display": "AR, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "400 USD",
+      "apc_max_eur": 370.34,
+      "apc_max_usd": 400.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2023-05-07T06:09:02Z",
+      "created_year": 2023,
+      "created_month": "2023-05",
+      "last_updated": "2026-12-05T14:27:58Z",
+      "website": "https://dsr.ju.edu.jo/djournals/index.php/Edu/index",
+      "author_guidelines_url": "https://dsr.ju.edu.jo/index.php/Edu/en/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "deanship of scientific research dsr the university of jordan jo asia education ar en cc by nc"
+    },
+    {
+      "id": "2f3eddeaeda34e91bbadaedf6af2d3e6",
+      "title": "Letters in Animal Biology",
+      "publisher_name": "Dr. Nasir Akbar Mir",
+      "country": "IN",
+      "continent": "Asia",
+      "subjects": [
+        "Animal culture",
+        "Animal biochemistry"
+      ],
+      "subject_display": "Animal culture · Animal biochemistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "100 USD / 5000 INR",
+      "apc_max_eur": 92.58,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-12-18T13:54:49Z",
+      "created_year": 2025,
+      "created_month": "2025-12",
+      "last_updated": "2026-12-05T14:20:31Z",
+      "website": "https://www.liabjournal.com",
+      "author_guidelines_url": "https://liabjournal.com/index.php/liab/information/authors",
+      "article_records_exposed": null,
+      "search_text": "letters in animal biology dr nasir akbar mir in asia animal culture animal biochemistry en cc by"
+    },
+    {
+      "id": "2d40240a51d44e1198083663cdb35cbb",
+      "title": "Agriculture and Forestry Journal",
+      "publisher_name": "University of Tlemcen",
+      "country": "DZ",
+      "continent": "Africa",
+      "subjects": [
+        "Agriculture"
+      ],
+      "subject_display": "Agriculture",
+      "languages": [
+        "FR",
+        "EN"
+      ],
+      "language_display": "FR, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-05T14:00:52Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-05T14:00:52Z",
+      "website": "https://journals.univ-tlemcen.dz/AFJ/index.php/AFJ/index",
+      "author_guidelines_url": "https://journals.univ-tlemcen.dz/AFJ/index.php/AFJ/Author_Guidelines",
+      "article_records_exposed": null,
+      "search_text": "agriculture and forestry journal university of tlemcen dz africa agriculture fr en cc by nc"
+    },
+    {
+      "id": "8a70b7cf24e54298bc595ac0c35b8ae4",
+      "title": "Economie rurale",
+      "publisher_name": "Société française d'économie rurale",
+      "country": "FR",
+      "continent": "Europe",
+      "subjects": [
+        "Economics as a science"
+      ],
+      "subject_display": "Economics as a science",
+      "languages": [
+        "FR"
+      ],
+      "language_display": "FR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-05T13:59:24Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-05T13:59:24Z",
+      "website": "https://journals.openedition.org/economierurale/index.html",
+      "author_guidelines_url": "https://journals.openedition.org/economierurale/2351",
+      "article_records_exposed": null,
+      "search_text": "economie rurale societe francaise d economie rurale fr europe economics as a science fr cc by nc"
+    },
+    {
+      "id": "fdbab9201c6d420a98e12050d71fdd16",
+      "title": "Journal of Arts, Humanities and Social Science",
+      "publisher_name": "Stecab Publishing",
+      "country": "BD",
+      "continent": "Asia",
+      "subjects": [
+        "History of scholarship and learning. The humanities",
+        "Arts in general",
+        "Social Sciences"
+      ],
+      "subject_display": "History of scholarship and learning. The humanities · Arts in general",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "50 USD",
+      "apc_max_eur": 46.29,
+      "apc_max_usd": 50.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Internet Archive",
+        "PKP PN"
+      ],
+      "created_date": "2025-03-25T18:42:52Z",
+      "created_year": 2025,
+      "created_month": "2025-03",
+      "last_updated": "2026-12-05T12:06:02Z",
+      "website": "https://journals.stecab.com/index.php/jahss",
+      "author_guidelines_url": "https://journals.stecab.com/index.php/jahss/auth-guides",
+      "article_records_exposed": null,
+      "search_text": "journal of arts humanities and social science stecab publishing bd asia history of scholarship and learning the humanities arts in general social sciences en cc by"
+    },
+    {
+      "id": "0d82179874134ed8a5d5045005d6a0e5",
+      "title": "İslam Medeniyeti Araştırmaları Dergisi",
+      "publisher_name": "Kütahya Dumlupınar Üniversitesi",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Philosophy. Psychology. Religion"
+      ],
+      "subject_display": "Philosophy. Psychology. Religion",
+      "languages": [
+        "EN",
+        "TR"
+      ],
+      "language_display": "EN, TR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS"
+      ],
+      "created_date": "2024-12-30T14:05:12Z",
+      "created_year": 2024,
+      "created_month": "2024-12",
+      "last_updated": "2026-12-05T10:43:40Z",
+      "website": "https://dergipark.org.tr/tr/pub/imad",
+      "author_guidelines_url": "https://dergipark.org.tr/en/pub/imad/writing-rules",
+      "article_records_exposed": null,
+      "search_text": "islam medeniyeti arast rmalar dergisi kutahya dumlup nar universitesi tr asia philosophy psychology religion en tr cc by nc"
+    },
+    {
+      "id": "febd1f57c27c4d35b1f958fc4212dfca",
+      "title": "Revue Enseignements Transversaux",
+      "publisher_name": "Université Ibn Tofail, Kénitra",
+      "country": "MA",
+      "continent": "Africa",
+      "subjects": [
+        "Education"
+      ],
+      "subject_display": "Education",
+      "languages": [
+        "FR",
+        "AR",
+        "EN"
+      ],
+      "language_display": "FR, AR, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-05T08:11:49Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-05T08:11:49Z",
+      "website": "https://journals.imist.ma/index.php/ET/",
+      "author_guidelines_url": "https://journals.imist.ma/index.php/ET/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "revue enseignements transversaux universite ibn tofail kenitra ma africa education fr ar en cc by nc"
+    },
+    {
+      "id": "0db79ffe6bca4855b925eea1ae1b6a7d",
+      "title": "Journal of Central European Agriculture",
+      "publisher_name": "University of Zagreb, Faculty of Agriculture",
+      "country": "HR",
+      "continent": "Europe",
+      "subjects": [
+        "Agriculture"
+      ],
+      "subject_display": "Agriculture",
+      "languages": [
+        "SK",
+        "PL",
+        "HU",
+        "EN",
+        "CS",
+        "HR",
+        "BG"
+      ],
+      "language_display": "SK, PL, HU, EN, CS, HR, BG",
+      "license_types": [
+        "CC BY-ND"
+      ],
+      "license_display": "CC BY-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "http://hrcak.srce.hr/"
+      ],
+      "created_date": "2004-02-20T11:17:50Z",
+      "created_year": 2004,
+      "created_month": "2004-02",
+      "last_updated": "2026-12-05T06:08:46Z",
+      "website": "https://jcea.agr.hr/",
+      "author_guidelines_url": "https://jcea.agr.hr/editors/guide.php?lang=en",
+      "article_records_exposed": null,
+      "search_text": "journal of central european agriculture university of zagreb faculty of agriculture hr europe agriculture sk pl hu en cs hr bg cc by nd"
+    },
     {
       "id": "6be19ec77f834982bd057361bd4f5692",
       "title": "المجلة الدولية للأداء الاقتصادي",
@@ -17069,48 +17535,6 @@
       "author_guidelines_url": "https://journals.mimesisedizioni.it/index.php/studi-di-estetica/author-guidelines",
       "article_records_exposed": null,
       "search_text": "studi di estetica mimesis edizioni it europe aesthetics philosophy general en fr de it es cc by"
-    },
-    {
-      "id": "8e0660f12f7e413eafde26982b409922",
-      "title": "Journal of Biomedical Practitioners",
-      "publisher_name": "Università degli Studi di Torino",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "Medicine",
-        "Therapeutics. Pharmacology"
-      ],
-      "subject_display": "Medicine · Therapeutics. Pharmacology",
-      "languages": [
-        "EN",
-        "IT"
-      ],
-      "language_display": "EN, IT",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2018-05-21T13:45:47Z",
-      "created_year": 2018,
-      "created_month": "2018-05",
-      "last_updated": "2026-11-19T17:38:00Z",
-      "website": "http://www.ojs.unito.it/index.php/jbp/index",
-      "author_guidelines_url": "http://www.ojs.unito.it/index.php/jbp/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of biomedical practitioners universita degli studi di torino it europe medicine therapeutics pharmacology en it cc by sa"
     },
     {
       "id": "10676e451a914106839892dab16790cf",
@@ -34660,49 +35084,6 @@
       "search_text": "revista atlantida universidad de la laguna es europe social sciences en fr es cc by nc nd"
     },
     {
-      "id": "303b58e0f92d4ea98e196616c3fbb9c8",
-      "title": "Advanced Medical Journal",
-      "publisher_name": "Kurdistan Higher Council Of Medical Specialties",
-      "country": "IQ",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": true,
-      "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Internet Archive",
-        "PKP PN"
-      ],
-      "created_date": "2025-04-13T10:58:52Z",
-      "created_year": 2025,
-      "created_month": "2025-04",
-      "last_updated": "2026-11-17T06:34:48Z",
-      "website": "https://amj.khcms.edu.krd/index.php/main",
-      "author_guidelines_url": "https://amj.khcms.edu.krd/index.php/main/information/authors",
-      "article_records_exposed": null,
-      "search_text": "advanced medical journal kurdistan higher council of medical specialties iq asia medicine en cc by nc sa"
-    },
-    {
       "id": "8f916cb4ca4d49018d18c43a612aed7f",
       "title": "International Journal of Humanity Studies (IJHS)",
       "publisher_name": "Universitas Sanata Dharma",
@@ -36885,51 +37266,6 @@
       "author_guidelines_url": "http://www.cussoc.it/index.php/journal/about/submissions",
       "article_records_exposed": null,
       "search_text": "culture e studi del sociale university of salerno it europe sociology general it en cc by nc nd"
-    },
-    {
-      "id": "6935812b797140fc90fde4d961c418e6",
-      "title": "Slavica TerGestina",
-      "publisher_name": "University of Trieste, University of Ljubljana, University of Konstanz",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "Oriental languages and literatures"
-      ],
-      "subject_display": "Oriental languages and literatures",
-      "languages": [
-        "SL",
-        "SR",
-        "RU",
-        "PL",
-        "IT",
-        "EN"
-      ],
-      "language_display": "SL, SR, RU, PL, IT, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "Handles"
-      ],
-      "preservation_services": [],
-      "created_date": "2018-08-24T13:56:56Z",
-      "created_year": 2018,
-      "created_month": "2018-08",
-      "last_updated": "2026-11-14T17:55:39Z",
-      "website": "https://slavica-ter.org/",
-      "author_guidelines_url": "https://slavica-ter.org/article-submissions",
-      "article_records_exposed": null,
-      "search_text": "slavica tergestina university of trieste university of ljubljana university of konstanz it europe oriental languages and literatures sl sr ru pl it en cc by"
     },
     {
       "id": "ebee3498cff24bb382173b684f1b24dc",
@@ -43559,48 +43895,6 @@
       "author_guidelines_url": "https://journal.sanjesh.org/page_483.html?lang=fa",
       "article_records_exposed": null,
       "search_text": "institute for research and planning in higher education ir asia education fa cc by nc"
-    },
-    {
-      "id": "3ca0fad9a2644e438d20dfe4e27226cb",
-      "title": "پژوهش ادبیات معاصر جهان",
-      "publisher_name": "University of Tehran",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Language and Literature"
-      ],
-      "subject_display": "Language and Literature",
-      "languages": [
-        "FA"
-      ],
-      "language_display": "FA",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "6000000 IRR",
-      "apc_max_eur": null,
-      "apc_max_usd": 6.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Internet Archive"
-      ],
-      "created_date": "2025-02-07T07:40:58Z",
-      "created_year": 2025,
-      "created_month": "2025-02",
-      "last_updated": "2026-11-04T04:49:56Z",
-      "website": "https://jor.ut.ac.ir/?lang=en",
-      "author_guidelines_url": "https://jor.ut.ac.ir/journal/authors.note?lang=en",
-      "article_records_exposed": null,
-      "search_text": "university of tehran ir asia language and literature fa cc by nc"
     },
     {
       "id": "d72cdf36bcf042fba8698c27081a0474",
@@ -59819,47 +60113,6 @@
       "author_guidelines_url": "http://erevistas.saber.ula.ve/index.php/aprendizajedigital/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "aprendizaje digital universidad de los andes ve south america education general es cc by nc sa"
-    },
-    {
-      "id": "defaf1c07f6f427caad7541dafb2102d",
-      "title": "دراسات: العلوم التربوية",
-      "publisher_name": "Deanship of Scientific Research (DSR), the University of Jordan",
-      "country": "JO",
-      "continent": "Asia",
-      "subjects": [
-        "Education"
-      ],
-      "subject_display": "Education",
-      "languages": [
-        "EN",
-        "AR"
-      ],
-      "language_display": "EN, AR",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "200 USD",
-      "apc_max_eur": 185.17,
-      "apc_max_usd": 200.0,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2023-05-07T06:09:02Z",
-      "created_year": 2023,
-      "created_month": "2023-05",
-      "last_updated": "2026-10-19T10:42:39Z",
-      "website": "https://dsr.ju.edu.jo/djournals/index.php/Edu/index",
-      "author_guidelines_url": "https://dsr.ju.edu.jo/djournals/index.php/Edu/MSO",
-      "article_records_exposed": null,
-      "search_text": "deanship of scientific research dsr the university of jordan jo asia education en ar cc by nc"
     },
     {
       "id": "0f5966b97c674fe7a6f8d5e46bde4f15",
@@ -241831,49 +242084,6 @@
       "author_guidelines_url": "https://e-journal.uingusdur.ac.id/velocity/authorguidelines",
       "article_records_exposed": null,
       "search_text": "velocity universitas islam negeri k h abdurrahman wahid pekalongan id asia finance economics as a science en id cc by"
-    },
-    {
-      "id": "0d82179874134ed8a5d5045005d6a0e5",
-      "title": "İslam Medeniyeti Araştırmaları Dergisi",
-      "publisher_name": "Kütahya Dumlupınar Üniversitesi",
-      "country": "TR",
-      "continent": "Asia",
-      "subjects": [
-        "Philosophy. Psychology. Religion"
-      ],
-      "subject_display": "Philosophy. Psychology. Religion",
-      "languages": [
-        "EN",
-        "TR"
-      ],
-      "language_display": "EN, TR",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS"
-      ],
-      "created_date": "2024-12-30T14:05:12Z",
-      "created_year": 2024,
-      "created_month": "2024-12",
-      "last_updated": "2026-09-17T10:53:10Z",
-      "website": "https://dergipark.org.tr/tr/pub/imad",
-      "author_guidelines_url": "https://dergipark.org.tr/en/pub/imad/writing-rules",
-      "article_records_exposed": null,
-      "search_text": "islam medeniyeti arast rmalar dergisi kutahya dumlup nar universitesi tr asia philosophy psychology religion en tr cc by nc"
     },
     {
       "id": "9ee408470e604ebaaac7ceb8462bb4d1",
@@ -634677,46 +634887,6 @@
       "search_text": "journal of economy and technology keai communications co ltd cn asia electronic computers computer science economics as a science social sciences en cc by cc by nc nd"
     },
     {
-      "id": "e991215f8e2c42feadda58672df7a951",
-      "title": "مطالعات فقه اسلامی و مبانی حقوق",
-      "publisher_name": "Al-Mustafa International University",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Islamic law"
-      ],
-      "subject_display": "Islamic law",
-      "languages": [
-        "FA"
-      ],
-      "language_display": "FA",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "10000000 IRR",
-      "apc_max_eur": null,
-      "apc_max_usd": 10.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-04-28T12:09:15Z",
-      "created_year": 2024,
-      "created_month": "2024-04",
-      "last_updated": "2026-09-17T10:45:52Z",
-      "website": "http://fvh.journals.miu.ac.ir/?lang=en",
-      "author_guidelines_url": "http://fvh.journals.miu.ac.ir/journal/authors.note?lang=en",
-      "article_records_exposed": null,
-      "search_text": "al mustafa international university ir asia islamic law fa cc by"
-    },
-    {
       "id": "45912b7f4efb4a81b268fc73261888d9",
       "title": "نقد تحلیل و زیبایی شناسی متون",
       "publisher_name": "ًQand-E Parsi Scientific Association",
@@ -708607,47 +708777,6 @@
       "search_text": "analecta cracoviensia the pontifical university of john paul ii in krakow pl europe doctrinal theology philosophy general es fr en pl cc by"
     },
     {
-      "id": "2f3eddeaeda34e91bbadaedf6af2d3e6",
-      "title": "Letters in Animal Biology",
-      "publisher_name": "Dr. Nasir Akbar Mir",
-      "country": "IN",
-      "continent": "Asia",
-      "subjects": [
-        "Animal culture",
-        "Animal biochemistry"
-      ],
-      "subject_display": "Animal culture · Animal biochemistry",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "100 USD / 5000 INR",
-      "apc_max_eur": 92.58,
-      "apc_max_usd": 100.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-12-18T13:54:49Z",
-      "created_year": 2025,
-      "created_month": "2025-12",
-      "last_updated": "2026-09-17T10:44:20Z",
-      "website": "https://www.liabjournal.com",
-      "author_guidelines_url": "https://liabjournal.com/index.php/liab/information/authors",
-      "article_records_exposed": null,
-      "search_text": "letters in animal biology dr nasir akbar mir in asia animal culture animal biochemistry en cc by"
-    },
-    {
       "id": "2ccf9314461d4c178bb92953641bd1a8",
       "title": "Oncology in Clinical Practice",
       "publisher_name": "Via Medica",
@@ -721776,54 +721905,6 @@
       "author_guidelines_url": "https://journals.biologists.com/bio/pages/manuscript-prep",
       "article_records_exposed": null,
       "search_text": "biology open the company of biologists gb europe science biology general en cc by"
-    },
-    {
-      "id": "0db79ffe6bca4855b925eea1ae1b6a7d",
-      "title": "Journal of Central European Agriculture",
-      "publisher_name": "University of Zagreb, Faculty of Agriculture",
-      "country": "HR",
-      "continent": "Europe",
-      "subjects": [
-        "Agriculture"
-      ],
-      "subject_display": "Agriculture",
-      "languages": [
-        "SK",
-        "PL",
-        "HU",
-        "EN",
-        "CS",
-        "HR",
-        "BG"
-      ],
-      "language_display": "SK, PL, HU, EN, CS, HR, BG",
-      "license_types": [
-        "CC BY-ND"
-      ],
-      "license_display": "CC BY-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "http://hrcak.srce.hr/"
-      ],
-      "created_date": "2004-02-20T11:17:50Z",
-      "created_year": 2004,
-      "created_month": "2004-02",
-      "last_updated": "2026-09-17T10:44:06Z",
-      "website": "https://jcea.agr.hr/",
-      "author_guidelines_url": "https://jcea.agr.hr/editors/guide.php?lang=en",
-      "article_records_exposed": null,
-      "search_text": "journal of central european agriculture university of zagreb faculty of agriculture hr europe agriculture sk pl hu en cs hr bg cc by nd"
     },
     {
       "id": "4a4b57c6c39f45dab36b6509458a3dc8",
@@ -744376,51 +744457,6 @@
       "author_guidelines_url": "https://www.housing-critical.com/instructions-for-authors/",
       "article_records_exposed": null,
       "search_text": "critical housing analysis institute of sociology of the czech academy of sciences cz europe land use economic growth development planning en cc by nc"
-    },
-    {
-      "id": "fdbab9201c6d420a98e12050d71fdd16",
-      "title": "Journal of Arts, Humanities and Social Science",
-      "publisher_name": "Stecab Publishing",
-      "country": "BD",
-      "continent": "Asia",
-      "subjects": [
-        "History of scholarship and learning. The humanities",
-        "Arts in general",
-        "Social Sciences"
-      ],
-      "subject_display": "History of scholarship and learning. The humanities · Arts in general",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "50 USD",
-      "apc_max_eur": 46.29,
-      "apc_max_usd": 50.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Internet Archive",
-        "PKP PN"
-      ],
-      "created_date": "2025-03-25T18:42:52Z",
-      "created_year": 2025,
-      "created_month": "2025-03",
-      "last_updated": "2026-09-17T10:43:40Z",
-      "website": "https://journals.stecab.com/index.php/jahss",
-      "author_guidelines_url": "https://journals.stecab.com/index.php/jahss/auth-guides",
-      "article_records_exposed": null,
-      "search_text": "journal of arts humanities and social science stecab publishing bd asia history of scholarship and learning the humanities arts in general social sciences en cc by"
     },
     {
       "id": "e079c096f8a54224865bcfc02656cd3d",
