@@ -1,8 +1,987 @@
 {
-  "generated_at": "2026-12-06T04:43:38.207691+00:00",
+  "generated_at": "2026-12-07T05:01:05.762371+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "item_count": 23382,
   "items": [
+    {
+      "id": "6a82e19cdce04504a970188aa675e6cc",
+      "title": "Arba",
+      "publisher_name": "Yayasan Albahriah Jamiah Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Philosophy. Psychology. Religion"
+      ],
+      "subject_display": "Philosophy. Psychology. Religion",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-07T04:33:25Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-07T04:33:25Z",
+      "website": "https://ejournal.albahriah-institut.org/index.php/arba",
+      "author_guidelines_url": "https://ejournal.albahriah-institut.org/index.php/arba/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "arba yayasan albahriah jamiah indonesia id asia philosophy psychology religion en cc by nc sa"
+    },
+    {
+      "id": "c0074fa1bd104d72bf03dfbc8dab50e0",
+      "title": "Production",
+      "publisher_name": "Associação Brasileira de Engenharia de Produção (ABEPRO)",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Industrial productivity",
+        "Industrial engineering. Management engineering"
+      ],
+      "subject_display": "Industrial productivity · Industrial engineering. Management engineering",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-05-16T12:40:28Z",
+      "created_year": 2025,
+      "created_month": "2025-05",
+      "last_updated": "2026-12-07T04:09:07Z",
+      "website": "https://prod.org.br/",
+      "author_guidelines_url": "https://prod.org.br/instructions#instructions-to-authors",
+      "article_records_exposed": null,
+      "search_text": "production associacao brasileira de engenharia de producao abepro br south america industrial productivity industrial engineering management engineering en cc by"
+    },
+    {
+      "id": "ce67002c39b24197a43fe9bc7c1eda23",
+      "title": "Journal of Architectural Research and Design Studies",
+      "publisher_name": "Universitas Islam Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Architecture"
+      ],
+      "subject_display": "Architecture",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2024-12-16T18:49:24Z",
+      "created_year": 2024,
+      "created_month": "2024-12",
+      "last_updated": "2026-12-07T01:43:20Z",
+      "website": "https://journal.uii.ac.id/jards",
+      "author_guidelines_url": "https://journal.uii.ac.id/jards/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "journal of architectural research and design studies universitas islam indonesia id asia architecture id en cc by sa"
+    },
+    {
+      "id": "42f25545a692463493c45a67c3d8ecbd",
+      "title": "Veritas: Jurnal Teologi dan Pelayanan",
+      "publisher_name": "Sekolah Tinggi Teologi SAAT",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Philosophy. Psychology. Religion",
+        "Christianity"
+      ],
+      "subject_display": "Philosophy. Psychology. Religion · Christianity",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2020-03-02T15:22:30Z",
+      "created_year": 2020,
+      "created_month": "2020-03",
+      "last_updated": "2026-12-06T22:39:08Z",
+      "website": "https://ojs.seabs.ac.id/index.php/Veritas/",
+      "author_guidelines_url": "https://ojs.seabs.ac.id/index.php/Veritas/authorguide",
+      "article_records_exposed": null,
+      "search_text": "veritas jurnal teologi dan pelayanan sekolah tinggi teologi saat id asia philosophy psychology religion christianity en id cc by nc sa"
+    },
+    {
+      "id": "807598e58cb048a991afb5fbe0371aea",
+      "title": "Academia Lasalliana Journal of Education and Humanities",
+      "publisher_name": "De La Salle University - Dasmarinas",
+      "country": "PH",
+      "continent": "Asia",
+      "subjects": [
+        "Social Sciences",
+        "Education"
+      ],
+      "subject_display": "Social Sciences · Education",
+      "languages": [
+        "TL",
+        "EN"
+      ],
+      "language_display": "TL, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "100 USD / 5000 PHP",
+      "apc_max_eur": 92.58,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-06-16T11:15:25Z",
+      "created_year": 2022,
+      "created_month": "2022-06",
+      "last_updated": "2026-12-06T22:36:02Z",
+      "website": "https://www.dlsud.edu.ph/aljeh/",
+      "author_guidelines_url": "https://www.dlsud.edu.ph/aljeh/#author",
+      "article_records_exposed": null,
+      "search_text": "academia lasalliana journal of education and humanities de la salle university dasmarinas ph asia social sciences education tl en cc by nc"
+    },
+    {
+      "id": "2d8b799dac1840bfaa4dfea6bf2d3cb5",
+      "title": "Journal of Vocational Health Studies",
+      "publisher_name": "Universitas Airlangga",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine",
+        "Microbiology"
+      ],
+      "subject_display": "Medicine · Microbiology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-01-24T03:26:38Z",
+      "created_year": 2020,
+      "created_month": "2020-01",
+      "last_updated": "2026-12-06T22:31:48Z",
+      "website": "https://e-journal.unair.ac.id/jvhs",
+      "author_guidelines_url": "https://e-journal.unair.ac.id/JVHS/Submissionprocess#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of vocational health studies universitas airlangga id asia medicine microbiology en cc by nc sa"
+    },
+    {
+      "id": "b5389760e6624cb5b6685a33c5f70535",
+      "title": "Journal of Primary Education",
+      "publisher_name": "Universitas Islam Negeri Fatmawati Sukarno Bengkulu",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Social sciences (General)",
+        "Education"
+      ],
+      "subject_display": "Social sciences (General) · Education",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "3000000 IDR",
+      "apc_max_eur": 150.9,
+      "apc_max_usd": 162.98,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2026-06-16T01:02:17Z",
+      "created_year": 2026,
+      "created_month": "2026-06",
+      "last_updated": "2026-12-06T22:13:27Z",
+      "website": "https://ejournal.uinfasbengkulu.ac.id/index.php/jpe/index",
+      "author_guidelines_url": "https://ejournal.uinfasbengkulu.ac.id/index.php/jpe/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of primary education universitas islam negeri fatmawati sukarno bengkulu id asia social sciences general education en id cc by"
+    },
+    {
+      "id": "2ee75ca34a0c466c9847253e6ed34160",
+      "title": "Jurnal Dinamika Akuntansi dan Bisnis",
+      "publisher_name": "Universitas Syiah Kuala",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Accounting. Bookkeeping"
+      ],
+      "subject_display": "Accounting. Bookkeeping",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "2000000 IDR",
+      "apc_max_eur": 100.6,
+      "apc_max_usd": 108.66,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2016-12-01T09:05:08Z",
+      "created_year": 2016,
+      "created_month": "2016-12",
+      "last_updated": "2026-12-06T22:11:53Z",
+      "website": "https://publications.usk.ac.id/index.php/jdab/",
+      "author_guidelines_url": "https://publications.usk.ac.id/index.php/jdab/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "jurnal dinamika akuntansi dan bisnis universitas syiah kuala id asia accounting bookkeeping en id cc by sa"
+    },
+    {
+      "id": "d72d97bc09fe45c49c36de2f2574da31",
+      "title": "Multitek Indonesia",
+      "publisher_name": "Universitas Muhammadiyah Ponorogo",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Engineering (General). Civil engineering (General)"
+      ],
+      "subject_display": "Engineering (General). Civil engineering (General)",
+      "languages": [
+        "ID"
+      ],
+      "language_display": "ID",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "1500000 IDR / 100 USD",
+      "apc_max_eur": 92.58,
+      "apc_max_usd": 100.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Editorial review",
+        "Single anonymous peer review",
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Editorial review, Single anonymous peer review, Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2017-08-07T15:03:43Z",
+      "created_year": 2017,
+      "created_month": "2017-08",
+      "last_updated": "2026-12-06T22:01:18Z",
+      "website": "http://journal.umpo.ac.id/index.php/multitek",
+      "author_guidelines_url": "https://journal.umpo.ac.id/index.php/multitek/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "multitek indonesia universitas muhammadiyah ponorogo id asia engineering general civil engineering general id cc by nc sa"
+    },
+    {
+      "id": "1046e204fdde47e295feaa8280a643f4",
+      "title": "Jurnal Transformative",
+      "publisher_name": "Universitas Brawijaya",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Political institutions and public administration (General)",
+        "Political science (General)"
+      ],
+      "subject_display": "Political institutions and public administration (General) · Political science (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-06-19T12:09:26Z",
+      "created_year": 2019,
+      "created_month": "2019-06",
+      "last_updated": "2026-12-06T21:35:47Z",
+      "website": "https://transformative.ub.ac.id/index.php/jtr/index",
+      "author_guidelines_url": "https://transformative.ub.ac.id/index.php/jtr/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "jurnal transformative universitas brawijaya id asia political institutions and public administration general political science general en cc by nc"
+    },
+    {
+      "id": "75351873a5ab4a08b1dc4ecb125cc586",
+      "title": "Amerta Nutrition",
+      "publisher_name": "Universitas Airlangga",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Nutrition. Foods and food supply"
+      ],
+      "subject_display": "Nutrition. Foods and food supply",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "4500000 IDR",
+      "apc_max_eur": 226.35,
+      "apc_max_usd": 244.48,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS"
+      ],
+      "created_date": "2019-02-28T11:05:45Z",
+      "created_year": 2019,
+      "created_month": "2019-02",
+      "last_updated": "2026-12-06T21:28:13Z",
+      "website": "https://e-journal.unair.ac.id/AMNT",
+      "author_guidelines_url": "https://e-journal.unair.ac.id/AMNT/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "amerta nutrition universitas airlangga id asia nutrition foods and food supply id en cc by sa"
+    },
+    {
+      "id": "4d30aa38973242e7b449c8fccea00491",
+      "title": "Journal of Yeungnam Medical Science",
+      "publisher_name": "Yeungnam University College of Medicine, Yeungnam University Institute Medical Science",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC",
+        "https://synapse.koreamed.org/journals/2109/"
+      ],
+      "created_date": "2022-04-19T13:54:49Z",
+      "created_year": 2022,
+      "created_month": "2022-04",
+      "last_updated": "2026-12-06T21:25:42Z",
+      "website": "https://e-jyms.org/",
+      "author_guidelines_url": "https://e-jyms.org/authors/authors.php",
+      "article_records_exposed": null,
+      "search_text": "journal of yeungnam medical science yeungnam university college of medicine yeungnam university institute medical science kr asia medicine en cc by"
+    },
+    {
+      "id": "5ee9a5095cad45499661ce2913cb83ed",
+      "title": "Yurisdiksi: Jurnal Wacana Hukum dan Sains",
+      "publisher_name": "Law Faculty Merdeka University Surabaya",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Law"
+      ],
+      "subject_display": "Law",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "92 USD",
+      "apc_max_eur": 85.18,
+      "apc_max_usd": 92.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2019-04-08T16:12:57Z",
+      "created_year": 2019,
+      "created_month": "2019-04",
+      "last_updated": "2026-12-06T21:24:30Z",
+      "website": "http://yurisdiksi.unmerbaya.ac.id/index.php/yurisdiksi",
+      "author_guidelines_url": "https://yurisdiksi.unmerbaya.ac.id/index.php/yurisdiksi/guide",
+      "article_records_exposed": null,
+      "search_text": "yurisdiksi jurnal wacana hukum dan sains law faculty merdeka university surabaya id asia law en cc by sa"
+    },
+    {
+      "id": "b93f8c90fdd5468ba38e7656a2f166bf",
+      "title": "Jurnal Agripet",
+      "publisher_name": "Department of Animal Husbandry, Faculty of Agriculture, Universitas Syiah Kuala",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Animal culture"
+      ],
+      "subject_display": "Animal culture",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1000000 IDR",
+      "apc_max_eur": 50.3,
+      "apc_max_usd": 54.33,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2016-02-10T14:28:29Z",
+      "created_year": 2016,
+      "created_month": "2016-02",
+      "last_updated": "2026-12-06T21:13:49Z",
+      "website": "https://publications.usk.ac.id/agripet",
+      "author_guidelines_url": "https://publications.usk.ac.id/index.php/agripet/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "jurnal agripet department of animal husbandry faculty of agriculture universitas syiah kuala id asia animal culture en cc by"
+    },
+    {
+      "id": "62baa9c4fe344a31881fa45f61e8dc52",
+      "title": "Revista Prática Docente",
+      "publisher_name": "Instituto Federal de Mato Grosso",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Education",
+        "Theory and practice of education"
+      ],
+      "subject_display": "Education · Theory and practice of education",
+      "languages": [
+        "PT",
+        "EN",
+        "ES"
+      ],
+      "language_display": "PT, EN, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "100 BRL",
+      "apc_max_eur": 16.23,
+      "apc_max_usd": 17.53,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2017-10-16T09:49:26Z",
+      "created_year": 2017,
+      "created_month": "2017-10",
+      "last_updated": "2026-12-06T18:47:51Z",
+      "website": "https://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd",
+      "author_guidelines_url": "https://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista pratica docente instituto federal de mato grosso br south america education theory and practice of education pt en es cc by"
+    },
+    {
+      "id": "cc2085952d4741cebd0875c389a9a945",
+      "title": "Bulgarian Numismatic Journal",
+      "publisher_name": "Provias",
+      "country": "BG",
+      "continent": "Europe",
+      "subjects": [
+        "Ancient history"
+      ],
+      "subject_display": "Ancient history",
+      "languages": [
+        "EN",
+        "BG"
+      ],
+      "language_display": "EN, BG",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-10-24T16:24:55Z",
+      "created_year": 2026,
+      "created_month": "2026-10",
+      "last_updated": "2026-12-06T15:32:13Z",
+      "website": "https://bulgnj.com/index.php/e-journal/index",
+      "author_guidelines_url": "https://bulgnj.com/index.php/e-journal/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "bulgarian numismatic journal provias bg europe ancient history en bg cc by nc nd"
+    },
+    {
+      "id": "1be55fa4dd6b418baadc3884d02887f1",
+      "title": "GIS Odyssey Journal",
+      "publisher_name": "SILGIS Association",
+      "country": "PL",
+      "continent": "Europe",
+      "subjects": [
+        "Forestry",
+        "Environmental sciences"
+      ],
+      "subject_display": "Forestry · Environmental sciences",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-01-14T15:08:05Z",
+      "created_year": 2025,
+      "created_month": "2025-01",
+      "last_updated": "2026-12-06T15:29:06Z",
+      "website": "https://www.gisjournal.us.edu.pl",
+      "author_guidelines_url": "https://www.gisjournal.us.edu.pl/index.php/gis-odyssey-journal/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "gis odyssey journal silgis association pl europe forestry environmental sciences en cc by"
+    },
+    {
+      "id": "2bad17ad672147379302ad43b8cb4dd2",
+      "title": "Desenvolvimento e Meio Ambiente",
+      "publisher_name": "Universidade Federal do Paraná",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Environmental sciences"
+      ],
+      "subject_display": "Environmental sciences",
+      "languages": [
+        "EN",
+        "PT",
+        "ES"
+      ],
+      "language_display": "EN, PT, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Cariniana Network"
+      ],
+      "created_date": "2011-07-25T10:07:15Z",
+      "created_year": 2011,
+      "created_month": "2011-07",
+      "last_updated": "2026-12-06T15:20:47Z",
+      "website": "http://revistas.ufpr.br/made/index",
+      "author_guidelines_url": "https://revistas.ufpr.br/made/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "desenvolvimento e meio ambiente universidade federal do parana br south america environmental sciences en pt es cc by"
+    },
+    {
+      "id": "8e0660f12f7e413eafde26982b409922",
+      "title": "Journal of Biomedical Practitioners",
+      "publisher_name": "Università degli Studi di Torino",
+      "country": "IT",
+      "continent": "Europe",
+      "subjects": [
+        "Medicine",
+        "Therapeutics. Pharmacology"
+      ],
+      "subject_display": "Medicine · Therapeutics. Pharmacology",
+      "languages": [
+        "EN",
+        "IT"
+      ],
+      "language_display": "EN, IT",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2018-05-21T13:45:47Z",
+      "created_year": 2018,
+      "created_month": "2018-05",
+      "last_updated": "2026-12-06T14:47:37Z",
+      "website": "http://www.ojs.unito.it/index.php/jbp/index",
+      "author_guidelines_url": "http://www.ojs.unito.it/index.php/jbp/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of biomedical practitioners universita degli studi di torino it europe medicine therapeutics pharmacology en it cc by sa"
+    },
+    {
+      "id": "40c7352d18bb44e7b39e4717f3ce8d64",
+      "title": "Tabasa",
+      "publisher_name": "Faculty of Adab and Language (FAB) Universitas Islam Negeri Raden Mas Said Surakarta, Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Language and Literature"
+      ],
+      "subject_display": "Language and Literature",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "2000000 IDR",
+      "apc_max_eur": 100.6,
+      "apc_max_usd": 108.66,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-06T07:38:24Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-06T07:38:24Z",
+      "website": "https://ejournal.uinsaid.ac.id/index.php/tabasa/",
+      "author_guidelines_url": "https://ejournal.uinsaid.ac.id/tabasa/AuthorGuideline",
+      "article_records_exposed": null,
+      "search_text": "tabasa faculty of adab and language fab universitas islam negeri raden mas said surakarta indonesia id asia language and literature id en cc by nc"
+    },
+    {
+      "id": "f55470413bf9413cb4a9b924f9e57185",
+      "title": "Cedamaz",
+      "publisher_name": "Universidad Nacional de Loja",
+      "country": "EC",
+      "continent": "South America",
+      "subjects": [
+        "Environmental sciences",
+        "Botany",
+        "Forestry",
+        "Engineering (General). Civil engineering (General)"
+      ],
+      "subject_display": "Environmental sciences · Botany",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2022-05-16T16:32:10Z",
+      "created_year": 2022,
+      "created_month": "2022-05",
+      "last_updated": "2026-12-06T07:28:46Z",
+      "website": "https://revistas.unl.edu.ec/index.php/cedamaz",
+      "author_guidelines_url": "https://revistas.unl.edu.ec/index.php/cedamaz/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "cedamaz universidad nacional de loja ec south america environmental sciences botany forestry engineering general civil engineering general en es cc by nc nd"
+    },
+    {
+      "id": "eefd3c6b5c2246449ff6e47ced91d180",
+      "title": "Latin American Journal of European Studies",
+      "publisher_name": "LACES",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "International relations",
+        "Law of Europe"
+      ],
+      "subject_display": "International relations · Law of Europe",
+      "languages": [
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "ES, EN, PT",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-09-07T08:37:16Z",
+      "created_year": 2024,
+      "created_month": "2024-09",
+      "last_updated": "2026-12-06T07:24:45Z",
+      "website": "https://eurolatinstudies.com/en/past-editions/",
+      "author_guidelines_url": "https://eurolatinstudies.com/en/guidelines-for-authors-journal/",
+      "article_records_exposed": null,
+      "search_text": "latin american journal of european studies laces br south america international relations law of europe es en pt cc by nc"
+    },
+    {
+      "id": "dc2912a31364436d8c80160685afa6b8",
+      "title": "Brazilian Journal of Motor Behavior",
+      "publisher_name": "Brazilian Society of Motor Behavior - SOCIBRACOM",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Medical physics. Medical radiology. Nuclear medicine",
+        "Other systems of medicine",
+        "General works"
+      ],
+      "subject_display": "Medical physics. Medical radiology. Nuclear medicine · Other systems of medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2025-09-24T08:38:58Z",
+      "created_year": 2025,
+      "created_month": "2025-09",
+      "last_updated": "2026-12-06T07:16:55Z",
+      "website": "https://socibracom.com/bjmb/index.php/bjmb/index",
+      "author_guidelines_url": "https://socibracom.com/bjmb/index.php/bjmb/about/submissions#journaldescription",
+      "article_records_exposed": null,
+      "search_text": "brazilian journal of motor behavior brazilian society of motor behavior socibracom br south america medical physics medical radiology nuclear medicine other systems of medicine general works en cc by nc nd"
+    },
     {
       "id": "3ca0fad9a2644e438d20dfe4e27226cb",
       "title": "پژوهش ادبیات معاصر جهان",
@@ -65,7 +1044,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -2913,7 +3892,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -5452,44 +6431,6 @@
       "search_text": "energy environment nexus maximum academic press cn asia environmental sciences renewable energy sources en cc by"
     },
     {
-      "id": "5ee9a5095cad45499661ce2913cb83ed",
-      "title": "Yurisdiksi: Jurnal Wacana Hukum dan Sains",
-      "publisher_name": "Law Faculty Merdeka University Surabaya",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Law"
-      ],
-      "subject_display": "Law",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "35 USD",
-      "apc_max_eur": 32.4,
-      "apc_max_usd": 35.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2019-04-08T16:12:57Z",
-      "created_year": 2019,
-      "created_month": "2019-04",
-      "last_updated": "2026-11-30T13:43:38Z",
-      "website": "http://yurisdiksi.unmerbaya.ac.id/index.php/yurisdiksi",
-      "author_guidelines_url": "https://yurisdiksi.unmerbaya.ac.id/index.php/yurisdiksi/guide",
-      "article_records_exposed": null,
-      "search_text": "yurisdiksi jurnal wacana hukum dan sains law faculty merdeka university surabaya id asia law en cc by sa"
-    },
-    {
       "id": "0eb37756bc5f46f6bca08675ae3e5d41",
       "title": "Deep Resources Engineering",
       "publisher_name": "KeAi Communications Co., Ltd.",
@@ -5773,8 +6714,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 KES",
-      "apc_max_eur": 106.45,
-      "apc_max_usd": 115.24,
+      "apc_max_eur": 106.55,
+      "apc_max_usd": 115.2,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -6624,7 +7565,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -8169,7 +9110,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.49,
+      "apc_max_eur": 51.42,
       "apc_max_usd": 55.63,
       "author_retains": true,
       "peer_review_types": [
@@ -9070,7 +10011,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.91,
+      "apc_max_eur": 42.85,
       "apc_max_usd": 46.36,
       "author_retains": true,
       "peer_review_types": [
@@ -10452,7 +11393,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -11423,8 +12364,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150 USD / 22000 DZD",
-      "apc_max_eur": 146.85,
-      "apc_max_usd": 159.21,
+      "apc_max_eur": 146.59,
+      "apc_max_usd": 158.51,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -11553,7 +12494,7 @@
       "apc_has": true,
       "apc_native_display": "200000 IQD",
       "apc_max_eur": 121.8,
-      "apc_max_usd": 132.0,
+      "apc_max_usd": 131.8,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -12448,7 +13389,7 @@
       "apc_has": true,
       "apc_native_display": "35000 PKR",
       "apc_max_eur": 117.04,
-      "apc_max_usd": 126.73,
+      "apc_max_usd": 126.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -15295,8 +16236,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.64,
-      "apc_max_usd": 21.96,
+      "apc_max_eur": 20.4,
+      "apc_max_usd": 21.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -15586,7 +16527,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "920 SAR",
-      "apc_max_eur": 226.65,
+      "apc_max_eur": 226.72,
       "apc_max_usd": 245.33,
       "author_retains": true,
       "peer_review_types": [
@@ -16473,8 +17414,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "60000 NGN",
-      "apc_max_eur": 41.28,
-      "apc_max_usd": 43.92,
+      "apc_max_eur": 40.8,
+      "apc_max_usd": 43.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -16554,7 +17495,7 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.91,
+      "apc_max_eur": 42.85,
       "apc_max_usd": 46.36,
       "author_retains": true,
       "peer_review_types": [
@@ -18281,7 +19222,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -34372,7 +35313,7 @@
       "apc_has": true,
       "apc_native_display": "1550 UAH",
       "apc_max_eur": 31.76,
-      "apc_max_usd": 34.32,
+      "apc_max_usd": 34.33,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -35185,7 +36126,7 @@
       "apc_has": true,
       "apc_native_display": "70000 IQD",
       "apc_max_eur": 42.63,
-      "apc_max_usd": 46.2,
+      "apc_max_usd": 46.13,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -41434,8 +42375,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12000 RUB",
-      "apc_max_eur": 133.92,
-      "apc_max_usd": 144.61,
+      "apc_max_eur": 133.18,
+      "apc_max_usd": 144.28,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -41453,49 +42394,6 @@
       "author_guidelines_url": "https://en.legalbulletin.ru/author-guidelines/rules-requirements/",
       "article_records_exposed": null,
       "search_text": "legal bulletin llc mias expert ru europe law ru en cc by"
-    },
-    {
-      "id": "62baa9c4fe344a31881fa45f61e8dc52",
-      "title": "Revista Prática Docente",
-      "publisher_name": "Instituto Federal de Mato Grosso",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Education",
-        "Theory and practice of education"
-      ],
-      "subject_display": "Education · Theory and practice of education",
-      "languages": [
-        "PT",
-        "EN",
-        "ES"
-      ],
-      "language_display": "PT, EN, ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-10-16T09:49:26Z",
-      "created_year": 2017,
-      "created_month": "2017-10",
-      "last_updated": "2026-11-07T14:00:23Z",
-      "website": "http://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd",
-      "author_guidelines_url": "http://periodicos.cfs.ifmt.edu.br/periodicos/index.php/rpd/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "revista pratica docente instituto federal de mato grosso br south america education theory and practice of education pt en es cc by nc"
     },
     {
       "id": "1d9d382774544a8a99af9b881c43309f",
@@ -41986,8 +42884,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "9000 RUB",
-      "apc_max_eur": 100.44,
-      "apc_max_usd": 108.46,
+      "apc_max_eur": 99.88,
+      "apc_max_usd": 108.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -42408,8 +43306,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "250000 KZT",
-      "apc_max_eur": 504.5,
-      "apc_max_usd": 545.5,
+      "apc_max_eur": 504.75,
+      "apc_max_usd": 546.0,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -42453,7 +43351,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -42726,52 +43624,6 @@
       "author_guidelines_url": "https://riiad.org/index.php/riiad/en/information/authors",
       "article_records_exposed": null,
       "search_text": "revista internacional de investigacion en adicciones centros de integracion juvenil a c mx north america public aspects of medicine social pathology social and public welfare criminology en es cc by nc"
-    },
-    {
-      "id": "2bad17ad672147379302ad43b8cb4dd2",
-      "title": "Desenvolvimento e Meio Ambiente",
-      "publisher_name": "Universidade Federal do Paraná",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Environmental sciences"
-      ],
-      "subject_display": "Environmental sciences",
-      "languages": [
-        "ES",
-        "PT",
-        "FR",
-        "EN"
-      ],
-      "language_display": "ES, PT, FR, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Editorial review",
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Editorial review, Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Cariniana Network"
-      ],
-      "created_date": "2011-07-25T10:07:15Z",
-      "created_year": 2011,
-      "created_month": "2011-07",
-      "last_updated": "2026-11-05T12:30:29Z",
-      "website": "http://revistas.ufpr.br/made/index",
-      "author_guidelines_url": "http://revistas.ufpr.br/made/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "desenvolvimento e meio ambiente universidade federal do parana br south america environmental sciences es pt fr en cc by"
     },
     {
       "id": "f2018575b3cc4f7bb9bae044c9510616",
@@ -43937,50 +44789,6 @@
       "author_guidelines_url": "https://journal-digitallife.com/submit-an-article/for-authors/",
       "article_records_exposed": null,
       "search_text": "journal of digital life sankei digital inc jp asia science en cc by"
-    },
-    {
-      "id": "f55470413bf9413cb4a9b924f9e57185",
-      "title": "Cedamaz",
-      "publisher_name": "Universidad Nacional de Loja",
-      "country": "EC",
-      "continent": "South America",
-      "subjects": [
-        "Environmental sciences",
-        "Botany",
-        "Forestry",
-        "Engineering (General). Civil engineering (General)"
-      ],
-      "subject_display": "Environmental sciences · Botany",
-      "languages": [
-        "ES",
-        "EN"
-      ],
-      "language_display": "ES, EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-05-16T16:32:10Z",
-      "created_year": 2022,
-      "created_month": "2022-05",
-      "last_updated": "2026-11-04T02:27:06Z",
-      "website": "https://revistas.unl.edu.ec/index.php/cedamaz",
-      "author_guidelines_url": "https://revistas.unl.edu.ec/index.php/cedamaz/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "cedamaz universidad nacional de loja ec south america environmental sciences botany forestry engineering general civil engineering general es en cc by nc nd"
     },
     {
       "id": "6a3b6d1201ae41a684af76f1123eb95d",
@@ -46870,7 +47678,7 @@
       "apc_has": true,
       "apc_native_display": "4000 UAH",
       "apc_max_eur": 81.96,
-      "apc_max_usd": 88.57,
+      "apc_max_usd": 88.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -46914,7 +47722,7 @@
       "apc_has": true,
       "apc_native_display": "4000 UAH",
       "apc_max_eur": 81.96,
-      "apc_max_usd": 88.57,
+      "apc_max_usd": 88.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -47003,7 +47811,7 @@
       "apc_has": true,
       "apc_native_display": "1300 UAH",
       "apc_max_eur": 26.64,
-      "apc_max_usd": 28.78,
+      "apc_max_usd": 28.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -48506,7 +49314,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -50918,49 +51726,6 @@
       "search_text": "jisuanji gongcheng editorial office of computer engineering cn asia computer engineering computer hardware computer software en zh cc by nc nd"
     },
     {
-      "id": "eefd3c6b5c2246449ff6e47ced91d180",
-      "title": "Latin American Journal of European Studies",
-      "publisher_name": "LACES",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "International relations",
-        "Law of Europe"
-      ],
-      "subject_display": "International relations · Law of Europe",
-      "languages": [
-        "PT",
-        "EN",
-        "ES"
-      ],
-      "language_display": "PT, EN, ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-09-07T08:37:16Z",
-      "created_year": 2024,
-      "created_month": "2024-09",
-      "last_updated": "2026-10-27T23:23:50Z",
-      "website": "https://eurolatinstudies.com/en/past-editions/",
-      "author_guidelines_url": "https://eurolatinstudies.com/en/guidelines-for-authors-journal/",
-      "article_records_exposed": null,
-      "search_text": "latin american journal of european studies laces br south america international relations law of europe pt en es cc by nc"
-    },
-    {
       "id": "9a623d35cfe843a2a0a258b1658df5cc",
       "title": "БМУ жарчысы",
       "publisher_name": "Bishkek State University named after Academician Kusein Karasaev",
@@ -52902,7 +53667,7 @@
       "apc_has": true,
       "apc_native_display": "9000 PKR",
       "apc_max_eur": 30.1,
-      "apc_max_usd": 32.59,
+      "apc_max_usd": 32.56,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -53730,47 +54495,6 @@
       "search_text": "erciyes universitesi iktisadi ve idari bilimler fakultesi dergisi erciyes university tr asia finance en tr cc by"
     },
     {
-      "id": "cc2085952d4741cebd0875c389a9a945",
-      "title": "Bulgarian Numismatic Journal",
-      "publisher_name": "Provias",
-      "country": "BG",
-      "continent": "Europe",
-      "subjects": [
-        "Ancient history"
-      ],
-      "subject_display": "Ancient history",
-      "languages": [
-        "EN",
-        "BG"
-      ],
-      "language_display": "EN, BG",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-10-24T16:24:55Z",
-      "created_year": 2026,
-      "created_month": "2026-10",
-      "last_updated": "2026-10-24T16:24:55Z",
-      "website": "https://bulgnj.com/index.php/e-journal/index",
-      "author_guidelines_url": "https://bulgnj.com/index.php/e-journal/authorguidelines",
-      "article_records_exposed": null,
-      "search_text": "bulgarian numismatic journal provias bg europe ancient history en bg cc by nc nd"
-    },
-    {
       "id": "2cf33dfb52d14161b50f864b65640825",
       "title": "Байкальский медицинский журнал",
       "publisher_name": "Irkutsk State Medical University",
@@ -54396,51 +55120,6 @@
       "search_text": "analele stiintifice ale universitatii ovidius constanta seria matematica sciendo pl europe mathematics en cc by nc nd"
     },
     {
-      "id": "b5389760e6624cb5b6685a33c5f70535",
-      "title": "Journal of Primary Education",
-      "publisher_name": "Universitas Islam Negeri Fatmawati Sukarno Bengkulu",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Social sciences (General)",
-        "Education"
-      ],
-      "subject_display": "Social sciences (General) · Education",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2026-06-16T01:02:17Z",
-      "created_year": 2026,
-      "created_month": "2026-06",
-      "last_updated": "2026-10-23T03:58:03Z",
-      "website": "https://ejournal.uinfasbengkulu.ac.id/index.php/jpe/index",
-      "author_guidelines_url": "https://ejournal.uinfasbengkulu.ac.id/index.php/jpe/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of primary education universitas islam negeri fatmawati sukarno bengkulu id asia social sciences general education en id cc by"
-    },
-    {
       "id": "8a8e945453054c0a92d1c39e279638af",
       "title": "Revista de Epidemiologia e Saúde Pública",
       "publisher_name": "Centro Universitário FMABC",
@@ -54522,52 +55201,6 @@
       "author_guidelines_url": "https://psicologiaiberoamericana.ibero.mx/index.php/psicologia/about/submissions",
       "article_records_exposed": null,
       "search_text": "psicologia iberoamericana universidad iberoamericana mx north america psychology en es cc by"
-    },
-    {
-      "id": "dc2912a31364436d8c80160685afa6b8",
-      "title": "Brazilian Journal of Motor Behavior",
-      "publisher_name": "Brazilian Society of Motor Behavior - SOCIBRACOM",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Medical physics. Medical radiology. Nuclear medicine",
-        "Other systems of medicine",
-        "General works"
-      ],
-      "subject_display": "Medical physics. Medical radiology. Nuclear medicine · Other systems of medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2025-09-24T08:38:58Z",
-      "created_year": 2025,
-      "created_month": "2025-09",
-      "last_updated": "2026-10-22T19:21:46Z",
-      "website": "https://socibracom.com/bjmb/index.php/bjmb/index",
-      "author_guidelines_url": "https://socibracom.com/bjmb/index.php/bjmb/about/submissions#journaldescription",
-      "article_records_exposed": null,
-      "search_text": "brazilian journal of motor behavior brazilian society of motor behavior socibracom br south america medical physics medical radiology nuclear medicine other systems of medicine general works en cc by nc nd"
     },
     {
       "id": "ad52eb09137d4aa5ac5a3668582058e0",
@@ -54672,8 +55305,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12900 RUB",
-      "apc_max_eur": 143.96,
-      "apc_max_usd": 155.46,
+      "apc_max_eur": 143.16,
+      "apc_max_usd": 155.1,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -54710,8 +55343,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8700 RUB",
-      "apc_max_eur": 97.09,
-      "apc_max_usd": 104.84,
+      "apc_max_eur": 96.55,
+      "apc_max_usd": 104.6,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -54749,8 +55382,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "18850 RUB",
-      "apc_max_eur": 210.37,
-      "apc_max_usd": 227.16,
+      "apc_max_eur": 209.2,
+      "apc_max_usd": 226.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -55383,8 +56016,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 NGN",
-      "apc_max_eur": 27.52,
-      "apc_max_usd": 29.28,
+      "apc_max_eur": 27.2,
+      "apc_max_usd": 29.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -56267,7 +56900,7 @@
       "apc_has": true,
       "apc_native_display": "35000 PKR",
       "apc_max_eur": 117.04,
-      "apc_max_usd": 126.73,
+      "apc_max_usd": 126.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -58861,47 +59494,6 @@
       "search_text": "silloges associacao nacional de historia secao rio grande do sul gt acervos br south america museums collectors and collecting diplomatics archives seals es pt fr en cc by"
     },
     {
-      "id": "c0074fa1bd104d72bf03dfbc8dab50e0",
-      "title": "Production",
-      "publisher_name": "Associação Brasileira de Engenharia de Produção (ABEPRO)",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Industrial productivity",
-        "Industrial engineering. Management engineering"
-      ],
-      "subject_display": "Industrial productivity · Industrial engineering. Management engineering",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-05-16T12:40:28Z",
-      "created_year": 2025,
-      "created_month": "2025-05",
-      "last_updated": "2026-10-19T17:18:11Z",
-      "website": "https://prod.org.br/",
-      "author_guidelines_url": "https://prod.org.br/instructions#instructions-to-authors",
-      "article_records_exposed": null,
-      "search_text": "production associacao brasileira de engenharia de producao abepro br south america industrial productivity industrial engineering management engineering en cc by"
-    },
-    {
       "id": "d3d12cfff64a49388132663f90b99914",
       "title": "مجلة جامعة المهرة للعلوم الإنسانية",
       "publisher_name": "University of Mahra",
@@ -58922,8 +59514,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 YER / 50 USD",
-      "apc_max_eur": 97.62,
-      "apc_max_usd": 105.67,
+      "apc_max_eur": 97.73,
+      "apc_max_usd": 105.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -61197,8 +61789,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 RUB",
-      "apc_max_eur": 446.4,
-      "apc_max_usd": 482.04,
+      "apc_max_eur": 443.92,
+      "apc_max_usd": 480.92,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -64621,7 +65213,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.79,
+      "apc_max_eur": 32.78,
       "apc_max_usd": 35.43,
       "author_retains": true,
       "peer_review_types": [
@@ -69336,7 +69928,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -69420,7 +70012,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1600 EGP",
-      "apc_max_eur": 27.46,
+      "apc_max_eur": 27.43,
       "apc_max_usd": 29.67,
       "author_retains": true,
       "peer_review_types": [
@@ -72583,8 +73175,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 121.08,
-      "apc_max_usd": 130.92,
+      "apc_max_eur": 121.14,
+      "apc_max_usd": 131.04,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -73421,7 +74013,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -73814,8 +74406,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "30000 KZT",
-      "apc_max_eur": 60.54,
-      "apc_max_usd": 65.46,
+      "apc_max_eur": 60.57,
+      "apc_max_usd": 65.52,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -74840,8 +75432,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15300 RUB",
-      "apc_max_eur": 170.75,
-      "apc_max_usd": 184.38,
+      "apc_max_eur": 169.8,
+      "apc_max_usd": 183.95,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75564,7 +76156,7 @@
       "apc_has": true,
       "apc_native_display": "13000 PKR",
       "apc_max_eur": 43.47,
-      "apc_max_usd": 47.07,
+      "apc_max_usd": 47.03,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75731,7 +76323,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75774,7 +76366,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75857,7 +76449,7 @@
       "apc_has": true,
       "apc_native_display": "13000 PKR",
       "apc_max_eur": 43.47,
-      "apc_max_usd": 47.07,
+      "apc_max_usd": 47.03,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -77326,8 +77918,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "230000 KZT",
-      "apc_max_eur": 464.14,
-      "apc_max_usd": 501.86,
+      "apc_max_eur": 464.37,
+      "apc_max_usd": 502.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -78386,7 +78978,7 @@
       "apc_has": true,
       "apc_native_display": "400000 IQD",
       "apc_max_eur": 243.6,
-      "apc_max_usd": 264.0,
+      "apc_max_usd": 263.6,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -80510,7 +81102,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.49,
+      "apc_max_eur": 51.42,
       "apc_max_usd": 55.63,
       "author_retains": false,
       "peer_review_types": [
@@ -83419,7 +84011,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3500 EGP",
-      "apc_max_eur": 60.07,
+      "apc_max_eur": 59.99,
       "apc_max_usd": 64.91,
       "author_retains": true,
       "peer_review_types": [
@@ -85380,8 +85972,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 78.12,
-      "apc_max_usd": 84.36,
+      "apc_max_eur": 77.69,
+      "apc_max_usd": 84.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -85759,7 +86351,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -90809,48 +91401,6 @@
       "search_text": "russian academy of sciences federal center of theoretical and applied sociology ru europe science ru cc by"
     },
     {
-      "id": "807598e58cb048a991afb5fbe0371aea",
-      "title": "Academia Lasalliana Journal of Education and Humanities",
-      "publisher_name": "De La Salle University - Dasmarinas",
-      "country": "PH",
-      "continent": "Asia",
-      "subjects": [
-        "Social Sciences",
-        "Education"
-      ],
-      "subject_display": "Social Sciences · Education",
-      "languages": [
-        "TL",
-        "EN"
-      ],
-      "language_display": "TL, EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-06-16T11:15:25Z",
-      "created_year": 2022,
-      "created_month": "2022-06",
-      "last_updated": "2026-09-17T10:55:30Z",
-      "website": "https://www.dlsud.edu.ph/aljeh/",
-      "author_guidelines_url": "https://www.dlsud.edu.ph/aljeh/#author",
-      "article_records_exposed": null,
-      "search_text": "academia lasalliana journal of education and humanities de la salle university dasmarinas ph asia social sciences education tl en cc by nc"
-    },
-    {
       "id": "d3ff36e377854f9891eb8eff7fd2d87a",
       "title": "Nepal Journal of Biotechnology",
       "publisher_name": "Biotechnology Society of Nepal",
@@ -90890,44 +91440,6 @@
       "author_guidelines_url": "https://nepjb.com/index.php/NJB/about/submissions",
       "article_records_exposed": null,
       "search_text": "nepal journal of biotechnology biotechnology society of nepal np asia biotechnology biochemistry en cc by"
-    },
-    {
-      "id": "4756210d911940e3926132aa70845fdc",
-      "title": "Professional Health Journal",
-      "publisher_name": "PPPM STIKES Banyuwangi",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Nursing"
-      ],
-      "subject_display": "Nursing",
-      "languages": [
-        "ID"
-      ],
-      "language_display": "ID",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2020-06-04T07:31:23Z",
-      "created_year": 2020,
-      "created_month": "2020-06",
-      "last_updated": "2026-09-17T10:55:30Z",
-      "website": "https://www.ojsstikesbanyuwangi.com/index.php/PHJ/index",
-      "author_guidelines_url": "https://www.ojsstikesbanyuwangi.com/index.php/PHJ/Makeasubmission",
-      "article_records_exposed": null,
-      "search_text": "professional health journal pppm stikes banyuwangi id asia nursing id cc by sa"
     },
     {
       "id": "a7d196b2e8314e4889c8e305dd2a4056",
@@ -91220,47 +91732,6 @@
       "author_guidelines_url": "https://pytlit.chnu.edu.ua/about/submissions",
       "article_records_exposed": null,
       "search_text": "pitanna literaturoznavstva yuriy fedkovych chernivtsi national university ua europe language and literature fr pl de uk en cc by"
-    },
-    {
-      "id": "2ee75ca34a0c466c9847253e6ed34160",
-      "title": "Jurnal Dinamika Akuntansi dan Bisnis",
-      "publisher_name": "Universitas Syiah Kuala",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Accounting. Bookkeeping"
-      ],
-      "subject_display": "Accounting. Bookkeeping",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "1500000 IDR",
-      "apc_max_eur": 75.45,
-      "apc_max_usd": 81.49,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2016-12-01T09:05:08Z",
-      "created_year": 2016,
-      "created_month": "2016-12",
-      "last_updated": "2026-09-17T10:55:30Z",
-      "website": "http://jurnal.usk.ac.id/JDAB/index",
-      "author_guidelines_url": "http://jurnal.usk.ac.id/JDAB/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "jurnal dinamika akuntansi dan bisnis universitas syiah kuala id asia accounting bookkeeping id en cc by sa"
     },
     {
       "id": "f4277b00191c4a70983490e77c8865c3",
@@ -91964,7 +92435,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -92007,7 +92478,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -92051,7 +92522,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -92092,7 +92563,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -100685,7 +101156,7 @@
       "apc_has": true,
       "apc_native_display": "12000 RSD",
       "apc_max_eur": 102.0,
-      "apc_max_usd": 110.42,
+      "apc_max_usd": 110.29,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -101196,7 +101667,7 @@
       "apc_has": true,
       "apc_native_display": "1700 UAH",
       "apc_max_eur": 34.83,
-      "apc_max_usd": 37.64,
+      "apc_max_usd": 37.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -102462,8 +102933,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -103619,7 +104090,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 EGP / 300 USD",
-      "apc_max_eur": 343.24,
+      "apc_max_eur": 342.82,
       "apc_max_usd": 370.9,
       "author_retains": false,
       "peer_review_types": [
@@ -104469,7 +104940,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -105365,8 +105836,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "65000 KZT",
-      "apc_max_eur": 131.17,
-      "apc_max_usd": 141.83,
+      "apc_max_eur": 131.23,
+      "apc_max_usd": 141.96,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -105528,7 +105999,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -105612,8 +106083,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "85000 NGN",
-      "apc_max_eur": 58.48,
-      "apc_max_usd": 62.22,
+      "apc_max_eur": 57.8,
+      "apc_max_usd": 62.3,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -106070,8 +106541,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 RUB",
-      "apc_max_eur": 334.8,
-      "apc_max_usd": 361.53,
+      "apc_max_eur": 332.94,
+      "apc_max_usd": 360.69,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -106815,7 +107286,7 @@
       "apc_has": true,
       "apc_native_display": "15000 PKR",
       "apc_max_eur": 50.16,
-      "apc_max_usd": 54.32,
+      "apc_max_usd": 54.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -111438,8 +111909,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12900 RUB",
-      "apc_max_eur": 143.96,
-      "apc_max_usd": 155.46,
+      "apc_max_eur": 143.16,
+      "apc_max_usd": 155.1,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -113757,8 +114228,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -114688,7 +115159,7 @@
       "apc_has": true,
       "apc_native_display": "200000 IQD",
       "apc_max_eur": 121.8,
-      "apc_max_usd": 132.0,
+      "apc_max_usd": 131.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -114812,7 +115283,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -116913,7 +117384,7 @@
       "apc_has": true,
       "apc_native_display": "100 USD / 28000 PKR",
       "apc_max_eur": 93.63,
-      "apc_max_usd": 101.39,
+      "apc_max_usd": 101.3,
       "author_retains": true,
       "peer_review_types": [
         "Triple-Anonymous Peer Review"
@@ -118450,7 +118921,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -118668,8 +119139,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 78.12,
-      "apc_max_usd": 84.36,
+      "apc_max_eur": 77.69,
+      "apc_max_usd": 84.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -120722,7 +121193,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -121821,8 +122292,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 RUB / 650 EUR",
-      "apc_max_eur": 669.6,
-      "apc_max_usd": 723.06,
+      "apc_max_eur": 665.88,
+      "apc_max_usd": 721.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -123320,47 +123791,6 @@
       "search_text": "journal of sport and health science elsevier nl europe sports sports medicine en cc by cc by nc nd"
     },
     {
-      "id": "b93f8c90fdd5468ba38e7656a2f166bf",
-      "title": "Jurnal Agripet",
-      "publisher_name": "Animal Husbandry Department, The Faculty of Agriculture, Syiah Kuala University",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Animal culture"
-      ],
-      "subject_display": "Animal culture",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "1000000 IDR",
-      "apc_max_eur": 50.3,
-      "apc_max_usd": 54.33,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2016-02-10T14:28:29Z",
-      "created_year": 2016,
-      "created_month": "2016-02",
-      "last_updated": "2026-09-17T10:54:56Z",
-      "website": "https://jurnal.usk.ac.id/agripet",
-      "author_guidelines_url": "https://jurnal.usk.ac.id/agripet/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "jurnal agripet animal husbandry department the faculty of agriculture syiah kuala university id asia animal culture en id cc by"
-    },
-    {
       "id": "81e536ded99c48cc98b3196cd0c31168",
       "title": "OASIS",
       "publisher_name": "Universidad Externado de Colombia",
@@ -124411,8 +124841,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 MAD",
-      "apc_max_eur": 90.86,
-      "apc_max_usd": 98.4,
+      "apc_max_eur": 90.84,
+      "apc_max_usd": 98.23,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -126939,8 +127369,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "6400 RUB",
-      "apc_max_eur": 71.42,
-      "apc_max_usd": 77.13,
+      "apc_max_eur": 71.03,
+      "apc_max_usd": 76.95,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -131511,8 +131941,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 121.08,
-      "apc_max_usd": 130.92,
+      "apc_max_eur": 121.14,
+      "apc_max_usd": 131.04,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -131601,7 +132031,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.49,
+      "apc_max_eur": 51.42,
       "apc_max_usd": 55.63,
       "author_retains": true,
       "peer_review_types": [
@@ -133570,8 +134000,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 121.08,
-      "apc_max_usd": 130.92,
+      "apc_max_eur": 121.14,
+      "apc_max_usd": 131.04,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -133949,7 +134379,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -135044,7 +135474,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -137653,8 +138083,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "70000 KZT",
-      "apc_max_eur": 141.26,
-      "apc_max_usd": 152.74,
+      "apc_max_eur": 141.33,
+      "apc_max_usd": 152.88,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -138435,48 +138865,6 @@
       "author_guidelines_url": "https://dgsjournal.org/information-for-authors/",
       "article_records_exposed": null,
       "search_text": "disability and the global south the critical institute mt europe social sciences political science es en cc by"
-    },
-    {
-      "id": "1046e204fdde47e295feaa8280a643f4",
-      "title": "Jurnal Transformative",
-      "publisher_name": "Universitas Brawijaya",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Political institutions and public administration (General)",
-        "Political science (General)"
-      ],
-      "subject_display": "Political institutions and public administration (General) · Political science (General)",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-06-19T12:09:26Z",
-      "created_year": 2019,
-      "created_month": "2019-06",
-      "last_updated": "2026-09-17T10:54:45Z",
-      "website": "https://transformative.ub.ac.id/index.php/jtr/index",
-      "author_guidelines_url": "https://transformative.ub.ac.id/index.php/jtr/about/submissions#onlineSubmissions",
-      "article_records_exposed": null,
-      "search_text": "jurnal transformative universitas brawijaya id asia political institutions and public administration general political science general en id cc by nc"
     },
     {
       "id": "3f05e5a55308412bb70595c24a6c2fd8",
@@ -148416,7 +148804,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -155883,7 +156271,7 @@
       "apc_has": true,
       "apc_native_display": "160000 IQD",
       "apc_max_eur": 97.44,
-      "apc_max_usd": 105.6,
+      "apc_max_usd": 105.44,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -157365,7 +157753,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -157581,7 +157969,7 @@
       "apc_has": true,
       "apc_native_display": "300000 IQD",
       "apc_max_eur": 182.7,
-      "apc_max_usd": 198.0,
+      "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -159439,8 +159827,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "64000 KZT",
-      "apc_max_eur": 129.15,
-      "apc_max_usd": 139.65,
+      "apc_max_eur": 129.22,
+      "apc_max_usd": 139.78,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -167893,8 +168281,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -168888,7 +169276,7 @@
       "apc_has": true,
       "apc_native_display": "2000 UAH",
       "apc_max_eur": 40.98,
-      "apc_max_usd": 44.28,
+      "apc_max_usd": 44.29,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -170572,7 +170960,7 @@
       "apc_has": true,
       "apc_native_display": "125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -170614,7 +171002,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -170657,7 +171045,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -172269,7 +172657,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -172711,91 +173099,6 @@
       "author_guidelines_url": "https://www.elsevier.com/journals/sleep-medicine-x/2590-1427/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "sleep medicine x elsevier nl europe specialties of internal medicine en cc by cc by nc cc by nc nd"
-    },
-    {
-      "id": "42f25545a692463493c45a67c3d8ecbd",
-      "title": "Veritas: Jurnal Teologi dan Pelayanan",
-      "publisher_name": "Sekolah Tinggi Teologi SAAT",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Philosophy. Psychology. Religion",
-        "Christianity"
-      ],
-      "subject_display": "Philosophy. Psychology. Religion · Christianity",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2020-03-02T15:22:30Z",
-      "created_year": 2020,
-      "created_month": "2020-03",
-      "last_updated": "2026-09-17T10:54:15Z",
-      "website": "https://ojs.seabs.ac.id/index.php/Veritas/",
-      "author_guidelines_url": "https://ojs.seabs.ac.id/index.php/Veritas/authorguide",
-      "article_records_exposed": null,
-      "search_text": "veritas jurnal teologi dan pelayanan sekolah tinggi teologi saat id asia philosophy psychology religion christianity id en cc by nc sa"
-    },
-    {
-      "id": "2d8b799dac1840bfaa4dfea6bf2d3cb5",
-      "title": "Journal of Vocational Health Studies",
-      "publisher_name": "Universitas Airlangga",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine",
-        "Microbiology"
-      ],
-      "subject_display": "Medicine · Microbiology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-01-24T03:26:38Z",
-      "created_year": 2020,
-      "created_month": "2020-01",
-      "last_updated": "2026-09-17T10:54:15Z",
-      "website": "https://e-journal.unair.ac.id/jvhs",
-      "author_guidelines_url": "https://e-journal.unair.ac.id/JVHS/Submissionprocess#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of vocational health studies universitas airlangga id asia medicine microbiology en cc by nc sa"
     },
     {
       "id": "086fc3b580794cdeb6dfa7e6020c3091",
@@ -174150,8 +174453,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -176813,7 +177116,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -177844,49 +178147,6 @@
       "author_guidelines_url": "https://www.imrpress.com/journal/FBE/page/instructions",
       "article_records_exposed": null,
       "search_text": "frontiers in bioscience elite imr press sg asia environmental sciences microbiology en cc by"
-    },
-    {
-      "id": "4d30aa38973242e7b449c8fccea00491",
-      "title": "Journal of Yeungnam Medical Science",
-      "publisher_name": "Yeungnam University College of Medicine, Yeungnam University Institute Medical Science",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PMC",
-        "https://synapse.koreamed.org/journals/2109/"
-      ],
-      "created_date": "2022-04-19T13:54:49Z",
-      "created_year": 2022,
-      "created_month": "2022-04",
-      "last_updated": "2026-09-17T10:54:10Z",
-      "website": "https://e-jyms.org/",
-      "author_guidelines_url": "https://e-jyms.org/authors/authors.php",
-      "article_records_exposed": null,
-      "search_text": "journal of yeungnam medical science yeungnam university college of medicine yeungnam university institute medical science kr asia medicine en cc by nc"
     },
     {
       "id": "61765e9eb7dc4ad3905f83e89f659ef7",
@@ -180233,7 +180493,7 @@
       "apc_has": true,
       "apc_native_display": "500000 IQD",
       "apc_max_eur": 304.5,
-      "apc_max_usd": 330.0,
+      "apc_max_usd": 329.5,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -189484,49 +189744,6 @@
       "search_text": "malaysian journal of international relations department of international and strategic studies university of malaya malaysia my asia international relations en cc by"
     },
     {
-      "id": "188fe8349e2040539677f6fda2dbf775",
-      "title": "Journal of Korean Medical Science",
-      "publisher_name": "xmlink",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "900000 KRW",
-      "apc_max_eur": 631.32,
-      "apc_max_usd": 681.89,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PMC",
-        "Scholars Portal"
-      ],
-      "created_date": "2019-09-09T09:57:09Z",
-      "created_year": 2019,
-      "created_month": "2019-09",
-      "last_updated": "2026-09-17T10:53:59Z",
-      "website": "https://www.jkms.org",
-      "author_guidelines_url": "https://www.jkms.org/index.php?main=instruction",
-      "article_records_exposed": null,
-      "search_text": "journal of korean medical science xmlink kr asia medicine general en cc by nc"
-    },
-    {
       "id": "cbf7251bf5824549a327ebca0ee667ba",
       "title": "Intensif: Jurnal Ilmiah Penelitian Teknologi dan Penerapan Sistem Informasi",
       "publisher_name": "Universitas Nusantara PGRI Kediri",
@@ -191018,49 +191235,6 @@
       "search_text": "journal of the geological survey of brazil servico geologico do brasil cprm br south america geology en cc by"
     },
     {
-      "id": "75351873a5ab4a08b1dc4ecb125cc586",
-      "title": "Amerta Nutrition",
-      "publisher_name": "Universitas Airlangga",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Nutrition. Foods and food supply"
-      ],
-      "subject_display": "Nutrition. Foods and food supply",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "3000000 IDR",
-      "apc_max_eur": 150.9,
-      "apc_max_usd": 162.98,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS"
-      ],
-      "created_date": "2019-02-28T11:05:45Z",
-      "created_year": 2019,
-      "created_month": "2019-02",
-      "last_updated": "2026-09-17T10:53:57Z",
-      "website": "https://e-journal.unair.ac.id/AMNT",
-      "author_guidelines_url": "https://e-journal.unair.ac.id/AMNT/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "amerta nutrition universitas airlangga id asia nutrition foods and food supply en id cc by sa"
-    },
-    {
       "id": "0f53182de741423eb409a5415f29f08e",
       "title": "Integers",
       "publisher_name": "Integers",
@@ -191678,7 +191852,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -192837,7 +193011,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -202491,8 +202665,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 78.12,
-      "apc_max_usd": 84.36,
+      "apc_max_eur": 77.69,
+      "apc_max_usd": 84.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -205177,8 +205351,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "45000 NGN",
-      "apc_max_eur": 30.96,
-      "apc_max_usd": 32.94,
+      "apc_max_eur": 30.6,
+      "apc_max_usd": 32.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -207904,8 +208078,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 KZT",
-      "apc_max_eur": 10.09,
-      "apc_max_usd": 10.91,
+      "apc_max_eur": 10.1,
+      "apc_max_usd": 10.92,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -211787,7 +211961,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.81,
+      "apc_max_eur": 85.7,
       "apc_max_usd": 92.72,
       "author_retains": true,
       "peer_review_types": [
@@ -212816,8 +212990,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 111.6,
-      "apc_max_usd": 120.51,
+      "apc_max_eur": 110.98,
+      "apc_max_usd": 120.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -216924,7 +217098,7 @@
       "apc_has": true,
       "apc_native_display": "110000 IQD",
       "apc_max_eur": 66.99,
-      "apc_max_usd": 72.6,
+      "apc_max_usd": 72.49,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -220760,7 +220934,7 @@
       "apc_has": true,
       "apc_native_display": "141000 RSD / 1200 EUR",
       "apc_max_eur": 1200.0,
-      "apc_max_usd": 1297.48,
+      "apc_max_usd": 1296.12,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -223536,8 +223710,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "950 UAH",
-      "apc_max_eur": 19.47,
-      "apc_max_usd": 21.03,
+      "apc_max_eur": 19.46,
+      "apc_max_usd": 21.04,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -228365,7 +228539,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -229527,8 +229701,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1200 MAD",
-      "apc_max_eur": 109.03,
-      "apc_max_usd": 118.08,
+      "apc_max_eur": 109.01,
+      "apc_max_usd": 117.88,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -234478,7 +234652,7 @@
       "apc_has": true,
       "apc_native_display": "125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -234601,8 +234775,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6250 RUB",
-      "apc_max_eur": 69.75,
-      "apc_max_usd": 75.32,
+      "apc_max_eur": 69.36,
+      "apc_max_usd": 75.14,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -238034,8 +238208,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.9,
-      "apc_max_usd": 109.1,
+      "apc_max_eur": 100.95,
+      "apc_max_usd": 109.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -238747,7 +238921,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -239289,7 +239463,7 @@
       "apc_has": true,
       "apc_native_display": "225000 IQD",
       "apc_max_eur": 137.02,
-      "apc_max_usd": 148.5,
+      "apc_max_usd": 148.28,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -239633,7 +239807,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -240101,7 +240275,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "450 EGP",
-      "apc_max_eur": 7.72,
+      "apc_max_eur": 7.71,
       "apc_max_usd": 8.35,
       "author_retains": true,
       "peer_review_types": [
@@ -242570,7 +242744,7 @@
       "apc_has": true,
       "apc_native_display": "10000 RSD",
       "apc_max_eur": 85.0,
-      "apc_max_usd": 92.02,
+      "apc_max_usd": 91.91,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -243273,7 +243447,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 EGP",
-      "apc_max_eur": 20.59,
+      "apc_max_eur": 20.57,
       "apc_max_usd": 22.25,
       "author_retains": true,
       "peer_review_types": [
@@ -243483,7 +243657,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1750 EGP",
-      "apc_max_eur": 30.03,
+      "apc_max_eur": 30.0,
       "apc_max_usd": 32.45,
       "author_retains": true,
       "peer_review_types": [
@@ -254727,8 +254901,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "9900 RUB",
-      "apc_max_eur": 110.48,
-      "apc_max_usd": 119.3,
+      "apc_max_eur": 109.87,
+      "apc_max_usd": 119.03,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -257159,7 +257333,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -259194,8 +259368,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 UAH",
-      "apc_max_eur": 51.23,
-      "apc_max_usd": 55.35,
+      "apc_max_eur": 51.22,
+      "apc_max_usd": 55.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -261850,7 +262024,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -263204,8 +263378,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10500 UAH",
-      "apc_max_eur": 215.16,
-      "apc_max_usd": 232.49,
+      "apc_max_eur": 215.13,
+      "apc_max_usd": 232.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -265120,7 +265294,7 @@
       "apc_has": true,
       "apc_native_display": "40000 IQD",
       "apc_max_eur": 24.36,
-      "apc_max_usd": 26.4,
+      "apc_max_usd": 26.36,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -267054,7 +267228,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2450 EGP",
-      "apc_max_eur": 42.05,
+      "apc_max_eur": 42.0,
       "apc_max_usd": 45.44,
       "author_retains": false,
       "peer_review_types": [
@@ -270638,7 +270812,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -270924,7 +271098,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -275069,7 +275243,7 @@
       "apc_has": true,
       "apc_native_display": "8000 PKR",
       "apc_max_eur": 26.75,
-      "apc_max_usd": 28.97,
+      "apc_max_usd": 28.94,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -276319,7 +276493,7 @@
       "apc_has": true,
       "apc_native_display": "1500 NPR",
       "apc_max_eur": 9.32,
-      "apc_max_usd": 10.07,
+      "apc_max_usd": 10.06,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -278112,8 +278286,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -280476,7 +280650,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -284601,8 +284775,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 111.6,
-      "apc_max_usd": 120.51,
+      "apc_max_eur": 110.98,
+      "apc_max_usd": 120.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -284728,7 +284902,7 @@
       "apc_has": true,
       "apc_native_display": "300000 IQD / 100 USD",
       "apc_max_eur": 182.7,
-      "apc_max_usd": 198.0,
+      "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -304618,7 +304792,7 @@
       "apc_has": true,
       "apc_native_display": "8000 PKR",
       "apc_max_eur": 26.75,
-      "apc_max_usd": 28.97,
+      "apc_max_usd": 28.94,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -310551,7 +310725,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.79,
+      "apc_max_eur": 32.78,
       "apc_max_usd": 35.43,
       "author_retains": true,
       "peer_review_types": [
@@ -315514,8 +315688,8 @@
       "license_display": "Publisher's own license",
       "apc_has": true,
       "apc_native_display": "800 RUB",
-      "apc_max_eur": 8.93,
-      "apc_max_usd": 9.64,
+      "apc_max_eur": 8.88,
+      "apc_max_usd": 9.62,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -318304,7 +318478,7 @@
       "apc_has": true,
       "apc_native_display": "115000 IQD",
       "apc_max_eur": 70.03,
-      "apc_max_usd": 75.9,
+      "apc_max_usd": 75.78,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -324219,8 +324393,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 UAH",
-      "apc_max_eur": 122.95,
-      "apc_max_usd": 132.85,
+      "apc_max_eur": 122.93,
+      "apc_max_usd": 132.88,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -324307,8 +324481,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "42000 RUB",
-      "apc_max_eur": 468.72,
-      "apc_max_usd": 506.14,
+      "apc_max_eur": 466.12,
+      "apc_max_usd": 504.97,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -340131,8 +340305,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 USD / 20000 YER / 25000 YER",
-      "apc_max_eur": 97.62,
-      "apc_max_usd": 105.67,
+      "apc_max_eur": 97.73,
+      "apc_max_usd": 105.65,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -340611,8 +340785,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1275 UAH",
-      "apc_max_eur": 26.13,
-      "apc_max_usd": 28.23,
+      "apc_max_eur": 26.12,
+      "apc_max_usd": 28.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -343115,8 +343289,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 RUB",
-      "apc_max_eur": 558.0,
-      "apc_max_usd": 602.55,
+      "apc_max_eur": 554.9,
+      "apc_max_usd": 601.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -345573,8 +345747,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.64,
-      "apc_max_usd": 21.96,
+      "apc_max_eur": 20.4,
+      "apc_max_usd": 21.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -348472,8 +348646,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -353990,7 +354164,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -355365,7 +355539,7 @@
       "apc_has": true,
       "apc_native_display": "15000 PKR",
       "apc_max_eur": 50.16,
-      "apc_max_usd": 54.32,
+      "apc_max_usd": 54.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -356305,8 +356479,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "750 MAD",
-      "apc_max_eur": 68.14,
-      "apc_max_usd": 73.8,
+      "apc_max_eur": 68.13,
+      "apc_max_usd": 73.68,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -356675,8 +356849,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -357272,8 +357446,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -358393,8 +358567,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -358434,8 +358608,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 NGN",
-      "apc_max_eur": 17.2,
-      "apc_max_usd": 18.3,
+      "apc_max_eur": 17.0,
+      "apc_max_usd": 18.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -364579,7 +364753,7 @@
       "apc_has": true,
       "apc_native_display": "13000 PKR",
       "apc_max_eur": 43.47,
-      "apc_max_usd": 47.07,
+      "apc_max_usd": 47.03,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -379838,8 +380012,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 121.08,
-      "apc_max_usd": 130.92,
+      "apc_max_eur": 121.14,
+      "apc_max_usd": 131.04,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -381359,7 +381533,7 @@
       "apc_has": true,
       "apc_native_display": "50000 IQD",
       "apc_max_eur": 30.45,
-      "apc_max_usd": 33.0,
+      "apc_max_usd": 32.95,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -381567,8 +381741,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "6400 RUB",
-      "apc_max_eur": 71.42,
-      "apc_max_usd": 77.13,
+      "apc_max_eur": 71.03,
+      "apc_max_usd": 76.95,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -389134,7 +389308,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -390078,7 +390252,7 @@
       "apc_has": true,
       "apc_native_display": "450 UAH",
       "apc_max_eur": 9.22,
-      "apc_max_usd": 9.96,
+      "apc_max_usd": 9.97,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -392680,7 +392854,7 @@
       "apc_has": true,
       "apc_native_display": "1300 UAH",
       "apc_max_eur": 26.64,
-      "apc_max_usd": 28.78,
+      "apc_max_usd": 28.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -398277,45 +398451,6 @@
       "search_text": "sriwijaya international journal of dynamic economics and business fakultas ekonomi universitas sriwijaya id asia business en cc by sa"
     },
     {
-      "id": "5cbb8d7a96f74e299edae81c4af03039",
-      "title": "Jurnal Tribologi",
-      "publisher_name": "Malaysian Tribology Society",
-      "country": "MY",
-      "continent": "Asia",
-      "subjects": [
-        "Technology",
-        "Mechanical engineering and machinery"
-      ],
-      "subject_display": "Technology · Mechanical engineering and machinery",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2016-02-16T13:35:11Z",
-      "created_year": 2016,
-      "created_month": "2016-02",
-      "last_updated": "2026-09-17T10:50:41Z",
-      "website": "http://jurnaltribologi.mytribos.org",
-      "author_guidelines_url": "http://jurnaltribologi.mytribos.org/guide.html",
-      "article_records_exposed": null,
-      "search_text": "jurnal tribologi malaysian tribology society my asia technology mechanical engineering and machinery en cc by nc"
-    },
-    {
       "id": "e44239e0ed0f4e95898945b1a1aba038",
       "title": "Electronic Journal of Qualitative Theory of Differential Equations",
       "publisher_name": "University of Szeged",
@@ -398974,7 +399109,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -400493,7 +400628,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -400868,7 +401003,7 @@
       "apc_has": true,
       "apc_native_display": "7000 PKR",
       "apc_max_eur": 23.41,
-      "apc_max_usd": 25.35,
+      "apc_max_usd": 25.33,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -402255,8 +402390,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -404627,8 +404762,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30 USD / 300 LYD",
-      "apc_max_eur": 42.7,
-      "apc_max_usd": 46.19,
+      "apc_max_eur": 42.78,
+      "apc_max_usd": 46.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -406043,7 +406178,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -406206,7 +406341,7 @@
       "apc_has": true,
       "apc_native_display": "15000 PKR",
       "apc_max_eur": 50.16,
-      "apc_max_usd": 54.32,
+      "apc_max_usd": 54.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -406747,8 +406882,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 111.6,
-      "apc_max_usd": 120.51,
+      "apc_max_eur": 110.98,
+      "apc_max_usd": 120.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -408478,8 +408613,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "49000 RUB",
-      "apc_max_eur": 546.84,
-      "apc_max_usd": 590.5,
+      "apc_max_eur": 543.8,
+      "apc_max_usd": 589.13,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -409803,7 +409938,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -411851,7 +411986,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1100 EGP",
-      "apc_max_eur": 18.88,
+      "apc_max_eur": 18.86,
       "apc_max_usd": 20.4,
       "author_retains": true,
       "peer_review_types": [
@@ -413538,8 +413673,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -414783,7 +414918,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -414996,7 +415131,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -417558,7 +417693,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -418668,8 +418803,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "3940 RUB",
-      "apc_max_eur": 43.97,
-      "apc_max_usd": 47.48,
+      "apc_max_eur": 43.73,
+      "apc_max_usd": 47.37,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -419240,7 +419375,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.49,
+      "apc_max_eur": 51.42,
       "apc_max_usd": 55.63,
       "author_retains": true,
       "peer_review_types": [
@@ -419329,7 +419464,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -419411,7 +419546,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -422187,7 +422322,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.91,
+      "apc_max_eur": 42.85,
       "apc_max_usd": 46.36,
       "author_retains": true,
       "peer_review_types": [
@@ -425194,7 +425329,7 @@
       "apc_has": true,
       "apc_native_display": "75000 IQD",
       "apc_max_eur": 45.67,
-      "apc_max_usd": 49.5,
+      "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -431421,7 +431556,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -433072,7 +433207,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -434112,7 +434247,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -434316,7 +434451,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -434358,7 +434493,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -435920,7 +436055,7 @@
       "apc_has": true,
       "apc_native_display": "1700 UAH",
       "apc_max_eur": 34.83,
-      "apc_max_usd": 37.64,
+      "apc_max_usd": 37.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -436044,7 +436179,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "850 EGP",
-      "apc_max_eur": 14.59,
+      "apc_max_eur": 14.57,
       "apc_max_usd": 15.76,
       "author_retains": true,
       "peer_review_types": [
@@ -438544,7 +438679,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.91,
+      "apc_max_eur": 42.85,
       "apc_max_usd": 46.36,
       "author_retains": true,
       "peer_review_types": [
@@ -441919,7 +442054,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -444835,8 +444970,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 RUB",
-      "apc_max_eur": 279.0,
-      "apc_max_usd": 301.27,
+      "apc_max_eur": 277.45,
+      "apc_max_usd": 300.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -447792,7 +447927,7 @@
       "apc_has": true,
       "apc_native_display": "75000 IQD",
       "apc_max_eur": 45.67,
-      "apc_max_usd": 49.5,
+      "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -449241,7 +449376,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -456526,8 +456661,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -458256,7 +458391,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 EGP",
-      "apc_max_eur": 27.46,
+      "apc_max_eur": 27.43,
       "apc_max_usd": 29.67,
       "author_retains": true,
       "peer_review_types": [
@@ -463900,8 +464035,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "550 GHS / 40 USD",
-      "apc_max_eur": 42.6,
-      "apc_max_usd": 46.24,
+      "apc_max_eur": 42.63,
+      "apc_max_usd": 46.19,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -478993,7 +479128,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -481133,7 +481268,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -482830,7 +482965,7 @@
       "apc_has": true,
       "apc_native_display": "2000 UAH",
       "apc_max_eur": 40.98,
-      "apc_max_usd": 44.28,
+      "apc_max_usd": 44.29,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -483549,8 +483684,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.9,
-      "apc_max_usd": 109.1,
+      "apc_max_eur": 100.95,
+      "apc_max_usd": 109.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -484571,7 +484706,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3500 EGP",
-      "apc_max_eur": 60.07,
+      "apc_max_eur": 59.99,
       "apc_max_usd": 64.91,
       "author_retains": true,
       "peer_review_types": [
@@ -487004,8 +487139,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.9,
-      "apc_max_usd": 109.1,
+      "apc_max_eur": 100.95,
+      "apc_max_usd": 109.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -491667,7 +491802,7 @@
       "apc_has": true,
       "apc_native_display": "110000 IQD",
       "apc_max_eur": 66.99,
-      "apc_max_usd": 72.6,
+      "apc_max_usd": 72.49,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -492643,7 +492778,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1400 EGP",
-      "apc_max_eur": 24.03,
+      "apc_max_eur": 24.0,
       "apc_max_usd": 25.96,
       "author_retains": true,
       "peer_review_types": [
@@ -492685,7 +492820,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -494811,7 +494946,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -495496,7 +495631,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -500768,8 +500903,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "850000 CLP",
-      "apc_max_eur": 765.0,
-      "apc_max_usd": 827.05,
+      "apc_max_eur": 762.45,
+      "apc_max_usd": 824.5,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -500942,7 +501077,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -503092,8 +503227,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "700 RUB",
-      "apc_max_eur": 7.81,
-      "apc_max_usd": 8.44,
+      "apc_max_eur": 7.77,
+      "apc_max_usd": 8.42,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -514344,8 +514479,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1625 UAH",
-      "apc_max_eur": 33.3,
-      "apc_max_usd": 35.98,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 35.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -517881,8 +518016,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -519255,8 +519390,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 YER / 50 USD",
-      "apc_max_eur": 78.1,
-      "apc_max_usd": 84.54,
+      "apc_max_eur": 78.18,
+      "apc_max_usd": 84.52,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -520345,7 +520480,7 @@
       "apc_has": true,
       "apc_native_display": "120000 IQD",
       "apc_max_eur": 73.08,
-      "apc_max_usd": 79.2,
+      "apc_max_usd": 79.08,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -521476,7 +521611,7 @@
       "apc_has": true,
       "apc_native_display": "300000 IQD",
       "apc_max_eur": 182.7,
-      "apc_max_usd": 198.0,
+      "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -521516,7 +521651,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -524887,8 +525022,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -524929,7 +525064,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -525011,8 +525146,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "18000 RUB",
-      "apc_max_eur": 200.88,
-      "apc_max_usd": 216.92,
+      "apc_max_eur": 199.76,
+      "apc_max_usd": 216.41,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -525514,7 +525649,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -526376,8 +526511,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "43750 RUB",
-      "apc_max_eur": 488.25,
-      "apc_max_usd": 527.23,
+      "apc_max_eur": 485.54,
+      "apc_max_usd": 526.01,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -527168,8 +527303,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "43750 RUB",
-      "apc_max_eur": 488.25,
-      "apc_max_usd": 527.23,
+      "apc_max_eur": 485.54,
+      "apc_max_usd": 526.01,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -528964,7 +529099,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -533007,7 +533142,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1200 EGP",
-      "apc_max_eur": 20.59,
+      "apc_max_eur": 20.57,
       "apc_max_usd": 22.25,
       "author_retains": true,
       "peer_review_types": [
@@ -536940,7 +537075,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -540859,7 +540994,7 @@
       "apc_has": true,
       "apc_native_display": "8000 PKR",
       "apc_max_eur": 26.75,
-      "apc_max_usd": 28.97,
+      "apc_max_usd": 28.94,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -543638,7 +543773,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -550918,8 +551053,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3800 RUB",
-      "apc_max_eur": 42.41,
-      "apc_max_usd": 45.79,
+      "apc_max_eur": 42.17,
+      "apc_max_usd": 45.69,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -557916,8 +558051,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -558246,8 +558381,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -560080,7 +560215,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -560506,7 +560641,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": false,
       "peer_review_types": [
@@ -560790,7 +560925,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1800 EGP",
-      "apc_max_eur": 30.89,
+      "apc_max_eur": 30.85,
       "apc_max_usd": 33.38,
       "author_retains": true,
       "peer_review_types": [
@@ -561508,7 +561643,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2700 EGP",
-      "apc_max_eur": 46.34,
+      "apc_max_eur": 46.28,
       "apc_max_usd": 50.07,
       "author_retains": true,
       "peer_review_types": [
@@ -561927,8 +562062,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "4000 BDT",
-      "apc_max_eur": 29.62,
-      "apc_max_usd": 32.07,
+      "apc_max_eur": 29.6,
+      "apc_max_usd": 32.01,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -567551,7 +567686,7 @@
       "apc_has": true,
       "apc_native_display": "25000 PKR",
       "apc_max_eur": 83.6,
-      "apc_max_usd": 90.53,
+      "apc_max_usd": 90.45,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -568044,7 +568179,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -568084,7 +568219,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2300 EGP",
-      "apc_max_eur": 39.47,
+      "apc_max_eur": 39.42,
       "apc_max_usd": 42.65,
       "author_retains": true,
       "peer_review_types": [
@@ -568494,8 +568629,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "26000 RUB",
-      "apc_max_eur": 290.16,
-      "apc_max_usd": 313.33,
+      "apc_max_eur": 288.55,
+      "apc_max_usd": 312.6,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -569898,7 +570033,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "300 EGP",
-      "apc_max_eur": 5.15,
+      "apc_max_eur": 5.14,
       "apc_max_usd": 5.56,
       "author_retains": true,
       "peer_review_types": [
@@ -569941,7 +570076,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.74,
+      "apc_max_eur": 25.71,
       "apc_max_usd": 27.82,
       "author_retains": true,
       "peer_review_types": [
@@ -576772,8 +576907,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "45500 RUB",
-      "apc_max_eur": 507.78,
-      "apc_max_usd": 548.32,
+      "apc_max_eur": 504.96,
+      "apc_max_usd": 547.05,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -579234,8 +579369,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 YER",
-      "apc_max_eur": 78.1,
-      "apc_max_usd": 84.54,
+      "apc_max_eur": 78.18,
+      "apc_max_usd": 84.52,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -579814,7 +579949,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -580769,8 +580904,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "990 RUB",
-      "apc_max_eur": 11.05,
-      "apc_max_usd": 11.93,
+      "apc_max_eur": 10.99,
+      "apc_max_usd": 11.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -585065,8 +585200,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30 EUR / 1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -586108,7 +586243,7 @@
       "apc_has": true,
       "apc_native_display": "350 EUR / 700 BAM",
       "apc_max_eur": 357.9,
-      "apc_max_usd": 387.41,
+      "apc_max_usd": 387.28,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -586998,7 +587133,7 @@
       "apc_has": true,
       "apc_native_display": "250000 IQD",
       "apc_max_eur": 152.25,
-      "apc_max_usd": 165.0,
+      "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -587881,7 +588016,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -588354,7 +588489,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -588946,7 +589081,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -592501,7 +592636,7 @@
       "apc_has": true,
       "apc_native_display": "2000 UAH",
       "apc_max_eur": 40.98,
-      "apc_max_usd": 44.28,
+      "apc_max_usd": 44.29,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -592756,7 +592891,7 @@
       "apc_has": true,
       "apc_native_display": "350000 IQD",
       "apc_max_eur": 213.15,
-      "apc_max_usd": 231.0,
+      "apc_max_usd": 230.65,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -593870,8 +594005,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "53000 RUB",
-      "apc_max_eur": 591.48,
-      "apc_max_usd": 638.7,
+      "apc_max_eur": 588.19,
+      "apc_max_usd": 637.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -596095,7 +596230,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -599104,7 +599239,7 @@
       "apc_has": true,
       "apc_native_display": "25000 RSD",
       "apc_max_eur": 212.5,
-      "apc_max_usd": 230.05,
+      "apc_max_usd": 229.77,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -601761,46 +601896,6 @@
       "author_guidelines_url": "http://www.krcp-ksn.org/authors/sub01.html",
       "article_records_exposed": null,
       "search_text": "kidney research and clinical practice the korean society of nephrology kr asia internal medicine specialties of internal medicine ko en cc by nc nd"
-    },
-    {
-      "id": "d72d97bc09fe45c49c36de2f2574da31",
-      "title": "Multitek Indonesia",
-      "publisher_name": "Universitas Muhammadiyah Ponorogo",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Engineering (General). Civil engineering (General)"
-      ],
-      "subject_display": "Engineering (General). Civil engineering (General)",
-      "languages": [
-        "ID"
-      ],
-      "language_display": "ID",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-08-07T15:03:43Z",
-      "created_year": 2017,
-      "created_month": "2017-08",
-      "last_updated": "2026-09-17T10:46:37Z",
-      "website": "http://journal.umpo.ac.id/index.php/multitek",
-      "author_guidelines_url": "https://journal.umpo.ac.id/index.php/multitek/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "multitek indonesia universitas muhammadiyah ponorogo id asia engineering general civil engineering general id cc by nc sa"
     },
     {
       "id": "ffaa6c3449f94bdc8cc7258fcc08e4ea",
@@ -605577,8 +605672,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 121.08,
-      "apc_max_usd": 130.92,
+      "apc_max_eur": 121.14,
+      "apc_max_usd": 131.04,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -605950,7 +606045,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2175 EGP",
-      "apc_max_eur": 37.33,
+      "apc_max_eur": 37.28,
       "apc_max_usd": 40.34,
       "author_retains": true,
       "peer_review_types": [
@@ -605991,7 +606086,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "599 EGP",
-      "apc_max_eur": 10.28,
+      "apc_max_eur": 10.27,
       "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
@@ -607948,7 +608043,7 @@
       "apc_has": true,
       "apc_native_display": "650000 IQD",
       "apc_max_eur": 395.85,
-      "apc_max_usd": 429.0,
+      "apc_max_usd": 428.35,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -609907,7 +610002,7 @@
       "apc_has": true,
       "apc_native_display": "2200 UAH",
       "apc_max_eur": 45.08,
-      "apc_max_usd": 48.71,
+      "apc_max_usd": 48.72,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -610152,8 +610247,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 KZT",
-      "apc_max_eur": 10.09,
-      "apc_max_usd": 10.91,
+      "apc_max_eur": 10.1,
+      "apc_max_usd": 10.92,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -611132,7 +611227,7 @@
       "apc_has": true,
       "apc_native_display": "10 EUR / 800 UAH",
       "apc_max_eur": 16.39,
-      "apc_max_usd": 17.71,
+      "apc_max_usd": 17.72,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -614040,8 +614135,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "200 PEN",
-      "apc_max_eur": 53.08,
-      "apc_max_usd": 57.47,
+      "apc_max_eur": 53.09,
+      "apc_max_usd": 57.41,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -614296,7 +614391,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1300 EGP",
-      "apc_max_eur": 22.31,
+      "apc_max_eur": 22.28,
       "apc_max_usd": 24.11,
       "author_retains": true,
       "peer_review_types": [
@@ -618771,8 +618866,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -625902,8 +625997,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 NGN",
-      "apc_max_eur": 27.52,
-      "apc_max_usd": 29.28,
+      "apc_max_eur": 27.2,
+      "apc_max_usd": 29.32,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -630277,7 +630372,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -632433,7 +632528,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.81,
+      "apc_max_eur": 85.7,
       "apc_max_usd": 92.72,
       "author_retains": true,
       "peer_review_types": [
@@ -644138,8 +644233,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -646810,7 +646905,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2200 EGP",
-      "apc_max_eur": 37.76,
+      "apc_max_eur": 37.71,
       "apc_max_usd": 40.8,
       "author_retains": false,
       "peer_review_types": [
@@ -646935,7 +647030,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "750 EGP",
-      "apc_max_eur": 12.87,
+      "apc_max_eur": 12.86,
       "apc_max_usd": 13.91,
       "author_retains": false,
       "peer_review_types": [
@@ -647573,51 +647668,6 @@
       "author_guidelines_url": "https://freeandequaljournal.org/site/author-guidelines/",
       "article_records_exposed": null,
       "search_text": "free equal open library of humanities gb europe political science philosophy general en cc by"
-    },
-    {
-      "id": "ce67002c39b24197a43fe9bc7c1eda23",
-      "title": "Journal of Architectural Research and Design Studies",
-      "publisher_name": "Universitas Islam Indonesia",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Architecture"
-      ],
-      "subject_display": "Architecture",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2024-12-16T18:49:24Z",
-      "created_year": 2024,
-      "created_month": "2024-12",
-      "last_updated": "2026-09-17T10:45:37Z",
-      "website": "https://journal.uii.ac.id/jards",
-      "author_guidelines_url": "https://journal.uii.ac.id/jards/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "journal of architectural research and design studies universitas islam indonesia id asia architecture id en cc by sa"
     },
     {
       "id": "5eb5c0b5d887472aab7875462b36a047",
@@ -649742,7 +649792,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -652708,8 +652758,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "40000 RUB",
-      "apc_max_eur": 446.4,
-      "apc_max_usd": 482.04,
+      "apc_max_eur": 443.92,
+      "apc_max_usd": 480.92,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -653850,7 +653900,7 @@
       "apc_has": true,
       "apc_native_display": "10000 PKR",
       "apc_max_eur": 33.44,
-      "apc_max_usd": 36.21,
+      "apc_max_usd": 36.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -669007,7 +669057,7 @@
       "apc_has": true,
       "apc_native_display": "25000 PKR",
       "apc_max_eur": 83.6,
-      "apc_max_usd": 90.53,
+      "apc_max_usd": 90.45,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -670389,8 +670439,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -671808,7 +671858,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -674101,7 +674151,7 @@
       "apc_has": true,
       "apc_native_display": "1200 UAH",
       "apc_max_eur": 24.59,
-      "apc_max_usd": 26.57,
+      "apc_max_usd": 26.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -682027,8 +682077,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "3000 TWD",
-      "apc_max_eur": 83.89,
-      "apc_max_usd": 90.88,
+      "apc_max_eur": 83.92,
+      "apc_max_usd": 90.83,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -683477,7 +683527,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 EGP",
-      "apc_max_eur": 1.72,
+      "apc_max_eur": 1.71,
       "apc_max_usd": 1.85,
       "author_retains": true,
       "peer_review_types": [
@@ -686102,7 +686152,7 @@
       "apc_has": true,
       "apc_native_display": "85000 IQD",
       "apc_max_eur": 51.76,
-      "apc_max_usd": 56.1,
+      "apc_max_usd": 56.02,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -688299,7 +688349,7 @@
       "apc_has": true,
       "apc_native_display": "125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -688932,47 +688982,6 @@
       "author_guidelines_url": "https://rijcs.journals.ekb.eg/journal/authors.note",
       "article_records_exposed": null,
       "search_text": "magallat rayat al dawliyyat lil ulum al tigariyyat raya higher institute of management and foreign trade in new damietta eg africa business en ar cc by nc"
-    },
-    {
-      "id": "1be55fa4dd6b418baadc3884d02887f1",
-      "title": "GIS Odyssey Journal",
-      "publisher_name": "SILGIS Association",
-      "country": "PL",
-      "continent": "Europe",
-      "subjects": [
-        "Forestry",
-        "Environmental sciences"
-      ],
-      "subject_display": "Forestry · Environmental sciences",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-01-14T15:08:05Z",
-      "created_year": 2025,
-      "created_month": "2025-01",
-      "last_updated": "2026-09-17T10:44:43Z",
-      "website": "https://www.gisjournal.us.edu.pl",
-      "author_guidelines_url": "https://www.gisjournal.us.edu.pl/index.php/gis-odyssey-journal/authorguidelines",
-      "article_records_exposed": null,
-      "search_text": "gis odyssey journal silgis association pl europe forestry environmental sciences en cc by"
     },
     {
       "id": "f956ed7e147946528a5a0c4109f7c451",
@@ -689944,8 +689953,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -690589,8 +690598,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 RUB",
-      "apc_max_eur": 558.0,
-      "apc_max_usd": 602.55,
+      "apc_max_eur": 554.9,
+      "apc_max_usd": 601.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -690759,7 +690768,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD / 200 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -693585,8 +693594,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 RUB",
-      "apc_max_eur": 1116.0,
-      "apc_max_usd": 1205.1,
+      "apc_max_eur": 1109.8,
+      "apc_max_usd": 1202.3,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -699073,8 +699082,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 SYP",
-      "apc_max_eur": 379.3,
-      "apc_max_usd": 410.35,
+      "apc_max_eur": 379.95,
+      "apc_max_usd": 410.75,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -700276,7 +700285,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.32,
+      "apc_max_eur": 34.28,
       "apc_max_usd": 37.09,
       "author_retains": false,
       "peer_review_types": [
@@ -703456,7 +703465,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -703498,7 +703507,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -705976,7 +705985,7 @@
       "apc_has": true,
       "apc_native_display": "125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -706016,7 +706025,7 @@
       "apc_has": true,
       "apc_native_display": "400000 IQD",
       "apc_max_eur": 243.6,
-      "apc_max_usd": 264.0,
+      "apc_max_usd": 263.6,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -710380,7 +710389,7 @@
       "apc_has": true,
       "apc_native_display": "2000 UAH",
       "apc_max_eur": 40.98,
-      "apc_max_usd": 44.28,
+      "apc_max_usd": 44.29,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -710708,7 +710717,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -711493,8 +711502,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -711860,7 +711869,7 @@
       "apc_has": true,
       "apc_native_display": "5000 NPR",
       "apc_max_eur": 31.06,
-      "apc_max_usd": 33.56,
+      "apc_max_usd": 33.55,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -711985,7 +711994,7 @@
       "apc_has": true,
       "apc_native_display": "300000 IQD",
       "apc_max_eur": 182.7,
-      "apc_max_usd": 198.0,
+      "apc_max_usd": 197.7,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -713154,7 +713163,7 @@
       "apc_has": true,
       "apc_native_display": "6000 PKR",
       "apc_max_eur": 20.06,
-      "apc_max_usd": 21.73,
+      "apc_max_usd": 21.71,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -714435,8 +714444,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "35000 RUB",
-      "apc_max_eur": 390.6,
-      "apc_max_usd": 421.78,
+      "apc_max_eur": 388.43,
+      "apc_max_usd": 420.81,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -716357,8 +716366,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1500 MAD",
-      "apc_max_eur": 136.28,
-      "apc_max_usd": 147.59,
+      "apc_max_eur": 136.26,
+      "apc_max_usd": 147.35,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -719624,8 +719633,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 RUB",
-      "apc_max_eur": 66.96,
-      "apc_max_usd": 72.31,
+      "apc_max_eur": 66.59,
+      "apc_max_usd": 72.14,
       "author_retains": true,
       "peer_review_types": [
         "Open peer review"
@@ -721598,8 +721607,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -721638,8 +721647,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -724652,7 +724661,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -725484,7 +725493,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -735607,7 +735616,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -735648,8 +735657,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 RUB",
-      "apc_max_eur": 66.96,
-      "apc_max_usd": 72.31,
+      "apc_max_eur": 66.59,
+      "apc_max_usd": 72.14,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -741053,8 +741062,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -743323,7 +743332,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.69,
+      "apc_max_eur": 28.68,
       "apc_max_usd": 31.0,
       "author_retains": true,
       "peer_review_types": [
@@ -744603,7 +744612,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -749995,7 +750004,7 @@
       "apc_has": true,
       "apc_native_display": "525 UAH",
       "apc_max_eur": 10.76,
-      "apc_max_usd": 11.62,
+      "apc_max_usd": 11.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -751112,8 +751121,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "28000 RUB",
-      "apc_max_eur": 312.48,
-      "apc_max_usd": 337.43,
+      "apc_max_eur": 310.74,
+      "apc_max_usd": 336.64,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -752792,7 +752801,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "4000 EGP",
-      "apc_max_eur": 68.65,
+      "apc_max_eur": 68.56,
       "apc_max_usd": 74.18,
       "author_retains": true,
       "peer_review_types": [
@@ -755325,7 +755334,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -755851,7 +755860,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -762411,8 +762420,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "22000 RUB",
-      "apc_max_eur": 245.52,
-      "apc_max_usd": 265.12,
+      "apc_max_eur": 244.16,
+      "apc_max_usd": 264.51,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -765864,8 +765873,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -765946,7 +765955,7 @@
       "apc_has": true,
       "apc_native_display": "7000 PKR",
       "apc_max_eur": 23.41,
-      "apc_max_usd": 25.35,
+      "apc_max_usd": 25.33,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -771166,7 +771175,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.74,
+      "apc_max_eur": 25.71,
       "apc_max_usd": 27.82,
       "author_retains": true,
       "peer_review_types": [
@@ -775961,7 +775970,7 @@
       "apc_has": true,
       "apc_native_display": "800 UAH",
       "apc_max_eur": 16.39,
-      "apc_max_usd": 17.71,
+      "apc_max_usd": 17.72,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -784651,7 +784660,7 @@
       "apc_has": true,
       "apc_native_display": "500000 IQD",
       "apc_max_eur": 304.5,
-      "apc_max_usd": 330.0,
+      "apc_max_usd": 329.5,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -784821,7 +784830,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -788564,8 +788573,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -792137,8 +792146,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "6600 RUB",
-      "apc_max_eur": 73.66,
-      "apc_max_usd": 79.54,
+      "apc_max_eur": 73.25,
+      "apc_max_usd": 79.35,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -792390,8 +792399,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.36,
-      "apc_max_usd": 43.64,
+      "apc_max_eur": 40.38,
+      "apc_max_usd": 43.68,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -797989,7 +797998,7 @@
       "apc_has": true,
       "apc_native_display": "6500 KZT",
       "apc_max_eur": 13.12,
-      "apc_max_usd": 14.18,
+      "apc_max_usd": 14.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -799285,7 +799294,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -813542,7 +813551,7 @@
       "apc_has": true,
       "apc_native_display": "125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -814040,7 +814049,7 @@
       "apc_has": true,
       "apc_native_display": "75000 IQD",
       "apc_max_eur": 45.67,
-      "apc_max_usd": 49.5,
+      "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -814937,7 +814946,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 EGP",
-      "apc_max_eur": 8.58,
+      "apc_max_eur": 8.57,
       "apc_max_usd": 9.27,
       "author_retains": true,
       "peer_review_types": [
@@ -816534,7 +816543,7 @@
       "apc_has": true,
       "apc_native_display": "15000 PKR",
       "apc_max_eur": 50.16,
-      "apc_max_usd": 54.32,
+      "apc_max_usd": 54.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -816697,7 +816706,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.32,
+      "apc_max_eur": 34.28,
       "apc_max_usd": 37.09,
       "author_retains": true,
       "peer_review_types": [
@@ -818018,7 +818027,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -824974,8 +824983,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "3940 RUB",
-      "apc_max_eur": 43.97,
-      "apc_max_usd": 47.48,
+      "apc_max_eur": 43.73,
+      "apc_max_usd": 47.37,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -825709,7 +825718,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.91,
+      "apc_max_eur": 42.85,
       "apc_max_usd": 46.36,
       "author_retains": true,
       "peer_review_types": [
@@ -825751,7 +825760,7 @@
       "apc_has": true,
       "apc_native_display": "75000 IQD",
       "apc_max_eur": 45.67,
-      "apc_max_usd": 49.5,
+      "apc_max_usd": 49.42,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -825923,7 +825932,7 @@
       "apc_has": true,
       "apc_native_display": "800 UAH",
       "apc_max_eur": 16.39,
-      "apc_max_usd": 17.71,
+      "apc_max_usd": 17.72,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -832269,7 +832278,7 @@
       "apc_has": true,
       "apc_native_display": "50 USD / 125000 IQD",
       "apc_max_eur": 76.12,
-      "apc_max_usd": 82.5,
+      "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -832883,7 +832892,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6500 EGP",
-      "apc_max_eur": 111.55,
+      "apc_max_eur": 111.42,
       "apc_max_usd": 120.54,
       "author_retains": true,
       "peer_review_types": [
@@ -837088,7 +837097,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "800 EGP",
-      "apc_max_eur": 13.73,
+      "apc_max_eur": 13.71,
       "apc_max_usd": 14.84,
       "author_retains": true,
       "peer_review_types": [
@@ -838674,8 +838683,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -845384,7 +845393,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2700 EGP",
-      "apc_max_eur": 46.34,
+      "apc_max_eur": 46.28,
       "apc_max_usd": 50.07,
       "author_retains": true,
       "peer_review_types": [
@@ -846815,7 +846824,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -847669,8 +847678,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.74,
-      "apc_max_usd": 33.21,
+      "apc_max_eur": 30.73,
+      "apc_max_usd": 33.22,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -855709,7 +855718,7 @@
       "apc_has": true,
       "apc_native_display": "2000 UAH",
       "apc_max_eur": 40.98,
-      "apc_max_usd": 44.28,
+      "apc_max_usd": 44.29,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -856536,7 +856545,7 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1200 EGP",
-      "apc_max_eur": 20.59,
+      "apc_max_eur": 20.57,
       "apc_max_usd": 22.25,
       "author_retains": true,
       "peer_review_types": [
@@ -863265,8 +863274,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "70500 RUB",
-      "apc_max_eur": 786.78,
-      "apc_max_usd": 849.6,
+      "apc_max_eur": 782.41,
+      "apc_max_usd": 847.62,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -866516,7 +866525,7 @@
       "apc_has": true,
       "apc_native_display": "150000 IQD",
       "apc_max_eur": 91.35,
-      "apc_max_usd": 99.0,
+      "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -874095,7 +874104,7 @@
       "apc_has": true,
       "apc_native_display": "20000 PKR",
       "apc_max_eur": 66.88,
-      "apc_max_usd": 72.42,
+      "apc_max_usd": 72.36,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -874264,7 +874273,7 @@
       "apc_has": true,
       "apc_native_display": "100000 IQD",
       "apc_max_eur": 60.9,
-      "apc_max_usd": 66.0,
+      "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -885138,8 +885147,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -893313,8 +893322,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "625 RUB",
-      "apc_max_eur": 6.97,
-      "apc_max_usd": 7.53,
+      "apc_max_eur": 6.94,
+      "apc_max_usd": 7.51,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -897948,8 +897957,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.76,
-      "apc_max_usd": 14.64,
+      "apc_max_eur": 13.6,
+      "apc_max_usd": 14.66,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -903813,7 +903822,7 @@
       "apc_has": true,
       "apc_native_display": "800 UAH",
       "apc_max_eur": 16.39,
-      "apc_max_usd": 17.71,
+      "apc_max_usd": 17.72,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -905419,7 +905428,7 @@
       "apc_has": true,
       "apc_native_display": "15000 PKR",
       "apc_max_eur": 50.16,
-      "apc_max_usd": 54.32,
+      "apc_max_usd": 54.27,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -910263,7 +910272,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.74,
+      "apc_max_eur": 25.71,
       "apc_max_usd": 27.82,
       "author_retains": true,
       "peer_review_types": [
@@ -917288,8 +917297,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -921177,8 +921186,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "35000 NGN",
-      "apc_max_eur": 24.08,
-      "apc_max_usd": 25.62,
+      "apc_max_eur": 23.8,
+      "apc_max_usd": 25.66,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -923204,7 +923213,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.81,
+      "apc_max_eur": 85.7,
       "apc_max_usd": 92.72,
       "author_retains": true,
       "peer_review_types": [
@@ -924421,7 +924430,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -926292,8 +926301,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "12000 RUB",
-      "apc_max_eur": 133.92,
-      "apc_max_usd": 144.61,
+      "apc_max_eur": 133.18,
+      "apc_max_usd": 144.28,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -927770,8 +927779,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 167.4,
-      "apc_max_usd": 180.76,
+      "apc_max_eur": 166.47,
+      "apc_max_usd": 180.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -930037,7 +930046,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.79,
+      "apc_max_eur": 32.78,
       "apc_max_usd": 35.43,
       "author_retains": false,
       "peer_review_types": [
@@ -930077,8 +930086,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 89.28,
-      "apc_max_usd": 96.41,
+      "apc_max_eur": 88.78,
+      "apc_max_usd": 96.18,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -931865,8 +931874,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.36,
-      "apc_max_usd": 43.64,
+      "apc_max_eur": 40.38,
+      "apc_max_usd": 43.68,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -932951,7 +932960,7 @@
       "apc_has": true,
       "apc_native_display": "1680 UAH",
       "apc_max_eur": 34.42,
-      "apc_max_usd": 37.2,
+      "apc_max_usd": 37.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -934809,8 +934818,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.64,
-      "apc_max_usd": 21.96,
+      "apc_max_eur": 20.4,
+      "apc_max_usd": 21.99,
       "author_retains": false,
       "peer_review_types": [
         "Editorial review",
@@ -939441,7 +939450,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -940865,7 +940874,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.25,
+      "apc_max_eur": 10.24,
       "apc_max_usd": 11.07,
       "author_retains": true,
       "peer_review_types": [
@@ -947605,7 +947614,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.79,
+      "apc_max_eur": 32.78,
       "apc_max_usd": 35.43,
       "author_retains": true,
       "peer_review_types": [
@@ -951675,8 +951684,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 RUB",
-      "apc_max_eur": 33.48,
-      "apc_max_usd": 36.15,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.07,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -954181,8 +954190,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2000 RUB",
-      "apc_max_eur": 22.32,
-      "apc_max_usd": 24.1,
+      "apc_max_eur": 22.2,
+      "apc_max_usd": 24.05,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -954932,8 +954941,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -956607,7 +956616,7 @@
       "apc_has": true,
       "apc_native_display": "1000 UAH",
       "apc_max_eur": 20.49,
-      "apc_max_usd": 22.14,
+      "apc_max_usd": 22.15,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -959719,7 +959728,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1850 EGP",
-      "apc_max_eur": 31.75,
+      "apc_max_eur": 31.71,
       "apc_max_usd": 34.31,
       "author_retains": true,
       "peer_review_types": [
@@ -964930,7 +964939,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.32,
+      "apc_max_eur": 34.28,
       "apc_max_usd": 37.09,
       "author_retains": true,
       "peer_review_types": [
@@ -971515,7 +971524,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1000 EGP",
-      "apc_max_eur": 17.16,
+      "apc_max_eur": 17.14,
       "apc_max_usd": 18.54,
       "author_retains": true,
       "peer_review_types": [
@@ -971983,7 +971992,7 @@
       "apc_has": true,
       "apc_native_display": "25000 PKR",
       "apc_max_eur": 83.6,
-      "apc_max_usd": 90.53,
+      "apc_max_usd": 90.45,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -972063,8 +972072,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.36,
-      "apc_max_usd": 43.64,
+      "apc_max_eur": 40.38,
+      "apc_max_usd": 43.68,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -973642,7 +973651,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 EGP",
-      "apc_max_eur": 1.72,
+      "apc_max_eur": 1.71,
       "apc_max_usd": 1.85,
       "author_retains": true,
       "peer_review_types": [
@@ -975628,7 +975637,7 @@
       "apc_has": true,
       "apc_native_display": "50000 IQD",
       "apc_max_eur": 30.45,
-      "apc_max_usd": 33.0,
+      "apc_max_usd": 32.95,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -978888,8 +978897,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -978928,8 +978937,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -978967,8 +978976,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979006,8 +979015,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 455.16,
-      "apc_max_usd": 492.42,
+      "apc_max_eur": 455.94,
+      "apc_max_usd": 492.9,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979337,8 +979346,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "25000 NGN",
-      "apc_max_eur": 17.2,
-      "apc_max_usd": 18.3,
+      "apc_max_eur": 17.0,
+      "apc_max_usd": 18.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -982054,7 +982063,7 @@
       "apc_has": true,
       "apc_native_display": "750000 IQD / 100 USD",
       "apc_max_eur": 456.75,
-      "apc_max_usd": 495.0,
+      "apc_max_usd": 494.25,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -982267,7 +982276,7 @@
       "apc_has": true,
       "apc_native_display": "1047 UAH",
       "apc_max_eur": 21.45,
-      "apc_max_usd": 23.18,
+      "apc_max_usd": 23.19,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -982752,8 +982761,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 NGN",
-      "apc_max_eur": 34.4,
-      "apc_max_usd": 36.6,
+      "apc_max_eur": 34.0,
+      "apc_max_usd": 36.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -985189,8 +985198,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1440 UAH",
-      "apc_max_eur": 29.51,
-      "apc_max_usd": 31.88,
+      "apc_max_eur": 29.5,
+      "apc_max_usd": 31.89,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
