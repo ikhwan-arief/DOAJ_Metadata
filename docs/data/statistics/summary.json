@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T17:48:41.847462+00:00",
+  "generated_at": "2026-12-08T17:25:22.792036+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23388,
-  "article_total": 14096055,
+  "journal_total": 23392,
+  "article_total": 14099005,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23388
+      "value": 23392
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14096055,
+      "value": 14099005,
       "detail": "Global DOAJ article total"
     },
     {
@@ -407,6 +407,7 @@
       "History of Italy",
       "History of Law",
       "History of Low Countries - Benelux Countries",
+      "History of Netherlands (Holland)",
       "History of Northern Europe. Scandinavia",
       "History of Oceania (South Seas)",
       "History of Poland",
@@ -868,7 +869,7 @@
       "items": [
         {
           "name": "No",
-          "value": 14611
+          "value": 14615
         },
         {
           "name": "Yes",
@@ -882,11 +883,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15173
+          "value": 15178
         },
         {
           "name": "No",
-          "value": 8215
+          "value": 8214
         }
       ]
     },
@@ -928,7 +929,7 @@
         },
         {
           "name": "TR",
-          "value": 722
+          "value": 724
         },
         {
           "name": "RU",
@@ -942,11 +943,11 @@
       "items": [
         {
           "name": "Europe",
-          "value": 10419
+          "value": 10420
         },
         {
           "name": "Asia",
-          "value": 6957
+          "value": 6960
         },
         {
           "name": "South America",
@@ -972,15 +973,15 @@
       "items": [
         {
           "name": "EN",
-          "value": 19712
+          "value": 19716
         },
         {
           "name": "ES",
-          "value": 4066
+          "value": 4067
         },
         {
           "name": "PT",
-          "value": 2262
+          "value": 2263
         },
         {
           "name": "FR",
@@ -996,7 +997,7 @@
         },
         {
           "name": "DE",
-          "value": 911
+          "value": 912
         },
         {
           "name": "IT",
@@ -1008,7 +1009,7 @@
         },
         {
           "name": "AR",
-          "value": 655
+          "value": 656
         }
       ]
     },
@@ -1022,7 +1023,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 985
+          "value": 987
         },
         {
           "name": "Education",
@@ -1064,7 +1065,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12133
+          "value": 12137
         },
         {
           "name": "CC BY-NC-ND",
@@ -1106,19 +1107,19 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15382
+          "value": 15386
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6387
+          "value": 6386
         },
         {
           "name": "Unspecified peer review",
-          "value": 1702
+          "value": 1703
         },
         {
           "name": "Editorial review",
-          "value": 486
+          "value": 489
         },
         {
           "name": "Open peer review",
@@ -1132,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20071
+          "value": 20075
         },
         {
           "name": "Handles",
@@ -1162,7 +1163,7 @@
         },
         {
           "name": "Portico",
-          "value": 4596
+          "value": 4597
         },
         {
           "name": "LOCKSS",
@@ -1170,7 +1171,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1948
+          "value": 1950
         },
         {
           "name": "PMC",
@@ -1219,7 +1220,7 @@
           "value": 143
         },
         {
-          "name": "Sciendo",
+          "name": "SpringerOpen",
           "value": 140
         }
       ]
@@ -1782,7 +1783,7 @@
             142,
             129,
             189,
-            169,
+            168,
             156,
             139,
             163,
@@ -1804,7 +1805,7 @@
             245,
             158,
             215,
-            36
+            41
           ]
         }
       ]
@@ -1847,7 +1848,7 @@
         },
         {
           "name": "TR",
-          "value": 722
+          "value": 724
         },
         {
           "name": "RU",
@@ -1867,11 +1868,11 @@
         },
         {
           "name": "NL",
-          "value": 498
+          "value": 499
         },
         {
           "name": "IN",
-          "value": 463
+          "value": 464
         },
         {
           "name": "CO",
@@ -1879,7 +1880,7 @@
         },
         {
           "name": "DE",
-          "value": 447
+          "value": 446
         },
         {
           "name": "FR",
@@ -2050,6 +2051,10 @@
           "value": 38
         },
         {
+          "name": "MD",
+          "value": 34
+        },
+        {
           "name": "LK",
           "value": 34
         },
@@ -2059,10 +2064,6 @@
         },
         {
           "name": "NP",
-          "value": 33
-        },
-        {
-          "name": "MD",
           "value": 33
         },
         {
@@ -2385,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-07T17:48:40.642580+00:00",
+    "fetched_at": "2026-12-08T17:25:21.428719+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
