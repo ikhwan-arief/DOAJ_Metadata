@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T17:25:22.792036+00:00",
+  "generated_at": "2026-12-09T03:01:43.194736+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23392,
-  "article_total": 14099005,
+  "journal_total": 23394,
+  "article_total": 14099799,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23392
+      "value": 23394
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14099005,
+      "value": 14099799,
       "detail": "Global DOAJ article total"
     },
     {
@@ -873,7 +873,7 @@
         },
         {
           "name": "Yes",
-          "value": 8777
+          "value": 8779
         }
       ]
     },
@@ -883,7 +883,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15178
+          "value": 15180
         },
         {
           "name": "No",
@@ -897,7 +897,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2698
+          "value": 2699
         },
         {
           "name": "GB",
@@ -921,7 +921,7 @@
         },
         {
           "name": "PL",
-          "value": 993
+          "value": 995
         },
         {
           "name": "CH",
@@ -943,7 +943,7 @@
       "items": [
         {
           "name": "Europe",
-          "value": 10420
+          "value": 10422
         },
         {
           "name": "Asia",
@@ -973,7 +973,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19716
+          "value": 19717
         },
         {
           "name": "ES",
@@ -989,7 +989,7 @@
         },
         {
           "name": "ID",
-          "value": 1782
+          "value": 1783
         },
         {
           "name": "RU",
@@ -1023,7 +1023,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 987
+          "value": 988
         },
         {
           "name": "Education",
@@ -1065,7 +1065,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12137
+          "value": 12136
         },
         {
           "name": "CC BY-NC-ND",
@@ -1073,11 +1073,11 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5140
+          "value": 5141
         },
         {
           "name": "CC BY-NC-SA",
-          "value": 2171
+          "value": 2173
         },
         {
           "name": "CC BY-SA",
@@ -1107,11 +1107,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15386
+          "value": 15388
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6386
+          "value": 6385
         },
         {
           "name": "Unspecified peer review",
@@ -1123,7 +1123,7 @@
         },
         {
           "name": "Open peer review",
-          "value": 415
+          "value": 414
         }
       ]
     },
@@ -1133,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20075
+          "value": 20078
         },
         {
           "name": "Handles",
@@ -1163,7 +1163,7 @@
         },
         {
           "name": "Portico",
-          "value": 4597
+          "value": 4596
         },
         {
           "name": "LOCKSS",
@@ -1797,7 +1797,7 @@
             206,
             158,
             171,
-            194,
+            193,
             187,
             186,
             198,
@@ -1805,7 +1805,7 @@
             245,
             158,
             215,
-            41
+            44
           ]
         }
       ]
@@ -1816,7 +1816,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2698
+          "value": 2699
         },
         {
           "name": "GB",
@@ -1840,7 +1840,7 @@
         },
         {
           "name": "PL",
-          "value": 993
+          "value": 995
         },
         {
           "name": "CH",
@@ -2163,10 +2163,6 @@
           "value": 11
         },
         {
-          "name": "AE",
-          "value": 10
-        },
-        {
           "name": "TZ",
           "value": 10
         },
@@ -2184,6 +2180,10 @@
         },
         {
           "name": "JO",
+          "value": 9
+        },
+        {
+          "name": "AE",
           "value": 9
         },
         {
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-08T17:25:21.428719+00:00",
+    "fetched_at": "2026-12-09T03:01:42.028027+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24

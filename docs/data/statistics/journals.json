@@ -1,8 +1,340 @@
 {
-  "generated_at": "2026-12-08T17:25:22.792036+00:00",
+  "generated_at": "2026-12-09T03:01:43.194736+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23392,
+  "item_count": 23394,
   "items": [
+    {
+      "id": "cfccba9d16e3402fb74203dceccc1a57",
+      "title": "Belaruskaâ Mova âk Zamežnaâ",
+      "publisher_name": "Wydawnictwa Uniwersytetu Warszawskiego",
+      "country": "PL",
+      "continent": "Europe",
+      "subjects": [
+        "Slavic languages. Baltic languages. Albanian languages",
+        "Language. Linguistic theory. Comparative grammar"
+      ],
+      "subject_display": "Slavic languages. Baltic languages. Albanian languages · Language. Linguistic theory. Comparative grammar",
+      "languages": [
+        "BE",
+        "EN",
+        "PL"
+      ],
+      "language_display": "BE, EN, PL",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-03-07T16:21:13Z",
+      "created_year": 2025,
+      "created_month": "2025-03",
+      "last_updated": "2026-12-08T23:02:58Z",
+      "website": "https://bmz.kb.uw.edu.pl/en",
+      "author_guidelines_url": "https://bmz.kb.uw.edu.pl/en/for-authors/",
+      "article_records_exposed": null,
+      "search_text": "belaruskaa mova ak zameznaa wydawnictwa uniwersytetu warszawskiego pl europe slavic languages baltic languages albanian languages language linguistic theory comparative grammar be en pl cc by nc nd"
+    },
+    {
+      "id": "dfc8a0deffa74cc1bd9c32f3e12bb2d5",
+      "title": "International Journal of Belarusian Glottodidactics",
+      "publisher_name": "University of Warsaw Press",
+      "country": "PL",
+      "continent": "Europe",
+      "subjects": [
+        "Slavic languages. Baltic languages. Albanian languages"
+      ],
+      "subject_display": "Slavic languages. Baltic languages. Albanian languages",
+      "languages": [
+        "PL",
+        "EN",
+        "BE"
+      ],
+      "language_display": "PL, EN, BE",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-08T22:59:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-08T22:59:15Z",
+      "website": "https://ijbg.uw.edu.pl/",
+      "author_guidelines_url": "https://ijbg.uw.edu.pl/subpage/rules-for-the-preparation-of-articles",
+      "article_records_exposed": null,
+      "search_text": "international journal of belarusian glottodidactics university of warsaw press pl europe slavic languages baltic languages albanian languages pl en be cc by nc"
+    },
+    {
+      "id": "82c2bfab5765478cb2569a31f7b9d444",
+      "title": "Kultura i Społeczeństwo",
+      "publisher_name": "Institute of Political Studies of the Polish Academy of Sciences",
+      "country": "PL",
+      "continent": "Europe",
+      "subjects": [
+        "Social Sciences",
+        "Political science"
+      ],
+      "subject_display": "Social Sciences · Political science",
+      "languages": [
+        "EN",
+        "PL"
+      ],
+      "language_display": "EN, PL",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-08T22:47:33Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-08T22:47:33Z",
+      "website": "https://czasopisma.isppan.waw.pl/kis",
+      "author_guidelines_url": "https://czasopisma.isppan.waw.pl/kis/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "kultura i spo eczenstwo institute of political studies of the polish academy of sciences pl europe social sciences political science en pl cc by nc sa"
+    },
+    {
+      "id": "c22f6e4b12504f35ae504f142a615942",
+      "title": "Al Basirah",
+      "publisher_name": "Kab. Wonogiri: Sekolah Tinggi Agama Islam Mulia Astuti Wonogiri",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "ID"
+      ],
+      "language_display": "ID",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "350000 IDR",
+      "apc_max_eur": 17.54,
+      "apc_max_usd": 19.02,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-08T22:33:00Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-08T22:33:00Z",
+      "website": "https://e-journal.staimaswonogiri.ac.id/index.php/albasirah/about",
+      "author_guidelines_url": "https://e-journal.staimaswonogiri.ac.id/index.php/albasirah/guidelines",
+      "article_records_exposed": null,
+      "search_text": "al basirah kab wonogiri sekolah tinggi agama islam mulia astuti wonogiri id asia islam id cc by nc sa"
+    },
+    {
+      "id": "9f76033436484c5190d96b99e1b632b4",
+      "title": "Journal of Cyber Security and Risk Auditing",
+      "publisher_name": "Smart Technologies Academic Press (STAP)",
+      "country": "JO",
+      "continent": "Asia",
+      "subjects": [
+        "Science"
+      ],
+      "subject_display": "Science",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "800 USD",
+      "apc_max_eur": 737.6,
+      "apc_max_usd": 800.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2026-03-09T12:57:12Z",
+      "created_year": 2026,
+      "created_month": "2026-03",
+      "last_updated": "2026-12-08T21:04:18Z",
+      "website": "https://jcsra.thestap.com/",
+      "author_guidelines_url": "https://jcsra.thestap.com/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of cyber security and risk auditing smart technologies academic press stap jo asia science en cc by"
+    },
+    {
+      "id": "913c51a78aef432cba78e030812ab964",
+      "title": "مجلة الأوراس لعلوم الرياضة",
+      "publisher_name": "Laboratory of Technological Sciences for Educational Sports Activities (LSTASE), Batna2 University",
+      "country": "DZ",
+      "continent": "Africa",
+      "subjects": [
+        "Sports"
+      ],
+      "subject_display": "Sports",
+      "languages": [
+        "AR",
+        "EN",
+        "FR"
+      ],
+      "language_display": "AR, EN, FR",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2026-11-17T19:35:37Z",
+      "created_year": 2026,
+      "created_month": "2026-11",
+      "last_updated": "2026-12-08T20:34:51Z",
+      "website": "https://ojs.univ-batna2.dz/index.php/ajss/en/index",
+      "author_guidelines_url": "https://ojs.univ-batna2.dz/index.php/ajss/en/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "laboratory of technological sciences for educational sports activities lstase batna2 university dz africa sports ar en fr cc by"
+    },
+    {
+      "id": "6a02f9bd6ad34490bed4015f75afc288",
+      "title": "Scientonomy",
+      "publisher_name": "Scientonomy Community",
+      "country": "CA",
+      "continent": "North America",
+      "subjects": [
+        "Philosophy. Psychology. Religion"
+      ],
+      "subject_display": "Philosophy. Psychology. Religion",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-03-08T17:17:58Z",
+      "created_year": 2019,
+      "created_month": "2019-03",
+      "last_updated": "2026-12-08T20:14:29Z",
+      "website": "http://www.scientojournal.com",
+      "author_guidelines_url": "https://scientojournal.com/index.php/scientonomy/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "scientonomy scientonomy community ca north america philosophy psychology religion en cc by nc sa"
+    },
+    {
+      "id": "b51943a69b29489f96f50040b4185d8d",
+      "title": "Comhumanitas",
+      "publisher_name": "Universidad de Los Hemisferios",
+      "country": "EC",
+      "continent": "South America",
+      "subjects": [
+        "Journalism. The periodical press, etc.",
+        "Communication. Mass media"
+      ],
+      "subject_display": "Journalism. The periodical press, etc. · Communication. Mass media",
+      "languages": [
+        "PT",
+        "EN",
+        "ES"
+      ],
+      "language_display": "PT, EN, ES",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-05-30T14:25:30Z",
+      "created_year": 2024,
+      "created_month": "2024-05",
+      "last_updated": "2026-12-08T18:46:56Z",
+      "website": "https://comhumanitas.org/",
+      "author_guidelines_url": "https://www.comhumanitas.org/index.php/comhumanitas/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "comhumanitas universidad de los hemisferios ec south america journalism the periodical press etc communication mass media pt en es cc by nc"
+    },
     {
       "id": "a39a1047b88a4d118204df27f0a3b3ba",
       "title": "Journal of New Librarianship",
@@ -2905,7 +3237,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
@@ -4377,50 +4709,6 @@
       "search_text": "papireto dipartimento di comunicazione e didattica dell arte it europe history of the arts archaeology it en es fr cc by nd"
     },
     {
-      "id": "07bd0516a28c49e4a8c07d7e4efce3c9",
-      "title": "Trends in Scholarly Publishing",
-      "publisher_name": "Asian Council of Science Editors",
-      "country": "AE",
-      "continent": "Asia",
-      "subjects": [
-        "Information resources (General)"
-      ],
-      "subject_display": "Information resources (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review",
-        "Double anonymous peer review",
-        "Open peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review, Double anonymous peer review, Open peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2026-04-09T14:45:44Z",
-      "created_year": 2026,
-      "created_month": "2026-04",
-      "last_updated": "2026-12-03T20:25:37Z",
-      "website": "https://tsp.scione.com/cms/index.php",
-      "author_guidelines_url": "https://tsp.scione.com/cms/policy.php?id=authors",
-      "article_records_exposed": null,
-      "search_text": "trends in scholarly publishing asian council of science editors ae asia information resources general en cc by"
-    },
-    {
       "id": "bc4361ab68094878af5f42716a5c1d19",
       "title": "Физика волновых процессов и радиотехнические системы",
       "publisher_name": "Povolzhskiy State University of Telecommunications & Informatics",
@@ -5583,7 +5871,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -8406,8 +8694,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 KES",
-      "apc_max_eur": 106.23,
-      "apc_max_usd": 115.29,
+      "apc_max_eur": 106.19,
+      "apc_max_usd": 115.22,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -9256,8 +9544,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -10802,8 +11090,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.16,
-      "apc_max_usd": 55.55,
+      "apc_max_eur": 51.14,
+      "apc_max_usd": 55.58,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -11703,8 +11991,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.63,
-      "apc_max_usd": 46.3,
+      "apc_max_eur": 42.61,
+      "apc_max_usd": 46.32,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -12786,7 +13074,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XAF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -13041,7 +13329,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -14013,8 +14301,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150 USD / 22000 DZD",
-      "apc_max_eur": 146.34,
-      "apc_max_usd": 158.8,
+      "apc_max_eur": 146.23,
+      "apc_max_usd": 158.71,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -14142,7 +14430,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "200000 IQD",
-      "apc_max_eur": 121.8,
+      "apc_max_eur": 121.4,
       "apc_max_usd": 131.8,
       "author_retains": false,
       "peer_review_types": [
@@ -14995,8 +15283,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "35000 PKR",
-      "apc_max_eur": 116.66,
-      "apc_max_usd": 126.73,
+      "apc_max_eur": 116.52,
+      "apc_max_usd": 126.56,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -17801,8 +18089,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.31,
-      "apc_max_usd": 21.93,
+      "apc_max_eur": 20.67,
+      "apc_max_usd": 21.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -18092,7 +18380,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "920 SAR",
-      "apc_max_eur": 225.78,
+      "apc_max_eur": 225.88,
       "apc_max_usd": 245.33,
       "author_retains": true,
       "peer_review_types": [
@@ -18939,8 +19227,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "60000 NGN",
-      "apc_max_eur": 40.62,
-      "apc_max_usd": 43.86,
+      "apc_max_eur": 41.34,
+      "apc_max_usd": 43.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -19020,8 +19308,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.63,
-      "apc_max_usd": 46.3,
+      "apc_max_eur": 42.61,
+      "apc_max_usd": 46.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -20746,8 +21034,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -36479,46 +36767,6 @@
       "search_text": "journal of applied sciences and environmental management joint coordination centre of the world bank assisted national agricultural research programme narp ng africa science en cc by"
     },
     {
-      "id": "913c51a78aef432cba78e030812ab964",
-      "title": "مجلة الأوراس لعلوم الرياضة",
-      "publisher_name": "Laboratory of Technological Sciences for Educational Sports Activities (LSTASE), Batna2 University",
-      "country": "DZ",
-      "continent": "Africa",
-      "subjects": [
-        "Sports"
-      ],
-      "subject_display": "Sports",
-      "languages": [
-        "FR",
-        "EN",
-        "AR"
-      ],
-      "language_display": "FR, EN, AR",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2026-11-17T19:35:37Z",
-      "created_year": 2026,
-      "created_month": "2026-11",
-      "last_updated": "2026-11-17T19:39:20Z",
-      "website": "https://ojs.univ-batna2.dz/index.php/ajss/en/index",
-      "author_guidelines_url": "https://ojs.univ-batna2.dz/index.php/ajss/en/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "laboratory of technological sciences for educational sports activities lstase batna2 university dz africa sports fr en ar cc by"
-    },
-    {
       "id": "91637647159d460b83dcd0c6ceebae28",
       "title": "Revista Políticas Públicas & Cidades",
       "publisher_name": "Revista Políticas Públicas & Cidades",
@@ -36837,8 +37085,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1550 UAH",
-      "apc_max_eur": 31.7,
-      "apc_max_usd": 34.4,
+      "apc_max_eur": 31.73,
+      "apc_max_usd": 34.43,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -37650,7 +37898,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "70000 IQD",
-      "apc_max_eur": 42.63,
+      "apc_max_eur": 42.49,
       "apc_max_usd": 46.13,
       "author_retains": true,
       "peer_review_types": [
@@ -40889,49 +41137,6 @@
       "search_text": "re design editora ifma br south america architecture arts in general drawing design illustration pt en es cc by nc"
     },
     {
-      "id": "b51943a69b29489f96f50040b4185d8d",
-      "title": "Comhumanitas",
-      "publisher_name": "Universidad de Los Hemisferios",
-      "country": "EC",
-      "continent": "South America",
-      "subjects": [
-        "Journalism. The periodical press, etc.",
-        "Communication. Mass media"
-      ],
-      "subject_display": "Journalism. The periodical press, etc. · Communication. Mass media",
-      "languages": [
-        "ES",
-        "EN",
-        "PT"
-      ],
-      "language_display": "ES, EN, PT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-05-30T14:25:30Z",
-      "created_year": 2024,
-      "created_month": "2024-05",
-      "last_updated": "2026-11-12T00:00:24Z",
-      "website": "https://comhumanitas.org/",
-      "author_guidelines_url": "https://www.comhumanitas.org/index.php/comhumanitas/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "comhumanitas universidad de los hemisferios ec south america journalism the periodical press etc communication mass media es en pt cc by nc"
-    },
-    {
       "id": "ff20c35c65564b1781a587d319d18a94",
       "title": "Albores",
       "publisher_name": "Universidad Autónoma de Querétaro",
@@ -43900,8 +44105,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12000 RUB",
-      "apc_max_eur": 132.88,
-      "apc_max_usd": 144.29,
+      "apc_max_eur": 132.28,
+      "apc_max_usd": 143.64,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -44409,8 +44614,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "9000 RUB",
-      "apc_max_eur": 99.66,
-      "apc_max_usd": 108.22,
+      "apc_max_eur": 99.21,
+      "apc_max_usd": 107.73,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -44831,8 +45036,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "250000 KZT",
-      "apc_max_eur": 500.0,
-      "apc_max_usd": 544.0,
+      "apc_max_eur": 494.5,
+      "apc_max_usd": 537.25,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -44875,8 +45080,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -49202,8 +49407,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "4000 UAH",
-      "apc_max_eur": 81.8,
-      "apc_max_usd": 88.77,
+      "apc_max_eur": 81.87,
+      "apc_max_usd": 88.84,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -49246,8 +49451,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "4000 UAH",
-      "apc_max_eur": 81.8,
-      "apc_max_usd": 88.77,
+      "apc_max_eur": 81.87,
+      "apc_max_usd": 88.84,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -49335,8 +49540,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1300 UAH",
-      "apc_max_eur": 26.58,
-      "apc_max_usd": 28.85,
+      "apc_max_eur": 26.61,
+      "apc_max_usd": 28.87,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -50839,8 +51044,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -55103,8 +55308,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "9000 PKR",
-      "apc_max_eur": 30.0,
-      "apc_max_usd": 32.59,
+      "apc_max_eur": 29.96,
+      "apc_max_usd": 32.54,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -56742,8 +56947,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12900 RUB",
-      "apc_max_eur": 142.84,
-      "apc_max_usd": 155.11,
+      "apc_max_eur": 142.2,
+      "apc_max_usd": 154.41,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -56780,8 +56985,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8700 RUB",
-      "apc_max_eur": 96.34,
-      "apc_max_usd": 104.61,
+      "apc_max_eur": 95.9,
+      "apc_max_usd": 104.14,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -56819,8 +57024,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "18850 RUB",
-      "apc_max_eur": 208.73,
-      "apc_max_usd": 226.65,
+      "apc_max_eur": 207.78,
+      "apc_max_usd": 225.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -57453,8 +57658,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 NGN",
-      "apc_max_eur": 27.08,
-      "apc_max_usd": 29.24,
+      "apc_max_eur": 27.56,
+      "apc_max_usd": 29.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -58126,8 +58331,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "35000 PKR",
-      "apc_max_eur": 116.66,
-      "apc_max_usd": 126.73,
+      "apc_max_eur": 116.52,
+      "apc_max_usd": 126.56,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -60741,8 +60946,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 YER / 50 USD",
-      "apc_max_eur": 97.48,
-      "apc_max_usd": 105.78,
+      "apc_max_eur": 97.35,
+      "apc_max_usd": 105.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -61298,48 +61503,6 @@
       "author_guidelines_url": "https://journals.ceapublishing.hu/index.php/live/guideforauthors",
       "article_records_exposed": null,
       "search_text": "law identity and values central european academic publishing hu europe law of europe comparative law international uniform law en cc by nc nd"
-    },
-    {
-      "id": "9f76033436484c5190d96b99e1b632b4",
-      "title": "Journal of Cyber Security and Risk Auditing",
-      "publisher_name": "Smart Technologies Academic Press (STAP)",
-      "country": "JO",
-      "continent": "Asia",
-      "subjects": [
-        "Science"
-      ],
-      "subject_display": "Science",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2026-03-09T12:57:12Z",
-      "created_year": 2026,
-      "created_month": "2026-03",
-      "last_updated": "2026-10-19T15:36:14Z",
-      "website": "https://jcsra.thestap.com/",
-      "author_guidelines_url": "https://jcsra.thestap.com/author-guidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of cyber security and risk auditing smart technologies academic press stap jo asia science en cc by"
     },
     {
       "id": "d46b161bca554c03af1473b64cc91857",
@@ -63016,8 +63179,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 RUB",
-      "apc_max_eur": 442.92,
-      "apc_max_usd": 480.96,
+      "apc_max_eur": 440.92,
+      "apc_max_usd": 478.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -66440,8 +66603,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.72,
-      "apc_max_usd": 35.51,
+      "apc_max_eur": 32.75,
+      "apc_max_usd": 35.54,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -66482,8 +66645,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1100 UAH",
-      "apc_max_eur": 22.49,
-      "apc_max_usd": 24.41,
+      "apc_max_eur": 22.51,
+      "apc_max_usd": 24.43,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -71154,8 +71317,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -71239,8 +71402,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1600 EGP",
-      "apc_max_eur": 27.28,
-      "apc_max_usd": 29.63,
+      "apc_max_eur": 27.27,
+      "apc_max_usd": 29.64,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -72458,7 +72621,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "22500 ARS",
-      "apc_max_eur": 12.78,
+      "apc_max_eur": 12.8,
       "apc_max_usd": 13.9,
       "author_retains": true,
       "peer_review_types": [
@@ -74360,8 +74523,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 130.56,
+      "apc_max_eur": 118.68,
+      "apc_max_usd": 128.94,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75197,8 +75360,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -75591,8 +75754,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "30000 KZT",
-      "apc_max_eur": 60.0,
-      "apc_max_usd": 65.28,
+      "apc_max_eur": 59.34,
+      "apc_max_usd": 64.47,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -76617,8 +76780,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15300 RUB",
-      "apc_max_eur": 169.42,
-      "apc_max_usd": 183.97,
+      "apc_max_eur": 168.65,
+      "apc_max_usd": 183.14,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -77340,8 +77503,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "13000 PKR",
-      "apc_max_eur": 43.33,
-      "apc_max_usd": 47.07,
+      "apc_max_eur": 43.28,
+      "apc_max_usd": 47.01,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -77507,8 +77670,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -77550,8 +77713,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -77633,8 +77796,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "13000 PKR",
-      "apc_max_eur": 43.33,
-      "apc_max_usd": 47.07,
+      "apc_max_eur": 43.28,
+      "apc_max_usd": 47.01,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -79103,8 +79266,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "230000 KZT",
-      "apc_max_eur": 460.0,
-      "apc_max_usd": 500.48,
+      "apc_max_eur": 454.94,
+      "apc_max_usd": 494.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -80162,7 +80325,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "400000 IQD",
-      "apc_max_eur": 243.6,
+      "apc_max_eur": 242.8,
       "apc_max_usd": 263.6,
       "author_retains": true,
       "peer_review_types": [
@@ -82287,8 +82450,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.16,
-      "apc_max_usd": 55.55,
+      "apc_max_eur": 51.14,
+      "apc_max_usd": 55.58,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -85196,8 +85359,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3500 EGP",
-      "apc_max_eur": 59.69,
-      "apc_max_usd": 64.81,
+      "apc_max_eur": 59.66,
+      "apc_max_usd": 64.84,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -87157,8 +87320,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 77.51,
-      "apc_max_usd": 84.17,
+      "apc_max_eur": 77.16,
+      "apc_max_usd": 83.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -87535,8 +87698,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -93526,8 +93689,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -93569,8 +93732,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -93613,8 +93776,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -93654,8 +93817,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -102209,7 +102372,7 @@
       "apc_has": true,
       "apc_native_display": "12000 RSD",
       "apc_max_eur": 102.01,
-      "apc_max_usd": 110.84,
+      "apc_max_usd": 110.78,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -102719,8 +102882,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1700 UAH",
-      "apc_max_eur": 34.76,
-      "apc_max_usd": 37.73,
+      "apc_max_eur": 34.8,
+      "apc_max_usd": 37.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -103986,8 +104149,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -105143,8 +105306,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 EGP / 300 USD",
-      "apc_max_eur": 341.06,
-      "apc_max_usd": 370.36,
+      "apc_max_eur": 340.92,
+      "apc_max_usd": 370.54,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -105992,7 +106155,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -106889,8 +107052,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "65000 KZT",
-      "apc_max_eur": 130.0,
-      "apc_max_usd": 141.44,
+      "apc_max_eur": 128.57,
+      "apc_max_usd": 139.69,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -107052,8 +107215,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -107136,8 +107299,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "85000 NGN",
-      "apc_max_eur": 57.54,
-      "apc_max_usd": 62.13,
+      "apc_max_eur": 58.57,
+      "apc_max_usd": 62.3,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -107594,8 +107757,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 RUB",
-      "apc_max_eur": 332.19,
-      "apc_max_usd": 360.72,
+      "apc_max_eur": 330.69,
+      "apc_max_usd": 359.1,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -108338,8 +108501,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "15000 PKR",
-      "apc_max_eur": 49.99,
-      "apc_max_usd": 54.32,
+      "apc_max_eur": 49.94,
+      "apc_max_usd": 54.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -112878,8 +113041,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "12900 RUB",
-      "apc_max_eur": 142.84,
-      "apc_max_usd": 155.11,
+      "apc_max_eur": 142.2,
+      "apc_max_usd": 154.41,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -114256,8 +114419,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "1800 UAH",
-      "apc_max_eur": 36.81,
-      "apc_max_usd": 39.95,
+      "apc_max_eur": 36.84,
+      "apc_max_usd": 39.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -115197,8 +115360,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -116127,7 +116290,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "200000 IQD",
-      "apc_max_eur": 121.8,
+      "apc_max_eur": 121.4,
       "apc_max_usd": 131.8,
       "author_retains": true,
       "peer_review_types": [
@@ -116251,8 +116414,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -118352,8 +118515,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100 USD / 28000 PKR",
-      "apc_max_eur": 93.32,
-      "apc_max_usd": 101.39,
+      "apc_max_eur": 93.21,
+      "apc_max_usd": 101.25,
       "author_retains": true,
       "peer_review_types": [
         "Triple-Anonymous Peer Review"
@@ -119889,7 +120052,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -120108,8 +120271,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 77.51,
-      "apc_max_usd": 84.17,
+      "apc_max_eur": 77.16,
+      "apc_max_usd": 83.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -122161,8 +122324,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -123067,44 +123230,6 @@
       "search_text": "astra salvensis transylvanian association for romanian literature and culture of romanian people astra nasaud department salva circle ro europe history of scholarship and learning the humanities en cc by nc"
     },
     {
-      "id": "6a02f9bd6ad34490bed4015f75afc288",
-      "title": "Scientonomy",
-      "publisher_name": "Scientonomy Community",
-      "country": "CA",
-      "continent": "North America",
-      "subjects": [
-        "Philosophy. Psychology. Religion"
-      ],
-      "subject_display": "Philosophy. Psychology. Religion",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2019-03-08T17:17:58Z",
-      "created_year": 2019,
-      "created_month": "2019-03",
-      "last_updated": "2026-09-17T10:54:57Z",
-      "website": "http://www.scientojournal.com",
-      "author_guidelines_url": "https://scientojournal.com/index.php/scientonomy/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "scientonomy scientonomy community ca north america philosophy psychology religion en cc by nc sa"
-    },
-    {
       "id": "95ed32dcc9264f91a318f364f193a787",
       "title": "Oral and Maxillofacial Surgery Cases",
       "publisher_name": "Elsevier",
@@ -123261,8 +123386,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 RUB / 650 EUR",
-      "apc_max_eur": 664.38,
-      "apc_max_usd": 721.44,
+      "apc_max_eur": 661.38,
+      "apc_max_usd": 718.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -125810,8 +125935,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1000 MAD",
-      "apc_max_eur": 90.73,
-      "apc_max_usd": 98.56,
+      "apc_max_eur": 90.62,
+      "apc_max_usd": 98.43,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -128338,8 +128463,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "6400 RUB",
-      "apc_max_eur": 70.87,
-      "apc_max_usd": 76.95,
+      "apc_max_eur": 70.55,
+      "apc_max_usd": 76.61,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -132910,8 +133035,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 130.56,
+      "apc_max_eur": 118.68,
+      "apc_max_usd": 128.94,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -133000,8 +133125,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.16,
-      "apc_max_usd": 55.55,
+      "apc_max_eur": 51.14,
+      "apc_max_usd": 55.58,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -134969,8 +135094,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 130.56,
+      "apc_max_eur": 118.68,
+      "apc_max_usd": 128.94,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -135348,8 +135473,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -136442,8 +136567,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -139052,8 +139177,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "70000 KZT",
-      "apc_max_eur": 140.0,
-      "apc_max_usd": 152.32,
+      "apc_max_eur": 138.46,
+      "apc_max_usd": 150.43,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -149772,7 +149897,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
@@ -157194,7 +157319,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "160000 IQD",
-      "apc_max_eur": 97.44,
+      "apc_max_eur": 97.12,
       "apc_max_usd": 105.44,
       "author_retains": false,
       "peer_review_types": [
@@ -158676,8 +158801,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -158892,7 +159017,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "300000 IQD",
-      "apc_max_eur": 182.7,
+      "apc_max_eur": 182.1,
       "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
@@ -160059,7 +160184,7 @@
       "apc_has": true,
       "apc_native_display": "71000 XOF",
       "apc_max_eur": 108.2,
-      "apc_max_usd": 117.65,
+      "apc_max_usd": 117.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -160751,8 +160876,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "64000 KZT",
-      "apc_max_eur": 128.0,
-      "apc_max_usd": 139.26,
+      "apc_max_eur": 126.59,
+      "apc_max_usd": 137.54,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -169205,8 +169330,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -170199,8 +170324,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 UAH",
-      "apc_max_eur": 40.9,
-      "apc_max_usd": 44.38,
+      "apc_max_eur": 40.94,
+      "apc_max_usd": 44.42,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -171883,7 +172008,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -171925,8 +172050,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -171968,8 +172093,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -173580,8 +173705,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -175377,8 +175502,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -178039,7 +178164,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -181416,7 +181541,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500000 IQD",
-      "apc_max_eur": 304.5,
+      "apc_max_eur": 303.5,
       "apc_max_usd": 329.5,
       "author_retains": true,
       "peer_review_types": [
@@ -192775,7 +192900,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -193934,7 +194059,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
@@ -203589,8 +203714,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "7000 RUB",
-      "apc_max_eur": 77.51,
-      "apc_max_usd": 84.17,
+      "apc_max_eur": 77.16,
+      "apc_max_usd": 83.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -206275,8 +206400,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "45000 NGN",
-      "apc_max_eur": 30.46,
-      "apc_max_usd": 32.89,
+      "apc_max_eur": 31.01,
+      "apc_max_usd": 32.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -209002,8 +209127,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 KZT",
-      "apc_max_eur": 10.0,
-      "apc_max_usd": 10.88,
+      "apc_max_eur": 9.89,
+      "apc_max_usd": 10.74,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -212885,8 +213010,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.27,
-      "apc_max_usd": 92.59,
+      "apc_max_eur": 85.23,
+      "apc_max_usd": 92.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -213914,8 +214039,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 110.73,
-      "apc_max_usd": 120.24,
+      "apc_max_eur": 110.23,
+      "apc_max_usd": 119.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -218021,7 +218146,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "110000 IQD",
-      "apc_max_eur": 66.99,
+      "apc_max_eur": 66.77,
       "apc_max_usd": 72.49,
       "author_retains": false,
       "peer_review_types": [
@@ -221858,7 +221983,7 @@
       "apc_has": true,
       "apc_native_display": "141000 RSD / 1200 EUR",
       "apc_max_eur": 1200.0,
-      "apc_max_usd": 1302.42,
+      "apc_max_usd": 1301.71,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -224634,8 +224759,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "950 UAH",
-      "apc_max_eur": 19.43,
-      "apc_max_usd": 21.08,
+      "apc_max_eur": 19.44,
+      "apc_max_usd": 21.1,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -229420,8 +229545,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -230583,8 +230708,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1200 MAD",
-      "apc_max_eur": 108.88,
-      "apc_max_usd": 118.27,
+      "apc_max_eur": 108.74,
+      "apc_max_usd": 118.11,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -235533,7 +235658,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -235657,8 +235782,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6250 RUB",
-      "apc_max_eur": 69.21,
-      "apc_max_usd": 75.15,
+      "apc_max_eur": 68.89,
+      "apc_max_usd": 74.81,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -239090,8 +239215,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.0,
-      "apc_max_usd": 108.8,
+      "apc_max_eur": 98.9,
+      "apc_max_usd": 107.45,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -239802,8 +239927,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -240344,7 +240469,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "225000 IQD",
-      "apc_max_eur": 137.02,
+      "apc_max_eur": 136.57,
       "apc_max_usd": 148.28,
       "author_retains": true,
       "peer_review_types": [
@@ -240688,8 +240813,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -241158,7 +241283,7 @@
       "apc_has": true,
       "apc_native_display": "450 EGP",
       "apc_max_eur": 7.67,
-      "apc_max_usd": 8.33,
+      "apc_max_usd": 8.34,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -243626,7 +243751,7 @@
       "apc_has": true,
       "apc_native_display": "10000 RSD",
       "apc_max_eur": 85.01,
-      "apc_max_usd": 92.37,
+      "apc_max_usd": 92.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -244330,7 +244455,7 @@
       "apc_has": true,
       "apc_native_display": "1200 EGP",
       "apc_max_eur": 20.46,
-      "apc_max_usd": 22.22,
+      "apc_max_usd": 22.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -244539,8 +244664,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1750 EGP",
-      "apc_max_eur": 29.84,
-      "apc_max_usd": 32.41,
+      "apc_max_eur": 29.83,
+      "apc_max_usd": 32.42,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -255783,8 +255908,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "9900 RUB",
-      "apc_max_eur": 109.62,
-      "apc_max_usd": 119.04,
+      "apc_max_eur": 109.13,
+      "apc_max_usd": 118.5,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -258214,7 +258339,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -260250,8 +260375,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 UAH",
-      "apc_max_eur": 51.12,
-      "apc_max_usd": 55.48,
+      "apc_max_eur": 51.17,
+      "apc_max_usd": 55.52,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -260668,8 +260793,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "504000 MNT",
-      "apc_max_eur": 127.51,
-      "apc_max_usd": 138.6,
+      "apc_max_eur": 127.01,
+      "apc_max_usd": 138.1,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -262906,8 +263031,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -264260,8 +264385,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10500 UAH",
-      "apc_max_eur": 214.71,
-      "apc_max_usd": 233.02,
+      "apc_max_eur": 214.91,
+      "apc_max_usd": 233.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -265553,8 +265678,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "700 UAH",
-      "apc_max_eur": 14.31,
-      "apc_max_usd": 15.53,
+      "apc_max_eur": 14.33,
+      "apc_max_usd": 15.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -266175,7 +266300,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "40000 IQD",
-      "apc_max_eur": 24.36,
+      "apc_max_eur": 24.28,
       "apc_max_usd": 26.36,
       "author_retains": false,
       "peer_review_types": [
@@ -268110,8 +268235,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2450 EGP",
-      "apc_max_eur": 41.78,
-      "apc_max_usd": 45.37,
+      "apc_max_eur": 41.76,
+      "apc_max_usd": 45.39,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -271694,8 +271819,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -271980,8 +272105,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -276124,8 +276249,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 PKR",
-      "apc_max_eur": 26.66,
-      "apc_max_usd": 28.97,
+      "apc_max_eur": 26.63,
+      "apc_max_usd": 28.93,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -277374,8 +277499,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1500 NPR",
-      "apc_max_eur": 9.31,
-      "apc_max_usd": 10.1,
+      "apc_max_eur": 9.33,
+      "apc_max_usd": 10.12,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -279168,8 +279293,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -281489,8 +281614,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -285615,8 +285740,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 110.73,
-      "apc_max_usd": 120.24,
+      "apc_max_eur": 110.23,
+      "apc_max_usd": 119.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -285741,7 +285866,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "300000 IQD / 100 USD",
-      "apc_max_eur": 182.7,
+      "apc_max_eur": 182.1,
       "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
@@ -305588,8 +305713,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 PKR",
-      "apc_max_eur": 26.66,
-      "apc_max_usd": 28.97,
+      "apc_max_eur": 26.63,
+      "apc_max_usd": 28.93,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -311522,8 +311647,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.72,
-      "apc_max_usd": 35.51,
+      "apc_max_eur": 32.75,
+      "apc_max_usd": 35.54,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -316485,8 +316610,8 @@
       "license_display": "Publisher's own license",
       "apc_has": true,
       "apc_native_display": "800 RUB",
-      "apc_max_eur": 8.86,
-      "apc_max_usd": 9.62,
+      "apc_max_eur": 8.82,
+      "apc_max_usd": 9.58,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -319274,7 +319399,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "115000 IQD",
-      "apc_max_eur": 70.03,
+      "apc_max_eur": 69.81,
       "apc_max_usd": 75.78,
       "author_retains": true,
       "peer_review_types": [
@@ -321606,8 +321731,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "600 UAH",
-      "apc_max_eur": 12.27,
-      "apc_max_usd": 13.32,
+      "apc_max_eur": 12.28,
+      "apc_max_usd": 13.33,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -325190,8 +325315,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 UAH",
-      "apc_max_eur": 122.69,
-      "apc_max_usd": 133.15,
+      "apc_max_eur": 122.81,
+      "apc_max_usd": 133.26,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -325278,8 +325403,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "42000 RUB",
-      "apc_max_eur": 465.07,
-      "apc_max_usd": 505.01,
+      "apc_max_eur": 462.97,
+      "apc_max_usd": 502.74,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -341102,8 +341227,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 USD / 20000 YER / 25000 YER",
-      "apc_max_eur": 97.48,
-      "apc_max_usd": 105.78,
+      "apc_max_eur": 97.35,
+      "apc_max_usd": 105.65,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -341582,8 +341707,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1275 UAH",
-      "apc_max_eur": 26.07,
-      "apc_max_usd": 28.29,
+      "apc_max_eur": 26.1,
+      "apc_max_usd": 28.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -344086,8 +344211,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 RUB",
-      "apc_max_eur": 553.65,
-      "apc_max_usd": 601.2,
+      "apc_max_eur": 551.15,
+      "apc_max_usd": 598.5,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -345262,8 +345387,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "550 UAH",
-      "apc_max_eur": 11.25,
-      "apc_max_usd": 12.21,
+      "apc_max_eur": 11.26,
+      "apc_max_usd": 12.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -346544,8 +346669,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.31,
-      "apc_max_usd": 21.93,
+      "apc_max_eur": 20.67,
+      "apc_max_usd": 21.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -349443,8 +349568,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -354960,7 +355085,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -356335,8 +356460,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 PKR",
-      "apc_max_eur": 49.99,
-      "apc_max_usd": 54.32,
+      "apc_max_eur": 49.94,
+      "apc_max_usd": 54.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -357276,8 +357401,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "750 MAD",
-      "apc_max_eur": 68.05,
-      "apc_max_usd": 73.92,
+      "apc_max_eur": 67.97,
+      "apc_max_usd": 73.82,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -357646,8 +357771,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -358243,8 +358368,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -359364,8 +359489,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -359405,8 +359530,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 NGN",
-      "apc_max_eur": 16.93,
-      "apc_max_usd": 18.27,
+      "apc_max_eur": 17.23,
+      "apc_max_usd": 18.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -365549,8 +365674,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "13000 PKR",
-      "apc_max_eur": 43.33,
-      "apc_max_usd": 47.07,
+      "apc_max_eur": 43.28,
+      "apc_max_usd": 47.01,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -379070,7 +379195,7 @@
       "apc_has": true,
       "apc_native_display": "100000 XOF",
       "apc_max_eur": 152.4,
-      "apc_max_usd": 165.7,
+      "apc_max_usd": 165.6,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -380809,8 +380934,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 130.56,
+      "apc_max_eur": 118.68,
+      "apc_max_usd": 128.94,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -382329,7 +382454,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 IQD",
-      "apc_max_eur": 30.45,
+      "apc_max_eur": 30.35,
       "apc_max_usd": 32.95,
       "author_retains": true,
       "peer_review_types": [
@@ -382538,8 +382663,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "6400 RUB",
-      "apc_max_eur": 70.87,
-      "apc_max_usd": 76.95,
+      "apc_max_eur": 70.55,
+      "apc_max_usd": 76.61,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -390105,8 +390230,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -391048,7 +391173,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "450 UAH",
-      "apc_max_eur": 9.2,
+      "apc_max_eur": 9.21,
       "apc_max_usd": 9.99,
       "author_retains": true,
       "peer_review_types": [
@@ -393650,8 +393775,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1300 UAH",
-      "apc_max_eur": 26.58,
-      "apc_max_usd": 28.85,
+      "apc_max_eur": 26.61,
+      "apc_max_usd": 28.87,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -399906,8 +400031,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -401425,8 +401550,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -401799,8 +401924,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "7000 PKR",
-      "apc_max_eur": 23.33,
-      "apc_max_usd": 25.35,
+      "apc_max_eur": 23.3,
+      "apc_max_usd": 25.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -403187,8 +403312,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -404388,7 +404513,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "400 UAH",
-      "apc_max_eur": 8.18,
+      "apc_max_eur": 8.19,
       "apc_max_usd": 8.88,
       "author_retains": true,
       "peer_review_types": [
@@ -405559,8 +405684,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30 USD / 300 LYD",
-      "apc_max_eur": 42.81,
-      "apc_max_usd": 46.32,
+      "apc_max_eur": 42.45,
+      "apc_max_usd": 46.12,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -406974,7 +407099,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -407137,8 +407262,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "15000 PKR",
-      "apc_max_eur": 49.99,
-      "apc_max_usd": 54.32,
+      "apc_max_eur": 49.94,
+      "apc_max_usd": 54.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -407679,8 +407804,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 RUB",
-      "apc_max_eur": 110.73,
-      "apc_max_usd": 120.24,
+      "apc_max_eur": 110.23,
+      "apc_max_usd": 119.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -409410,8 +409535,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "49000 RUB",
-      "apc_max_eur": 542.58,
-      "apc_max_usd": 589.18,
+      "apc_max_eur": 540.13,
+      "apc_max_usd": 586.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -410734,8 +410859,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -411156,8 +411281,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "900 UAH",
-      "apc_max_eur": 18.4,
-      "apc_max_usd": 19.97,
+      "apc_max_eur": 18.42,
+      "apc_max_usd": 19.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -412783,8 +412908,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1100 EGP",
-      "apc_max_eur": 18.76,
-      "apc_max_usd": 20.37,
+      "apc_max_eur": 18.75,
+      "apc_max_usd": 20.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -414470,8 +414595,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -415714,7 +415839,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -415927,8 +416052,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -418489,7 +418614,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": false,
       "peer_review_types": [
@@ -419600,8 +419725,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "3940 RUB",
-      "apc_max_eur": 43.63,
-      "apc_max_usd": 47.37,
+      "apc_max_eur": 43.43,
+      "apc_max_usd": 47.16,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -420172,8 +420297,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 EGP",
-      "apc_max_eur": 51.16,
-      "apc_max_usd": 55.55,
+      "apc_max_eur": 51.14,
+      "apc_max_usd": 55.58,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -420260,8 +420385,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -420342,8 +420467,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -423119,8 +423244,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.63,
-      "apc_max_usd": 46.3,
+      "apc_max_eur": 42.61,
+      "apc_max_usd": 46.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -426125,7 +426250,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "75000 IQD",
-      "apc_max_eur": 45.67,
+      "apc_max_eur": 45.52,
       "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
@@ -430164,8 +430289,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "700 UAH",
-      "apc_max_eur": 14.31,
-      "apc_max_usd": 15.53,
+      "apc_max_eur": 14.33,
+      "apc_max_usd": 15.55,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -432352,8 +432477,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -434003,8 +434128,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -435043,8 +435168,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -435247,7 +435372,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
@@ -435291,7 +435416,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -436112,7 +436237,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XOF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -436851,8 +436976,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1700 UAH",
-      "apc_max_eur": 34.76,
-      "apc_max_usd": 37.73,
+      "apc_max_eur": 34.8,
+      "apc_max_usd": 37.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -436976,8 +437101,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "850 EGP",
-      "apc_max_eur": 14.5,
-      "apc_max_usd": 15.74,
+      "apc_max_eur": 14.49,
+      "apc_max_usd": 15.75,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -439476,8 +439601,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.63,
-      "apc_max_usd": 46.3,
+      "apc_max_eur": 42.61,
+      "apc_max_usd": 46.32,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -442851,8 +442976,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -445767,8 +445892,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 RUB",
-      "apc_max_eur": 276.82,
-      "apc_max_usd": 300.6,
+      "apc_max_eur": 275.57,
+      "apc_max_usd": 299.25,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -448723,7 +448848,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "75000 IQD",
-      "apc_max_eur": 45.67,
+      "apc_max_eur": 45.52,
       "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
@@ -450173,8 +450298,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -450900,8 +451025,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "600 UAH",
-      "apc_max_eur": 12.27,
-      "apc_max_usd": 13.32,
+      "apc_max_eur": 12.28,
+      "apc_max_usd": 13.33,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -457458,8 +457583,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -459188,8 +459313,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 EGP",
-      "apc_max_eur": 27.28,
-      "apc_max_usd": 29.63,
+      "apc_max_eur": 27.27,
+      "apc_max_usd": 29.64,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -464832,8 +464957,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "550 GHS / 40 USD",
-      "apc_max_eur": 42.37,
-      "apc_max_usd": 45.99,
+      "apc_max_eur": 42.19,
+      "apc_max_usd": 45.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -479924,8 +480049,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -480010,8 +480135,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "490 UAH",
-      "apc_max_eur": 10.02,
-      "apc_max_usd": 10.87,
+      "apc_max_eur": 10.03,
+      "apc_max_usd": 10.88,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -482064,7 +482189,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -483761,8 +483886,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2000 UAH",
-      "apc_max_eur": 40.9,
-      "apc_max_usd": 44.38,
+      "apc_max_eur": 40.94,
+      "apc_max_usd": 44.42,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -484481,8 +484606,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.0,
-      "apc_max_usd": 108.8,
+      "apc_max_eur": 98.9,
+      "apc_max_usd": 107.45,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -485503,8 +485628,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3500 EGP",
-      "apc_max_eur": 59.69,
-      "apc_max_usd": 64.81,
+      "apc_max_eur": 59.66,
+      "apc_max_usd": 64.84,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -487936,8 +488061,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "50000 KZT",
-      "apc_max_eur": 100.0,
-      "apc_max_usd": 108.8,
+      "apc_max_eur": 98.9,
+      "apc_max_usd": 107.45,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -490144,7 +490269,7 @@
       "apc_has": true,
       "apc_native_display": "120000 XAF",
       "apc_max_eur": 182.88,
-      "apc_max_usd": 198.84,
+      "apc_max_usd": 198.72,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -491594,7 +491719,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XOF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -492598,7 +492723,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "110000 IQD",
-      "apc_max_eur": 66.99,
+      "apc_max_eur": 66.77,
       "apc_max_usd": 72.49,
       "author_retains": true,
       "peer_review_types": [
@@ -492642,7 +492767,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XOF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -493575,8 +493700,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1400 EGP",
-      "apc_max_eur": 23.87,
-      "apc_max_usd": 25.93,
+      "apc_max_eur": 23.86,
+      "apc_max_usd": 25.94,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -493616,7 +493741,7 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
@@ -495742,7 +495867,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": false,
       "peer_review_types": [
@@ -496427,7 +496552,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": false,
       "peer_review_types": [
@@ -501700,8 +501825,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "850000 CLP",
-      "apc_max_eur": 759.05,
-      "apc_max_usd": 823.65,
+      "apc_max_eur": 761.6,
+      "apc_max_usd": 826.2,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -501875,7 +502000,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -504024,8 +504149,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "700 RUB",
-      "apc_max_eur": 7.75,
-      "apc_max_usd": 8.42,
+      "apc_max_eur": 7.72,
+      "apc_max_usd": 8.38,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -515276,8 +515401,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1625 UAH",
-      "apc_max_eur": 33.23,
-      "apc_max_usd": 36.06,
+      "apc_max_eur": 33.26,
+      "apc_max_usd": 36.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -518813,8 +518938,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -520187,8 +520312,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 YER / 50 USD",
-      "apc_max_eur": 77.98,
-      "apc_max_usd": 84.62,
+      "apc_max_eur": 77.88,
+      "apc_max_usd": 84.52,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -521276,7 +521401,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "120000 IQD",
-      "apc_max_eur": 73.08,
+      "apc_max_eur": 72.84,
       "apc_max_usd": 79.08,
       "author_retains": true,
       "peer_review_types": [
@@ -522407,7 +522532,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "300000 IQD",
-      "apc_max_eur": 182.7,
+      "apc_max_eur": 182.1,
       "apc_max_usd": 197.7,
       "author_retains": true,
       "peer_review_types": [
@@ -522447,7 +522572,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -525819,8 +525944,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -525860,8 +525985,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -525943,8 +526068,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "18000 RUB",
-      "apc_max_eur": 199.31,
-      "apc_max_usd": 216.43,
+      "apc_max_eur": 198.41,
+      "apc_max_usd": 215.46,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -526445,8 +526570,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -527308,8 +527433,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "43750 RUB",
-      "apc_max_eur": 484.44,
-      "apc_max_usd": 526.05,
+      "apc_max_eur": 482.26,
+      "apc_max_usd": 523.69,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -528100,8 +528225,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "43750 RUB",
-      "apc_max_eur": 484.44,
-      "apc_max_usd": 526.05,
+      "apc_max_eur": 482.26,
+      "apc_max_usd": 523.69,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -529895,7 +530020,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -533940,7 +534065,7 @@
       "apc_has": true,
       "apc_native_display": "1200 EGP",
       "apc_max_eur": 20.46,
-      "apc_max_usd": 22.22,
+      "apc_max_usd": 22.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -537871,7 +537996,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": false,
       "peer_review_types": [
@@ -541790,8 +541915,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "8000 PKR",
-      "apc_max_eur": 26.66,
-      "apc_max_usd": 28.97,
+      "apc_max_eur": 26.63,
+      "apc_max_usd": 28.93,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -544529,8 +544654,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -551810,8 +551935,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "3800 RUB",
-      "apc_max_eur": 42.08,
-      "apc_max_usd": 45.69,
+      "apc_max_eur": 41.89,
+      "apc_max_usd": 45.49,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -558808,8 +558933,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -559138,8 +559263,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -560971,8 +561096,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -561398,8 +561523,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -561682,8 +561807,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1800 EGP",
-      "apc_max_eur": 30.7,
-      "apc_max_usd": 33.33,
+      "apc_max_eur": 30.68,
+      "apc_max_usd": 33.35,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -562400,8 +562525,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2700 EGP",
-      "apc_max_eur": 46.04,
-      "apc_max_usd": 50.0,
+      "apc_max_eur": 46.02,
+      "apc_max_usd": 50.02,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -562819,8 +562944,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "4000 BDT",
-      "apc_max_eur": 29.47,
-      "apc_max_usd": 32.02,
+      "apc_max_eur": 29.54,
+      "apc_max_usd": 32.07,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -568442,8 +568567,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "25000 PKR",
-      "apc_max_eur": 83.33,
-      "apc_max_usd": 90.53,
+      "apc_max_eur": 83.22,
+      "apc_max_usd": 90.4,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -568483,8 +568608,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 KZT",
-      "apc_max_eur": 1.0,
-      "apc_max_usd": 1.09,
+      "apc_max_eur": 0.99,
+      "apc_max_usd": 1.07,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -568937,7 +569062,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -568976,8 +569101,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2300 EGP",
-      "apc_max_eur": 39.22,
-      "apc_max_usd": 42.59,
+      "apc_max_eur": 39.21,
+      "apc_max_usd": 42.61,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -569386,8 +569511,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "26000 RUB",
-      "apc_max_eur": 287.9,
-      "apc_max_usd": 312.62,
+      "apc_max_eur": 286.6,
+      "apc_max_usd": 311.22,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -570790,7 +570915,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "300 EGP",
-      "apc_max_eur": 5.12,
+      "apc_max_eur": 5.11,
       "apc_max_usd": 5.56,
       "author_retains": true,
       "peer_review_types": [
@@ -570833,8 +570958,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.58,
-      "apc_max_usd": 27.78,
+      "apc_max_eur": 25.57,
+      "apc_max_usd": 27.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -571045,8 +571170,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 KZT",
-      "apc_max_eur": 1.0,
-      "apc_max_usd": 1.09,
+      "apc_max_eur": 0.99,
+      "apc_max_usd": 1.07,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -577664,8 +577789,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "45500 RUB",
-      "apc_max_eur": 503.82,
-      "apc_max_usd": 547.09,
+      "apc_max_eur": 501.55,
+      "apc_max_usd": 544.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -579584,7 +579709,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "300 UAH",
-      "apc_max_eur": 6.13,
+      "apc_max_eur": 6.14,
       "apc_max_usd": 6.66,
       "author_retains": true,
       "peer_review_types": [
@@ -580126,8 +580251,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 YER",
-      "apc_max_eur": 77.98,
-      "apc_max_usd": 84.62,
+      "apc_max_eur": 77.88,
+      "apc_max_usd": 84.52,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -580705,8 +580830,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -580747,7 +580872,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "80000 ARS",
-      "apc_max_eur": 45.44,
+      "apc_max_eur": 45.52,
       "apc_max_usd": 49.44,
       "author_retains": false,
       "peer_review_types": [
@@ -581661,8 +581786,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "990 RUB",
-      "apc_max_eur": 10.96,
-      "apc_max_usd": 11.9,
+      "apc_max_eur": 10.91,
+      "apc_max_usd": 11.85,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -583186,8 +583311,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "900 UAH",
-      "apc_max_eur": 18.4,
-      "apc_max_usd": 19.97,
+      "apc_max_eur": 18.42,
+      "apc_max_usd": 19.99,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -585957,8 +586082,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30 EUR / 1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -587000,7 +587125,7 @@
       "apc_has": true,
       "apc_native_display": "350 EUR / 700 BAM",
       "apc_max_eur": 357.9,
-      "apc_max_usd": 388.9,
+      "apc_max_usd": 388.72,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -587889,7 +588014,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "250000 IQD",
-      "apc_max_eur": 152.25,
+      "apc_max_eur": 151.75,
       "apc_max_usd": 164.75,
       "author_retains": true,
       "peer_review_types": [
@@ -588015,7 +588140,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100 UAH",
-      "apc_max_eur": 2.04,
+      "apc_max_eur": 2.05,
       "apc_max_usd": 2.22,
       "author_retains": true,
       "peer_review_types": [
@@ -588772,8 +588897,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -589245,7 +589370,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -589837,8 +589962,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -593392,8 +593517,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 UAH",
-      "apc_max_eur": 40.9,
-      "apc_max_usd": 44.38,
+      "apc_max_eur": 40.94,
+      "apc_max_usd": 44.42,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -593647,7 +593772,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "350000 IQD",
-      "apc_max_eur": 213.15,
+      "apc_max_eur": 212.45,
       "apc_max_usd": 230.65,
       "author_retains": false,
       "peer_review_types": [
@@ -594722,8 +594847,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "53000 RUB",
-      "apc_max_eur": 586.87,
-      "apc_max_usd": 637.27,
+      "apc_max_eur": 584.22,
+      "apc_max_usd": 634.41,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -596946,7 +597071,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -599956,7 +600081,7 @@
       "apc_has": true,
       "apc_native_display": "25000 RSD",
       "apc_max_eur": 212.53,
-      "apc_max_usd": 230.93,
+      "apc_max_usd": 230.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -606389,8 +606514,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "60000 KZT",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 130.56,
+      "apc_max_eur": 118.68,
+      "apc_max_usd": 128.94,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -606762,8 +606887,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2175 EGP",
-      "apc_max_eur": 37.09,
-      "apc_max_usd": 40.28,
+      "apc_max_eur": 37.08,
+      "apc_max_usd": 40.3,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -606804,7 +606929,7 @@
       "apc_has": true,
       "apc_native_display": "599 EGP",
       "apc_max_eur": 10.21,
-      "apc_max_usd": 11.09,
+      "apc_max_usd": 11.1,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -608759,7 +608884,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "650000 IQD",
-      "apc_max_eur": 395.85,
+      "apc_max_eur": 394.55,
       "apc_max_usd": 428.35,
       "author_retains": true,
       "peer_review_types": [
@@ -610718,8 +610843,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2200 UAH",
-      "apc_max_eur": 44.99,
-      "apc_max_usd": 48.82,
+      "apc_max_eur": 45.03,
+      "apc_max_usd": 48.86,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -610964,8 +611089,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 KZT",
-      "apc_max_eur": 10.0,
-      "apc_max_usd": 10.88,
+      "apc_max_eur": 9.89,
+      "apc_max_usd": 10.74,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -611943,8 +612068,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "10 EUR / 800 UAH",
-      "apc_max_eur": 16.36,
-      "apc_max_usd": 17.75,
+      "apc_max_eur": 16.37,
+      "apc_max_usd": 17.77,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -614852,8 +614977,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "200 PEN",
-      "apc_max_eur": 53.03,
-      "apc_max_usd": 57.6,
+      "apc_max_eur": 53.06,
+      "apc_max_usd": 57.61,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -615108,8 +615233,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1300 EGP",
-      "apc_max_eur": 22.17,
-      "apc_max_usd": 24.07,
+      "apc_max_eur": 22.16,
+      "apc_max_usd": 24.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -619583,8 +619708,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -626714,8 +626839,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "40000 NGN",
-      "apc_max_eur": 27.08,
-      "apc_max_usd": 29.24,
+      "apc_max_eur": 27.56,
+      "apc_max_usd": 29.32,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -631088,7 +631213,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -633245,8 +633370,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.27,
-      "apc_max_usd": 92.59,
+      "apc_max_eur": 85.23,
+      "apc_max_usd": 92.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -644950,8 +645075,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -647622,8 +647747,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2200 EGP",
-      "apc_max_eur": 37.52,
-      "apc_max_usd": 40.74,
+      "apc_max_eur": 37.5,
+      "apc_max_usd": 40.76,
       "author_retains": false,
       "peer_review_types": [
         "Unspecified peer review"
@@ -647747,8 +647872,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "750 EGP",
-      "apc_max_eur": 12.79,
-      "apc_max_usd": 13.89,
+      "apc_max_eur": 12.78,
+      "apc_max_usd": 13.9,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -650508,7 +650633,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -653475,8 +653600,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "40000 RUB",
-      "apc_max_eur": 442.92,
-      "apc_max_usd": 480.96,
+      "apc_max_eur": 440.92,
+      "apc_max_usd": 478.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -654616,8 +654741,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "10000 PKR",
-      "apc_max_eur": 33.33,
-      "apc_max_usd": 36.21,
+      "apc_max_eur": 33.29,
+      "apc_max_usd": 36.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -669773,8 +669898,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "25000 PKR",
-      "apc_max_eur": 83.33,
-      "apc_max_usd": 90.53,
+      "apc_max_eur": 83.22,
+      "apc_max_usd": 90.4,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -671156,8 +671281,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -672574,7 +672699,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -674867,8 +674992,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1200 UAH",
-      "apc_max_eur": 24.54,
-      "apc_max_usd": 26.63,
+      "apc_max_eur": 24.56,
+      "apc_max_usd": 26.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -681905,8 +682030,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "960 UAH",
-      "apc_max_eur": 19.63,
-      "apc_max_usd": 21.3,
+      "apc_max_eur": 19.65,
+      "apc_max_usd": 21.32,
       "author_retains": true,
       "peer_review_types": [
         "Editorial review",
@@ -682753,8 +682878,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "3000 TWD",
-      "apc_max_eur": 83.73,
-      "apc_max_usd": 90.94,
+      "apc_max_eur": 83.78,
+      "apc_max_usd": 91.0,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -684159,7 +684284,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 EGP",
-      "apc_max_eur": 1.71,
+      "apc_max_eur": 1.7,
       "apc_max_usd": 1.85,
       "author_retains": true,
       "peer_review_types": [
@@ -686595,49 +686720,6 @@
       "search_text": "indonesian values and character education journal universitas pendidikan ganesha id asia special aspects of education en cc by sa"
     },
     {
-      "id": "cfccba9d16e3402fb74203dceccc1a57",
-      "title": "Belaruskaâ Mova âk Zamežnaâ",
-      "publisher_name": "Wydawnictwa Uniwersytetu Warszawskiego",
-      "country": "PL",
-      "continent": "Europe",
-      "subjects": [
-        "Slavic languages. Baltic languages. Albanian languages",
-        "Language. Linguistic theory. Comparative grammar"
-      ],
-      "subject_display": "Slavic languages. Baltic languages. Albanian languages · Language. Linguistic theory. Comparative grammar",
-      "languages": [
-        "BE",
-        "EN",
-        "PL"
-      ],
-      "language_display": "BE, EN, PL",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-03-07T16:21:13Z",
-      "created_year": 2025,
-      "created_month": "2025-03",
-      "last_updated": "2026-09-17T10:44:46Z",
-      "website": "https://bmz.kb.uw.edu.pl/en",
-      "author_guidelines_url": "https://bmz.kb.uw.edu.pl/en/for-authors/",
-      "article_records_exposed": null,
-      "search_text": "belaruskaa mova ak zameznaa wydawnictwa uniwersytetu warszawskiego pl europe slavic languages baltic languages albanian languages language linguistic theory comparative grammar be en pl cc by nc nd"
-    },
-    {
       "id": "9247dc48058f4391b6c9930cf78bbfb7",
       "title": "Belgeler",
       "publisher_name": "Türk Tarih Kurumu",
@@ -686699,8 +686781,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1100 UAH",
-      "apc_max_eur": 22.49,
-      "apc_max_usd": 24.41,
+      "apc_max_eur": 22.51,
+      "apc_max_usd": 24.43,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -686783,7 +686865,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "85000 IQD",
-      "apc_max_eur": 51.76,
+      "apc_max_eur": 51.59,
       "apc_max_usd": 56.02,
       "author_retains": true,
       "peer_review_types": [
@@ -688980,7 +689062,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -690585,8 +690667,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -691230,8 +691312,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 RUB",
-      "apc_max_eur": 553.65,
-      "apc_max_usd": 601.2,
+      "apc_max_eur": 551.15,
+      "apc_max_usd": 598.5,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -691399,7 +691481,7 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "150000 IQD / 200 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -694226,8 +694308,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 RUB",
-      "apc_max_eur": 1107.3,
-      "apc_max_usd": 1202.4,
+      "apc_max_eur": 1102.3,
+      "apc_max_usd": 1197.0,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -699714,8 +699796,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 SYP",
-      "apc_max_eur": 379.0,
-      "apc_max_usd": 411.2,
+      "apc_max_eur": 378.45,
+      "apc_max_usd": 410.7,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -700877,8 +700959,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.11,
-      "apc_max_usd": 37.04,
+      "apc_max_eur": 34.09,
+      "apc_max_usd": 37.05,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -701092,7 +701174,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 UAH",
-      "apc_max_eur": 2.04,
+      "apc_max_eur": 2.05,
       "apc_max_usd": 2.22,
       "author_retains": true,
       "peer_review_types": [
@@ -704056,7 +704138,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -704098,7 +704180,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -706368,7 +706450,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XOF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -706576,7 +706658,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -706616,7 +706698,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "400000 IQD",
-      "apc_max_eur": 243.6,
+      "apc_max_eur": 242.8,
       "apc_max_usd": 263.6,
       "author_retains": true,
       "peer_review_types": [
@@ -710980,8 +711062,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "2000 UAH",
-      "apc_max_eur": 40.9,
-      "apc_max_usd": 44.38,
+      "apc_max_eur": 40.94,
+      "apc_max_usd": 44.42,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -711308,7 +711390,7 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": false,
       "peer_review_types": [
@@ -712094,8 +712176,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -712460,8 +712542,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "5000 NPR",
-      "apc_max_eur": 31.02,
-      "apc_max_usd": 33.67,
+      "apc_max_eur": 31.11,
+      "apc_max_usd": 33.72,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -712585,7 +712667,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "300000 IQD",
-      "apc_max_eur": 182.7,
+      "apc_max_eur": 182.1,
       "apc_max_usd": 197.7,
       "author_retains": false,
       "peer_review_types": [
@@ -713754,8 +713836,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "6000 PKR",
-      "apc_max_eur": 20.0,
-      "apc_max_usd": 21.73,
+      "apc_max_eur": 19.97,
+      "apc_max_usd": 21.7,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -715036,8 +715118,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "35000 RUB",
-      "apc_max_eur": 387.56,
-      "apc_max_usd": 420.84,
+      "apc_max_eur": 385.81,
+      "apc_max_usd": 418.95,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -716958,8 +717040,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "1500 MAD",
-      "apc_max_eur": 136.09,
-      "apc_max_usd": 147.84,
+      "apc_max_eur": 135.93,
+      "apc_max_usd": 147.64,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -720225,8 +720307,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 RUB",
-      "apc_max_eur": 66.44,
-      "apc_max_usd": 72.14,
+      "apc_max_eur": 66.14,
+      "apc_max_usd": 71.82,
       "author_retains": true,
       "peer_review_types": [
         "Open peer review"
@@ -722199,8 +722281,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -722239,8 +722321,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -725252,8 +725334,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -726084,7 +726166,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -736207,8 +736289,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -736249,8 +736331,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6000 RUB",
-      "apc_max_eur": 66.44,
-      "apc_max_usd": 72.14,
+      "apc_max_eur": 66.14,
+      "apc_max_usd": 71.82,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -741654,8 +741736,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -743882,8 +743964,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1400 UAH",
-      "apc_max_eur": 28.63,
-      "apc_max_usd": 31.07,
+      "apc_max_eur": 28.66,
+      "apc_max_usd": 31.09,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -745161,7 +745243,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -750553,8 +750635,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "525 UAH",
-      "apc_max_eur": 10.74,
-      "apc_max_usd": 11.65,
+      "apc_max_eur": 10.75,
+      "apc_max_usd": 11.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -751671,8 +751753,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "28000 RUB",
-      "apc_max_eur": 310.04,
-      "apc_max_usd": 336.67,
+      "apc_max_eur": 308.64,
+      "apc_max_usd": 335.16,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -752633,7 +752715,7 @@
       "apc_has": true,
       "apc_native_display": "30000 XOF",
       "apc_max_eur": 45.72,
-      "apc_max_usd": 49.71,
+      "apc_max_usd": 49.68,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -753182,8 +753264,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "750 UAH",
-      "apc_max_eur": 15.34,
-      "apc_max_usd": 16.64,
+      "apc_max_eur": 15.35,
+      "apc_max_usd": 16.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -753351,8 +753433,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "4000 EGP",
-      "apc_max_eur": 68.21,
-      "apc_max_usd": 74.07,
+      "apc_max_eur": 68.18,
+      "apc_max_usd": 74.11,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -755883,8 +755965,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -756411,7 +756493,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -762970,8 +763052,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "22000 RUB",
-      "apc_max_eur": 243.61,
-      "apc_max_usd": 264.53,
+      "apc_max_eur": 242.51,
+      "apc_max_usd": 263.34,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -766423,8 +766505,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -766504,8 +766586,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "7000 PKR",
-      "apc_max_eur": 23.33,
-      "apc_max_usd": 25.35,
+      "apc_max_eur": 23.3,
+      "apc_max_usd": 25.31,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -771725,8 +771807,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.58,
-      "apc_max_usd": 27.78,
+      "apc_max_eur": 25.57,
+      "apc_max_usd": 27.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -776519,8 +776601,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "800 UAH",
-      "apc_max_eur": 16.36,
-      "apc_max_usd": 17.75,
+      "apc_max_eur": 16.37,
+      "apc_max_usd": 17.77,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -785209,7 +785291,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500000 IQD",
-      "apc_max_eur": 304.5,
+      "apc_max_eur": 303.5,
       "apc_max_usd": 329.5,
       "author_retains": true,
       "peer_review_types": [
@@ -785379,7 +785461,7 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -789123,8 +789205,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -792696,8 +792778,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "6600 RUB",
-      "apc_max_eur": 73.08,
-      "apc_max_usd": 79.36,
+      "apc_max_eur": 72.75,
+      "apc_max_usd": 79.0,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -792949,8 +793031,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.0,
-      "apc_max_usd": 43.52,
+      "apc_max_eur": 39.56,
+      "apc_max_usd": 42.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -798547,8 +798629,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6500 KZT",
-      "apc_max_eur": 13.0,
-      "apc_max_usd": 14.14,
+      "apc_max_eur": 12.86,
+      "apc_max_usd": 13.97,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -799805,7 +799887,7 @@
       "apc_has": true,
       "apc_native_display": "30000 XOF",
       "apc_max_eur": 45.72,
-      "apc_max_usd": 49.71,
+      "apc_max_usd": 49.68,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -799843,7 +799925,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -806133,8 +806215,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "975 UAH",
-      "apc_max_eur": 19.94,
-      "apc_max_usd": 21.64,
+      "apc_max_eur": 19.96,
+      "apc_max_usd": 21.65,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -814100,7 +814182,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -814598,7 +814680,7 @@
       "license_display": "CC BY, CC BY-NC",
       "apc_has": true,
       "apc_native_display": "75000 IQD",
-      "apc_max_eur": 45.67,
+      "apc_max_eur": 45.52,
       "apc_max_usd": 49.42,
       "author_retains": false,
       "peer_review_types": [
@@ -815496,7 +815578,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 EGP",
-      "apc_max_eur": 8.53,
+      "apc_max_eur": 8.52,
       "apc_max_usd": 9.26,
       "author_retains": true,
       "peer_review_types": [
@@ -817092,8 +817174,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 PKR",
-      "apc_max_eur": 49.99,
-      "apc_max_usd": 54.32,
+      "apc_max_eur": 49.94,
+      "apc_max_usd": 54.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -817256,8 +817338,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.11,
-      "apc_max_usd": 37.04,
+      "apc_max_eur": 34.09,
+      "apc_max_usd": 37.05,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -818577,8 +818659,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -825533,8 +825615,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "3940 RUB",
-      "apc_max_eur": 43.63,
-      "apc_max_usd": 47.37,
+      "apc_max_eur": 43.43,
+      "apc_max_usd": 47.16,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -826268,8 +826350,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.63,
-      "apc_max_usd": 46.3,
+      "apc_max_eur": 42.61,
+      "apc_max_usd": 46.32,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -826309,7 +826391,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "75000 IQD",
-      "apc_max_eur": 45.67,
+      "apc_max_eur": 45.52,
       "apc_max_usd": 49.42,
       "author_retains": true,
       "peer_review_types": [
@@ -826481,8 +826563,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "800 UAH",
-      "apc_max_eur": 16.36,
-      "apc_max_usd": 17.75,
+      "apc_max_eur": 16.37,
+      "apc_max_usd": 17.77,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -832827,7 +832909,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50 USD / 125000 IQD",
-      "apc_max_eur": 76.12,
+      "apc_max_eur": 75.88,
       "apc_max_usd": 82.38,
       "author_retains": true,
       "peer_review_types": [
@@ -833442,8 +833524,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "6500 EGP",
-      "apc_max_eur": 110.84,
-      "apc_max_usd": 120.37,
+      "apc_max_eur": 110.8,
+      "apc_max_usd": 120.43,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -837648,7 +837730,7 @@
       "apc_has": true,
       "apc_native_display": "800 EGP",
       "apc_max_eur": 13.64,
-      "apc_max_usd": 14.81,
+      "apc_max_usd": 14.82,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -839233,8 +839315,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -840183,8 +840265,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1125 UAH",
-      "apc_max_eur": 23.01,
-      "apc_max_usd": 24.97,
+      "apc_max_eur": 23.03,
+      "apc_max_usd": 24.99,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -845943,8 +846025,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2700 EGP",
-      "apc_max_eur": 46.04,
-      "apc_max_usd": 50.0,
+      "apc_max_eur": 46.02,
+      "apc_max_usd": 50.02,
       "author_retains": true,
       "peer_review_types": [
         "Unspecified peer review"
@@ -847375,7 +847457,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -848228,8 +848310,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1500 UAH",
-      "apc_max_eur": 30.67,
-      "apc_max_usd": 33.29,
+      "apc_max_eur": 30.7,
+      "apc_max_usd": 33.31,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -855894,8 +855976,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1120 UAH",
-      "apc_max_eur": 22.9,
-      "apc_max_usd": 24.86,
+      "apc_max_eur": 22.92,
+      "apc_max_usd": 24.88,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -855935,8 +856017,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1120 UAH",
-      "apc_max_eur": 22.9,
-      "apc_max_usd": 24.86,
+      "apc_max_eur": 22.92,
+      "apc_max_usd": 24.88,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -856267,8 +856349,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 UAH",
-      "apc_max_eur": 40.9,
-      "apc_max_usd": 44.38,
+      "apc_max_eur": 40.94,
+      "apc_max_usd": 44.42,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -857096,7 +857178,7 @@
       "apc_has": true,
       "apc_native_display": "1200 EGP",
       "apc_max_eur": 20.46,
-      "apc_max_usd": 22.22,
+      "apc_max_usd": 22.23,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -861833,8 +861915,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "600 UAH",
-      "apc_max_eur": 12.27,
-      "apc_max_usd": 13.32,
+      "apc_max_eur": 12.28,
+      "apc_max_usd": 13.33,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -863824,8 +863906,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "70500 RUB",
-      "apc_max_eur": 780.65,
-      "apc_max_usd": 847.69,
+      "apc_max_eur": 777.12,
+      "apc_max_usd": 843.88,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -867074,7 +867156,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "150000 IQD",
-      "apc_max_eur": 91.35,
+      "apc_max_eur": 91.05,
       "apc_max_usd": 98.85,
       "author_retains": true,
       "peer_review_types": [
@@ -874653,8 +874735,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "20000 PKR",
-      "apc_max_eur": 66.66,
-      "apc_max_usd": 72.42,
+      "apc_max_eur": 66.58,
+      "apc_max_usd": 72.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -874822,7 +874904,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "100000 IQD",
-      "apc_max_eur": 60.9,
+      "apc_max_eur": 60.7,
       "apc_max_usd": 65.9,
       "author_retains": true,
       "peer_review_types": [
@@ -885697,8 +885779,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -893872,8 +893954,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "625 RUB",
-      "apc_max_eur": 6.92,
-      "apc_max_usd": 7.51,
+      "apc_max_eur": 6.89,
+      "apc_max_usd": 7.48,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -898507,8 +898589,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "20000 NGN",
-      "apc_max_eur": 13.54,
-      "apc_max_usd": 14.62,
+      "apc_max_eur": 13.78,
+      "apc_max_usd": 14.66,
       "author_retains": false,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -904371,8 +904453,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "800 UAH",
-      "apc_max_eur": 16.36,
-      "apc_max_usd": 17.75,
+      "apc_max_eur": 16.37,
+      "apc_max_usd": 17.77,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -905977,8 +906059,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 PKR",
-      "apc_max_eur": 49.99,
-      "apc_max_usd": 54.32,
+      "apc_max_eur": 49.94,
+      "apc_max_usd": 54.24,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -910822,8 +910904,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "1500 EGP",
-      "apc_max_eur": 25.58,
-      "apc_max_usd": 27.78,
+      "apc_max_eur": 25.57,
+      "apc_max_usd": 27.79,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -915333,8 +915415,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "600 UAH",
-      "apc_max_eur": 12.27,
-      "apc_max_usd": 13.32,
+      "apc_max_eur": 12.28,
+      "apc_max_usd": 13.33,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -917806,8 +917888,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -921695,8 +921777,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "35000 NGN",
-      "apc_max_eur": 23.7,
-      "apc_max_usd": 25.59,
+      "apc_max_eur": 24.12,
+      "apc_max_usd": 25.66,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -923722,8 +923804,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "5000 EGP",
-      "apc_max_eur": 85.27,
-      "apc_max_usd": 92.59,
+      "apc_max_eur": 85.23,
+      "apc_max_usd": 92.63,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -924938,8 +925020,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -926810,8 +926892,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "12000 RUB",
-      "apc_max_eur": 132.88,
-      "apc_max_usd": 144.29,
+      "apc_max_eur": 132.28,
+      "apc_max_usd": 143.64,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -928288,8 +928370,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "15000 RUB",
-      "apc_max_eur": 166.09,
-      "apc_max_usd": 180.36,
+      "apc_max_eur": 165.34,
+      "apc_max_usd": 179.55,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -930555,8 +930637,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.72,
-      "apc_max_usd": 35.51,
+      "apc_max_eur": 32.75,
+      "apc_max_usd": 35.54,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -930595,8 +930677,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "8000 RUB",
-      "apc_max_eur": 88.58,
-      "apc_max_usd": 96.19,
+      "apc_max_eur": 88.18,
+      "apc_max_usd": 95.76,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -931830,7 +931912,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 ARS",
-      "apc_max_eur": 11.36,
+      "apc_max_eur": 11.38,
       "apc_max_usd": 12.36,
       "author_retains": false,
       "peer_review_types": [
@@ -932383,8 +932465,8 @@
       "license_display": "CC BY-NC-ND",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.0,
-      "apc_max_usd": 43.52,
+      "apc_max_eur": 39.56,
+      "apc_max_usd": 42.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -933468,8 +933550,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1680 UAH",
-      "apc_max_eur": 34.35,
-      "apc_max_usd": 37.28,
+      "apc_max_eur": 34.39,
+      "apc_max_usd": 37.31,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -935327,8 +935409,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "30000 NGN",
-      "apc_max_eur": 20.31,
-      "apc_max_usd": 21.93,
+      "apc_max_eur": 20.67,
+      "apc_max_usd": 21.99,
       "author_retains": false,
       "peer_review_types": [
         "Editorial review",
@@ -936411,7 +936493,7 @@
       "apc_has": true,
       "apc_native_display": "40000 XOF",
       "apc_max_eur": 60.96,
-      "apc_max_usd": 66.28,
+      "apc_max_usd": 66.24,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -939958,8 +940040,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -941383,8 +941465,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 UAH",
-      "apc_max_eur": 10.22,
-      "apc_max_usd": 11.1,
+      "apc_max_eur": 10.23,
+      "apc_max_usd": 11.11,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -943429,8 +943511,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 KZT",
-      "apc_max_eur": 1.0,
-      "apc_max_usd": 1.09,
+      "apc_max_eur": 0.99,
+      "apc_max_usd": 1.07,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -943474,8 +943556,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "500 KZT",
-      "apc_max_eur": 1.0,
-      "apc_max_usd": 1.09,
+      "apc_max_eur": 0.99,
+      "apc_max_usd": 1.07,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -948123,8 +948205,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1600 UAH",
-      "apc_max_eur": 32.72,
-      "apc_max_usd": 35.51,
+      "apc_max_eur": 32.75,
+      "apc_max_usd": 35.54,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -952193,8 +952275,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "3000 RUB",
-      "apc_max_eur": 33.22,
-      "apc_max_usd": 36.07,
+      "apc_max_eur": 33.07,
+      "apc_max_usd": 35.91,
       "author_retains": true,
       "peer_review_types": [
         "Single anonymous peer review"
@@ -954699,8 +954781,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "2000 RUB",
-      "apc_max_eur": 22.15,
-      "apc_max_usd": 24.05,
+      "apc_max_eur": 22.05,
+      "apc_max_usd": 23.94,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -955450,8 +955532,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -957124,8 +957206,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1000 UAH",
-      "apc_max_eur": 20.45,
-      "apc_max_usd": 22.19,
+      "apc_max_eur": 20.47,
+      "apc_max_usd": 22.21,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -960196,8 +960278,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1850 EGP",
-      "apc_max_eur": 31.55,
-      "apc_max_usd": 34.26,
+      "apc_max_eur": 31.54,
+      "apc_max_usd": 34.27,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -963491,7 +963573,7 @@
       "apc_has": true,
       "apc_native_display": "50000 XOF",
       "apc_max_eur": 76.2,
-      "apc_max_usd": 82.85,
+      "apc_max_usd": 82.8,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -965407,8 +965489,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "2000 EGP",
-      "apc_max_eur": 34.11,
-      "apc_max_usd": 37.04,
+      "apc_max_eur": 34.09,
+      "apc_max_usd": 37.05,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -971950,7 +972032,7 @@
       "apc_has": true,
       "apc_native_display": "1000 EGP",
       "apc_max_eur": 17.05,
-      "apc_max_usd": 18.52,
+      "apc_max_usd": 18.53,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -972416,8 +972498,8 @@
       "license_display": "CC BY, CC BY-NC",
       "apc_has": true,
       "apc_native_display": "25000 PKR",
-      "apc_max_eur": 83.33,
-      "apc_max_usd": 90.53,
+      "apc_max_eur": 83.22,
+      "apc_max_usd": 90.4,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -972497,8 +972579,8 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "20000 KZT",
-      "apc_max_eur": 40.0,
-      "apc_max_usd": 43.52,
+      "apc_max_eur": 39.56,
+      "apc_max_usd": 42.98,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -973703,8 +973785,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "750 UAH",
-      "apc_max_eur": 15.34,
-      "apc_max_usd": 16.64,
+      "apc_max_eur": 15.35,
+      "apc_max_usd": 16.66,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -974076,7 +974158,7 @@
       "license_display": "CC BY-NC",
       "apc_has": true,
       "apc_native_display": "100 EGP",
-      "apc_max_eur": 1.71,
+      "apc_max_eur": 1.7,
       "apc_max_usd": 1.85,
       "author_retains": true,
       "peer_review_types": [
@@ -976061,7 +976143,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 IQD",
-      "apc_max_eur": 30.45,
+      "apc_max_eur": 30.35,
       "apc_max_usd": 32.95,
       "author_retains": true,
       "peer_review_types": [
@@ -979322,8 +979404,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979362,8 +979444,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979401,8 +979483,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "200 USD / 60000 SYP",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979440,8 +979522,8 @@
       "license_display": "CC BY-NC-SA",
       "apc_has": true,
       "apc_native_display": "60000 SYP / 200 USD",
-      "apc_max_eur": 454.8,
-      "apc_max_usd": 493.44,
+      "apc_max_eur": 454.14,
+      "apc_max_usd": 492.84,
       "author_retains": false,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -979771,8 +979853,8 @@
       "license_display": "CC BY-SA",
       "apc_has": true,
       "apc_native_display": "25000 NGN",
-      "apc_max_eur": 16.93,
-      "apc_max_usd": 18.27,
+      "apc_max_eur": 17.23,
+      "apc_max_usd": 18.32,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -982487,7 +982569,7 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "750000 IQD / 100 USD",
-      "apc_max_eur": 456.75,
+      "apc_max_eur": 455.25,
       "apc_max_usd": 494.25,
       "author_retains": true,
       "peer_review_types": [
@@ -982700,8 +982782,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1047 UAH",
-      "apc_max_eur": 21.41,
-      "apc_max_usd": 23.24,
+      "apc_max_eur": 21.43,
+      "apc_max_usd": 23.25,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -983186,8 +983268,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "50000 NGN",
-      "apc_max_eur": 33.85,
-      "apc_max_usd": 36.55,
+      "apc_max_eur": 34.45,
+      "apc_max_usd": 36.65,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
@@ -985623,8 +985705,8 @@
       "license_display": "CC BY",
       "apc_has": true,
       "apc_native_display": "1440 UAH",
-      "apc_max_eur": 29.45,
-      "apc_max_usd": 31.96,
+      "apc_max_eur": 29.47,
+      "apc_max_usd": 31.98,
       "author_retains": true,
       "peer_review_types": [
         "Double anonymous peer review"
