@@ -1,8 +1,496 @@
 {
-  "generated_at": "2026-12-13T03:29:45.341983+00:00",
+  "generated_at": "2026-12-13T20:35:01.962021+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23408,
+  "item_count": 23410,
   "items": [
+    {
+      "id": "9efb24d1ae804a3fbd9f37e99a0c68f0",
+      "title": "Ankara Üniversitesi SBF Dergisi",
+      "publisher_name": "Ankara University",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Political science (General)",
+        "Economics as a science"
+      ],
+      "subject_display": "Political science (General) · Economics as a science",
+      "languages": [
+        "EN",
+        "TR"
+      ],
+      "language_display": "EN, TR",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-13T18:01:05Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-13T18:01:05Z",
+      "website": "https://dergipark.org.tr/en/pub/ausbf",
+      "author_guidelines_url": "https://dergipark.org.tr/en/pub/ausbf/writing-rules",
+      "article_records_exposed": null,
+      "search_text": "ankara universitesi sbf dergisi ankara university tr asia political science general economics as a science en tr cc by nc nd"
+    },
+    {
+      "id": "799d93bff9a84d28838f9767b4d58895",
+      "title": "Debate Feminista",
+      "publisher_name": "Centro de Investigaciones Y Estudios de Género, Universidad Nacional Autónoma de México",
+      "country": "MX",
+      "continent": "North America",
+      "subjects": [
+        "Social sciences (General)"
+      ],
+      "subject_display": "Social sciences (General)",
+      "languages": [
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "ES, EN, PT",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-13T17:45:57Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-13T17:45:57Z",
+      "website": "https://debatefeminista.cieg.unam.mx/index.php/debate_feminista",
+      "author_guidelines_url": "https://debatefeminista.cieg.unam.mx/index.php/debate_feminista/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "debate feminista centro de investigaciones y estudios de genero universidad nacional autonoma de mexico mx north america social sciences general es en pt cc by nc nd"
+    },
+    {
+      "id": "6295d52b65c149b898fc72d9adf0ba16",
+      "title": "Revista Scientific",
+      "publisher_name": "Instituto Internacional de Investigación y Desarrollo Tecnológico Educativo",
+      "country": "VE",
+      "continent": "South America",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "ES"
+      ],
+      "language_display": "ES",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2017-10-05T16:31:40Z",
+      "created_year": 2017,
+      "created_month": "2017-10",
+      "last_updated": "2026-12-13T17:22:17Z",
+      "website": "http://www.indteca.com/ojs/index.php/Revista_Scientific",
+      "author_guidelines_url": "http://www.indteca.com/ojs/index.php/Revista_Scientific/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista scientific instituto internacional de investigacion y desarrollo tecnologico educativo ve south america social sciences es cc by nc sa"
+    },
+    {
+      "id": "72f508a2e07e4c47aeb3c3735849edfd",
+      "title": "Diglosia",
+      "publisher_name": "Universitas Mulawarman",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Language and Literature"
+      ],
+      "subject_display": "Language and Literature",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "1750000 IDR",
+      "apc_max_eur": 87.94,
+      "apc_max_usd": 95.16,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-06-11T08:20:51Z",
+      "created_year": 2020,
+      "created_month": "2020-06",
+      "last_updated": "2026-12-13T13:18:28Z",
+      "website": "http://diglosiaunmul.com/index.php/diglosia",
+      "author_guidelines_url": "http://diglosiaunmul.com/index.php/diglosia/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "diglosia universitas mulawarman id asia language and literature id en cc by sa"
+    },
+    {
+      "id": "b182d97447424a24919f921eab81defb",
+      "title": "Hebei Yike Daxue Xuebao",
+      "publisher_name": "Editorial Office of Journal of Hebei Medical University",
+      "country": "CN",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "ZH"
+      ],
+      "language_display": "ZH",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-13T12:38:22Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-13T12:38:22Z",
+      "website": "https://hbykxb.publish.founderss.cn/homeNav?lang=en",
+      "author_guidelines_url": "https://hbykxb.publish.founderss.cn/info/14648?lang=en",
+      "article_records_exposed": null,
+      "search_text": "hebei yike daxue xuebao editorial office of journal of hebei medical university cn asia medicine zh cc by nc nd"
+    },
+    {
+      "id": "3cd77c78e41c4964b28c08e0c4012e26",
+      "title": "International Journal of Education and the Arts",
+      "publisher_name": "Pennsylvania State University",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Arts in general",
+        "Education",
+        "Special aspects of education"
+      ],
+      "subject_display": "Arts in general · Education",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2003-09-24T00:00:00Z",
+      "created_year": 2003,
+      "created_month": "2003-09",
+      "last_updated": "2026-12-13T12:14:17Z",
+      "website": "http://www.ijea.org/",
+      "author_guidelines_url": "http://www.ijea.org/submit.html",
+      "article_records_exposed": null,
+      "search_text": "international journal of education and the arts pennsylvania state university us north america arts in general education special aspects of education en cc by nc"
+    },
+    {
+      "id": "7f25f32f7de24e85a43707cc0150b378",
+      "title": "Indian Journal of Experimental Biology",
+      "publisher_name": "CSIR-NIScPR",
+      "country": "IN",
+      "continent": "Asia",
+      "subjects": [
+        "Biology (General)"
+      ],
+      "subject_display": "Biology (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "Handles"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-11-05T08:28:34Z",
+      "created_year": 2020,
+      "created_month": "2020-11",
+      "last_updated": "2026-12-13T11:39:40Z",
+      "website": "http://op.niscpr.res.in/index.php/IJEB",
+      "author_guidelines_url": "http://op.niscpr.res.in/index.php/IJEB/about/submissions#onlineSubmissions",
+      "article_records_exposed": null,
+      "search_text": "indian journal of experimental biology csir niscpr in asia biology general en cc by nc nd"
+    },
+    {
+      "id": "4a4a91f946e040b4b2ef713cb425f3c3",
+      "title": "Helwan International Journal for Nursing Research and Practice",
+      "publisher_name": "Helwan University, Faculty of Nursing",
+      "country": "EG",
+      "continent": "Africa",
+      "subjects": [
+        "Nursing"
+      ],
+      "subject_display": "Nursing",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "2500 EGP",
+      "apc_max_eur": 42.65,
+      "apc_max_usd": 46.09,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-08-27T11:34:03Z",
+      "created_year": 2024,
+      "created_month": "2024-08",
+      "last_updated": "2026-12-13T11:37:59Z",
+      "website": "https://hijnrp.journals.ekb.eg/",
+      "author_guidelines_url": "https://hijnrp.journals.ekb.eg/journal/authors.note",
+      "article_records_exposed": null,
+      "search_text": "helwan international journal for nursing research and practice helwan university faculty of nursing eg africa nursing en cc by"
+    },
+    {
+      "id": "3c59e8f62cfb4d4293f6d1fa590d819c",
+      "title": "Yönetim ve Organizasyon Araştırmaları Dergisi",
+      "publisher_name": "Beta Publishing",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Management. Industrial management",
+        "Organizational behaviour, change and effectiveness. Corporate culture"
+      ],
+      "subject_display": "Management. Industrial management · Organizational behaviour, change and effectiveness. Corporate culture",
+      "languages": [
+        "TR",
+        "EN"
+      ],
+      "language_display": "TR, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2018-01-18T09:01:35Z",
+      "created_year": 2018,
+      "created_month": "2018-01",
+      "last_updated": "2026-12-13T11:36:35Z",
+      "website": "http://betadergi.com/yoad/index.php",
+      "author_guidelines_url": "http://betadergi.com/yoad/notes-for-contributors.html",
+      "article_records_exposed": null,
+      "search_text": "yonetim ve organizasyon arast rmalar dergisi beta publishing tr asia management industrial management organizational behaviour change and effectiveness corporate culture tr en cc by nc nd"
+    },
+    {
+      "id": "697db9548aa44e66b997e833ffb20b4f",
+      "title": "Berkala Arkeologi",
+      "publisher_name": "Balai Arkeologi Yogyakarta",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Archaeology"
+      ],
+      "subject_display": "Archaeology",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-08-21T15:03:26Z",
+      "created_year": 2020,
+      "created_month": "2020-08",
+      "last_updated": "2026-12-13T11:31:41Z",
+      "website": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/index",
+      "author_guidelines_url": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/guidelines",
+      "article_records_exposed": null,
+      "search_text": "berkala arkeologi balai arkeologi yogyakarta id asia archaeology id en cc by nc sa"
+    },
+    {
+      "id": "3537b057c3644e989d212d0624962234",
+      "title": "توسعه اجتماعی",
+      "publisher_name": "Shahid Chamran University Of Ahvaz",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "4000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": 4.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-01-15T15:09:42Z",
+      "created_year": 2025,
+      "created_month": "2025-01",
+      "last_updated": "2026-12-13T06:40:18Z",
+      "website": "https://qjsd.scu.ac.ir/?lang=en",
+      "author_guidelines_url": "https://qjsd.scu.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "shahid chamran university of ahvaz ir asia social sciences fa cc by nc"
+    },
+    {
+      "id": "3fb1967eadc348e6afc6f5374f255e0e",
+      "title": "The Journal of Engineering Research",
+      "publisher_name": "Sultan Qaboos University",
+      "country": "OM",
+      "continent": "Asia",
+      "subjects": [
+        "Engineering (General). Civil engineering (General)"
+      ],
+      "subject_display": "Engineering (General). Civil engineering (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2017-10-16T10:07:28Z",
+      "created_year": 2017,
+      "created_month": "2017-10",
+      "last_updated": "2026-12-13T04:48:29Z",
+      "website": "https://journals.squ.edu.om/index.php/tjer/index",
+      "author_guidelines_url": "https://journals.squ.edu.om/index.php/tjer/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "the journal of engineering research sultan qaboos university om asia engineering general civil engineering general en cc by"
+    },
     {
       "id": "0c17abd1ded344239afb51f130a4423b",
       "title": "Studi di Estetica",
@@ -15772,86 +16260,6 @@
       "search_text": "jurnal kesehatan dr soebandi lembaga penelitian dan pengabdian masyarakat universitas dr soebandi id asia medicine general en cc by sa"
     },
     {
-      "id": "7f25f32f7de24e85a43707cc0150b378",
-      "title": "Indian Journal of Experimental Biology",
-      "publisher_name": "CSIR-NIScPR",
-      "country": "IN",
-      "continent": "Asia",
-      "subjects": [
-        "Biology (General)"
-      ],
-      "subject_display": "Biology (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "Handles"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-11-05T08:28:34Z",
-      "created_year": 2020,
-      "created_month": "2020-11",
-      "last_updated": "2026-11-28T18:39:23Z",
-      "website": "http://op.niscpr.res.in/index.php/IJEB",
-      "author_guidelines_url": "http://op.niscpr.res.in/index.php/IJEB/about/submissions#onlineSubmissions",
-      "article_records_exposed": null,
-      "search_text": "indian journal of experimental biology csir niscpr in asia biology general en cc by nc nd"
-    },
-    {
-      "id": "4a4a91f946e040b4b2ef713cb425f3c3",
-      "title": "Helwan International Journal for Nursing Research and Practice",
-      "publisher_name": "Helwan University, Faculty of Nursing",
-      "country": "EG",
-      "continent": "Africa",
-      "subjects": [
-        "Nursing"
-      ],
-      "subject_display": "Nursing",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "2500 EGP",
-      "apc_max_eur": 42.65,
-      "apc_max_usd": 46.09,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-08-27T11:34:03Z",
-      "created_year": 2024,
-      "created_month": "2024-08",
-      "last_updated": "2026-11-28T18:29:18Z",
-      "website": "https://hijnrp.journals.ekb.eg/",
-      "author_guidelines_url": "https://hijnrp.journals.ekb.eg/journal/authors.note",
-      "article_records_exposed": null,
-      "search_text": "helwan international journal for nursing research and practice helwan university faculty of nursing eg africa nursing en cc by"
-    },
-    {
       "id": "e5c07b9c02ba4f619a4d3b0486eeda0a",
       "title": "iRASD Journal of Energy & Environment",
       "publisher_name": "International Research Alliance for Sustainable Development - iRASD",
@@ -16272,88 +16680,6 @@
       "author_guidelines_url": "https://www.jnacs.com/page_2046.html",
       "article_records_exposed": null,
       "search_text": "journal of nursing advances in clinical sciences journal of nursing advances in clinical sciences ir asia nursing en cc by nc"
-    },
-    {
-      "id": "2d7ef1d01a284a068e310ce3cbcbacfc",
-      "title": "Tianran chanwu yanjiu yu kaifa",
-      "publisher_name": "Science Press",
-      "country": "CN",
-      "continent": "Asia",
-      "subjects": [
-        "Biology (General)",
-        "Biochemistry"
-      ],
-      "subject_display": "Biology (General) · Biochemistry",
-      "languages": [
-        "ZH"
-      ],
-      "language_display": "ZH",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": true,
-      "apc_native_display": "13700 CNY",
-      "apc_max_eur": 1895.26,
-      "apc_max_usd": 2050.75,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-01-25T09:04:41Z",
-      "created_year": 2022,
-      "created_month": "2022-01",
-      "last_updated": "2026-11-27T17:51:10Z",
-      "website": "http://www.trcw.ac.cn/CN/1001-6880/home.shtml",
-      "author_guidelines_url": "http://www.trcw.ac.cn/CN/column/column4.shtml",
-      "article_records_exposed": null,
-      "search_text": "tianran chanwu yanjiu yu kaifa science press cn asia biology general biochemistry zh cc by nc nd"
-    },
-    {
-      "id": "697db9548aa44e66b997e833ffb20b4f",
-      "title": "Berkala Arkeologi",
-      "publisher_name": "Balai Arkeologi Yogyakarta",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Archaeology"
-      ],
-      "subject_display": "Archaeology",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-08-21T15:03:26Z",
-      "created_year": 2020,
-      "created_month": "2020-08",
-      "last_updated": "2026-11-27T17:42:36Z",
-      "website": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/index",
-      "author_guidelines_url": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/guidelines",
-      "article_records_exposed": null,
-      "search_text": "berkala arkeologi balai arkeologi yogyakarta id asia archaeology en id cc by nc sa"
     },
     {
       "id": "6ffc438136f84623967475067c22d09b",
@@ -93453,46 +93779,6 @@
       "search_text": "revista chapingo serie horticultura universidad autonoma chapingo mx north america agriculture general plant culture es en cc by nc nd"
     },
     {
-      "id": "3fb1967eadc348e6afc6f5374f255e0e",
-      "title": "The Journal of Engineering Research",
-      "publisher_name": "Sultan Qaboos University",
-      "country": "OM",
-      "continent": "Asia",
-      "subjects": [
-        "Engineering (General). Civil engineering (General)"
-      ],
-      "subject_display": "Engineering (General). Civil engineering (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-10-16T10:07:28Z",
-      "created_year": 2017,
-      "created_month": "2017-10",
-      "last_updated": "2026-09-17T10:55:31Z",
-      "website": "https://journals.squ.edu.om/index.php/tjer/index",
-      "author_guidelines_url": "https://journals.squ.edu.om/index.php/tjer/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "the journal of engineering research sultan qaboos university om asia engineering general civil engineering general en cc by"
-    },
-    {
       "id": "93903e76c76c4a8fa430cd049248db59",
       "title": "RechtIdee",
       "publisher_name": "Universitas Trunojoyo Madura",
@@ -116436,48 +116722,6 @@
       "author_guidelines_url": "https://www.scielo.br/journal/rsp/about/#instructions",
       "article_records_exposed": null,
       "search_text": "revista de saude publica universidade de sao paulo br south america public aspects of medicine en pt es cc by"
-    },
-    {
-      "id": "3cd77c78e41c4964b28c08e0c4012e26",
-      "title": "International Journal of Education and the Arts",
-      "publisher_name": "Pennsylvania State University",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Arts in general",
-        "Education",
-        "Special aspects of education"
-      ],
-      "subject_display": "Arts in general · Education",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2003-09-24T00:00:00Z",
-      "created_year": 2003,
-      "created_month": "2003-09",
-      "last_updated": "2026-09-17T10:55:07Z",
-      "website": "http://www.ijea.org/",
-      "author_guidelines_url": "http://www.ijea.org/submit.html",
-      "article_records_exposed": null,
-      "search_text": "international journal of education and the arts pennsylvania state university us north america arts in general education special aspects of education en cc by nc"
     },
     {
       "id": "b35d317a6ff04164a328f8523f4a78f2",
@@ -184122,47 +184366,6 @@
       "author_guidelines_url": "https://www.degruyterbrill.com/publication/journal_key/JCI/downloadAsset/JCI_Instruction%20for%20Authors.pdf",
       "article_records_exposed": null,
       "search_text": "journal of causal inference de gruyter pl europe mathematics probabilities mathematical statistics en cc by"
-    },
-    {
-      "id": "72f508a2e07e4c47aeb3c3735849edfd",
-      "title": "Diglosia",
-      "publisher_name": "Universitas Mulawarman",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Language and Literature"
-      ],
-      "subject_display": "Language and Literature",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "1750000 IDR",
-      "apc_max_eur": 87.94,
-      "apc_max_usd": 95.16,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-06-11T08:20:51Z",
-      "created_year": 2020,
-      "created_month": "2020-06",
-      "last_updated": "2026-09-17T10:54:07Z",
-      "website": "http://diglosiaunmul.com/index.php/diglosia",
-      "author_guidelines_url": "http://diglosiaunmul.com/index.php/diglosia/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "diglosia universitas mulawarman id asia language and literature id en cc by sa"
     },
     {
       "id": "f41048b92fbe441096e13800b831ded8",
@@ -691091,46 +691294,6 @@
       "search_text": "international journal of bio resource and stress management puspa publishing house in asia social sciences agriculture microbiology en cc by nc sa"
     },
     {
-      "id": "3537b057c3644e989d212d0624962234",
-      "title": "توسعه اجتماعی",
-      "publisher_name": "Shahid Chamran University Of Ahvaz",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Social Sciences"
-      ],
-      "subject_display": "Social Sciences",
-      "languages": [
-        "FA"
-      ],
-      "language_display": "FA",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "4000000 IRR",
-      "apc_max_eur": null,
-      "apc_max_usd": 4.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-01-15T15:09:42Z",
-      "created_year": 2025,
-      "created_month": "2025-01",
-      "last_updated": "2026-09-17T10:44:42Z",
-      "website": "https://qjsd.scu.ac.ir/?lang=en",
-      "author_guidelines_url": "https://qjsd.scu.ac.ir/journal/authors.note?lang=en",
-      "article_records_exposed": null,
-      "search_text": "shahid chamran university of ahvaz ir asia social sciences fa cc by nc"
-    },
-    {
       "id": "634a1c9204da43078921b099363e194d",
       "title": "Pizhūhish/hā-yi tulīd-i giyāhī",
       "publisher_name": "Gorgan University of Agricultural Sciences and Natural Resources",
@@ -708190,44 +708353,6 @@
       "author_guidelines_url": "https://escholarship.org/uc/ucm_mwp_ucmurj/submissionguidelines",
       "article_records_exposed": null,
       "search_text": "uc merced undergraduate research journal escholarship publishing university of california us north america general works en cc by nc nd"
-    },
-    {
-      "id": "6295d52b65c149b898fc72d9adf0ba16",
-      "title": "Revista Scientific",
-      "publisher_name": "Instituto Internacional de Investigación y Desarrollo Tecnológico Educativo",
-      "country": "VE",
-      "continent": "South America",
-      "subjects": [
-        "Social Sciences"
-      ],
-      "subject_display": "Social Sciences",
-      "languages": [
-        "ES"
-      ],
-      "language_display": "ES",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2017-10-05T16:31:40Z",
-      "created_year": 2017,
-      "created_month": "2017-10",
-      "last_updated": "2026-09-17T10:44:23Z",
-      "website": "http://www.indteca.com/ojs/index.php/Revista_Scientific",
-      "author_guidelines_url": "http://www.indteca.com/ojs/index.php/Revista_Scientific/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "revista scientific instituto internacional de investigacion y desarrollo tecnologico educativo ve south america social sciences es cc by nc sa"
     },
     {
       "id": "2ca60120a5fe4b45ad35392d710df82a",
@@ -948957,46 +949082,6 @@
       "author_guidelines_url": "https://sustinerejes.com/index.php/a/guideforauthor",
       "article_records_exposed": null,
       "search_text": "sustinere journal of environment and sustainability centre for science and technology iain surakarta id asia environmental engineering environmental sciences en cc by sa"
-    },
-    {
-      "id": "3c59e8f62cfb4d4293f6d1fa590d819c",
-      "title": "Yönetim ve Organizasyon Araştırmaları Dergisi",
-      "publisher_name": "Beta Publishing",
-      "country": "TR",
-      "continent": "Asia",
-      "subjects": [
-        "Management. Industrial management",
-        "Organizational behaviour, change and effectiveness. Corporate culture"
-      ],
-      "subject_display": "Management. Industrial management · Organizational behaviour, change and effectiveness. Corporate culture",
-      "languages": [
-        "TR",
-        "EN"
-      ],
-      "language_display": "TR, EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2018-01-18T09:01:35Z",
-      "created_year": 2018,
-      "created_month": "2018-01",
-      "last_updated": "2026-09-17T10:39:15Z",
-      "website": "http://betadergi.com/yoad/index.php",
-      "author_guidelines_url": "http://betadergi.com/yoad/notes-for-contributors.html",
-      "article_records_exposed": null,
-      "search_text": "yonetim ve organizasyon arast rmalar dergisi beta publishing tr asia management industrial management organizational behaviour change and effectiveness corporate culture tr en cc by nc nd"
     },
     {
       "id": "3a5c98bdba704bffaff83dfa302d4b64",
