@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T20:35:01.962021+00:00",
+  "generated_at": "2026-12-15T09:07:02.179101+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23410,
-  "article_total": 14142137,
+  "journal_total": 23420,
+  "article_total": 14159568,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23410
+      "value": 23420
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14142137,
+      "value": 14159568,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,11 +869,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14629
+          "value": 14634
         },
         {
           "name": "Yes",
-          "value": 8781
+          "value": 8786
         }
       ]
     },
@@ -883,11 +883,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15190
+          "value": 15198
         },
         {
           "name": "No",
-          "value": 8220
+          "value": 8222
         }
       ]
     },
@@ -897,7 +897,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2698
+          "value": 2703
         },
         {
           "name": "GB",
@@ -909,7 +909,7 @@
         },
         {
           "name": "US",
-          "value": 1347
+          "value": 1348
         },
         {
           "name": "IR",
@@ -929,7 +929,7 @@
         },
         {
           "name": "TR",
-          "value": 725
+          "value": 728
         },
         {
           "name": "RU",
@@ -943,11 +943,11 @@
       "items": [
         {
           "name": "Europe",
-          "value": 10428
+          "value": 10427
         },
         {
           "name": "Asia",
-          "value": 6963
+          "value": 6973
         },
         {
           "name": "South America",
@@ -955,7 +955,7 @@
         },
         {
           "name": "North America",
-          "value": 2079
+          "value": 2080
         },
         {
           "name": "Africa",
@@ -973,7 +973,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19730
+          "value": 19740
         },
         {
           "name": "ES",
@@ -989,7 +989,7 @@
         },
         {
           "name": "ID",
-          "value": 1783
+          "value": 1785
         },
         {
           "name": "RU",
@@ -997,11 +997,11 @@
         },
         {
           "name": "DE",
-          "value": 913
+          "value": 912
         },
         {
           "name": "IT",
-          "value": 904
+          "value": 903
         },
         {
           "name": "FA",
@@ -1009,7 +1009,7 @@
         },
         {
           "name": "AR",
-          "value": 656
+          "value": 657
         }
       ]
     },
@@ -1019,7 +1019,7 @@
       "items": [
         {
           "name": "Medicine",
-          "value": 1157
+          "value": 1158
         },
         {
           "name": "Social Sciences",
@@ -1027,7 +1027,7 @@
         },
         {
           "name": "Education",
-          "value": 840
+          "value": 841
         },
         {
           "name": "Social sciences (General)",
@@ -1035,7 +1035,7 @@
         },
         {
           "name": "Education (General)",
-          "value": 645
+          "value": 647
         },
         {
           "name": "Language and Literature",
@@ -1043,11 +1043,11 @@
         },
         {
           "name": "Medicine (General)",
-          "value": 620
+          "value": 621
         },
         {
           "name": "Special aspects of education",
-          "value": 564
+          "value": 563
         },
         {
           "name": "Business",
@@ -1065,7 +1065,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12145
+          "value": 12152
         },
         {
           "name": "CC BY-NC-ND",
@@ -1073,7 +1073,7 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5148
+          "value": 5151
         },
         {
           "name": "CC BY-NC-SA",
@@ -1081,7 +1081,7 @@
         },
         {
           "name": "CC BY-SA",
-          "value": 2045
+          "value": 2046
         },
         {
           "name": "CC BY-ND",
@@ -1107,15 +1107,15 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15404
+          "value": 15410
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6388
+          "value": 6389
         },
         {
           "name": "Unspecified peer review",
-          "value": 1700
+          "value": 1704
         },
         {
           "name": "Editorial review",
@@ -1123,7 +1123,7 @@
         },
         {
           "name": "Open peer review",
-          "value": 414
+          "value": 413
         }
       ]
     },
@@ -1133,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20091
+          "value": 20102
         },
         {
           "name": "Handles",
@@ -1163,11 +1163,11 @@
         },
         {
           "name": "Portico",
-          "value": 4599
+          "value": 4603
         },
         {
           "name": "LOCKSS",
-          "value": 2044
+          "value": 2043
         },
         {
           "name": "PKP PN",
@@ -1595,7 +1595,7 @@
             9,
             14,
             7,
-            14,
+            13,
             21,
             38,
             15,
@@ -1723,7 +1723,7 @@
             131,
             116,
             144,
-            88,
+            87,
             180,
             170,
             207,
@@ -1805,7 +1805,7 @@
             245,
             158,
             215,
-            65
+            77
           ]
         }
       ]
@@ -1816,7 +1816,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2698
+          "value": 2703
         },
         {
           "name": "GB",
@@ -1828,7 +1828,7 @@
         },
         {
           "name": "US",
-          "value": 1347
+          "value": 1348
         },
         {
           "name": "IR",
@@ -1848,7 +1848,7 @@
         },
         {
           "name": "TR",
-          "value": 725
+          "value": 728
         },
         {
           "name": "RU",
@@ -1864,7 +1864,7 @@
         },
         {
           "name": "IT",
-          "value": 533
+          "value": 532
         },
         {
           "name": "NL",
@@ -1872,7 +1872,7 @@
         },
         {
           "name": "IN",
-          "value": 466
+          "value": 468
         },
         {
           "name": "CO",
@@ -1907,11 +1907,11 @@
           "value": 229
         },
         {
-          "name": "PK",
+          "name": "RS",
           "value": 206
         },
         {
-          "name": "RS",
+          "name": "PK",
           "value": 206
         },
         {
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-13T20:35:00.748365+00:00",
+    "fetched_at": "2026-12-15T09:07:01.029434+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
