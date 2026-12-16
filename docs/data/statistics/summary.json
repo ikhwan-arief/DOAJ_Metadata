@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T09:07:02.179101+00:00",
+  "generated_at": "2026-12-16T05:23:10.872275+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23420,
-  "article_total": 14159568,
+  "journal_total": 23426,
+  "article_total": 14164419,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23420
+      "value": 23426
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14159568,
+      "value": 14164419,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,11 +869,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14634
+          "value": 14639
         },
         {
           "name": "Yes",
-          "value": 8786
+          "value": 8787
         }
       ]
     },
@@ -883,7 +883,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15198
+          "value": 15204
         },
         {
           "name": "No",
@@ -947,15 +947,15 @@
         },
         {
           "name": "Asia",
-          "value": 6973
+          "value": 6976
         },
         {
           "name": "South America",
-          "value": 2809
+          "value": 2810
         },
         {
           "name": "North America",
-          "value": 2080
+          "value": 2082
         },
         {
           "name": "Africa",
@@ -973,15 +973,15 @@
       "items": [
         {
           "name": "EN",
-          "value": 19740
+          "value": 19746
         },
         {
           "name": "ES",
-          "value": 4074
+          "value": 4076
         },
         {
           "name": "PT",
-          "value": 2266
+          "value": 2267
         },
         {
           "name": "FR",
@@ -1023,7 +1023,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 989
+          "value": 991
         },
         {
           "name": "Education",
@@ -1043,7 +1043,7 @@
         },
         {
           "name": "Medicine (General)",
-          "value": 621
+          "value": 622
         },
         {
           "name": "Special aspects of education",
@@ -1051,7 +1051,7 @@
         },
         {
           "name": "Business",
-          "value": 478
+          "value": 479
         },
         {
           "name": "Biology (General)",
@@ -1065,7 +1065,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12152
+          "value": 12157
         },
         {
           "name": "CC BY-NC-ND",
@@ -1077,7 +1077,7 @@
         },
         {
           "name": "CC BY-NC-SA",
-          "value": 2174
+          "value": 2175
         },
         {
           "name": "CC BY-SA",
@@ -1107,7 +1107,7 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15410
+          "value": 15416
         },
         {
           "name": "Single anonymous peer review",
@@ -1133,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20102
+          "value": 20107
         },
         {
           "name": "Handles",
@@ -1171,7 +1171,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1955
+          "value": 1956
         },
         {
           "name": "PMC",
@@ -1805,7 +1805,7 @@
             245,
             158,
             215,
-            77
+            83
           ]
         }
       ]
@@ -1872,7 +1872,7 @@
         },
         {
           "name": "IN",
-          "value": 468
+          "value": 471
         },
         {
           "name": "CO",
@@ -1904,7 +1904,7 @@
         },
         {
           "name": "CA",
-          "value": 229
+          "value": 230
         },
         {
           "name": "RS",
@@ -1915,11 +1915,11 @@
           "value": 206
         },
         {
-          "name": "IQ",
-          "value": 194
+          "name": "CL",
+          "value": 195
         },
         {
-          "name": "CL",
+          "name": "IQ",
           "value": 194
         },
         {
@@ -2163,6 +2163,10 @@
           "value": 11
         },
         {
+          "name": "PA",
+          "value": 10
+        },
+        {
           "name": "TZ",
           "value": 10
         },
@@ -2184,10 +2188,6 @@
         },
         {
           "name": "AE",
-          "value": 9
-        },
-        {
-          "name": "PA",
           "value": 9
         },
         {
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-15T09:07:01.029434+00:00",
+    "fetched_at": "2026-12-16T05:23:09.375544+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
