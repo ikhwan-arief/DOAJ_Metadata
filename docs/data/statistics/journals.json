@@ -1,8 +1,1864 @@
 {
-  "generated_at": "2026-12-17T03:49:28.037617+00:00",
+  "generated_at": "2026-12-17T12:03:54.068745+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23432,
+  "item_count": 23439,
   "items": [
+    {
+      "id": "7bf271f37c8d420185a288eeb3503664",
+      "title": "Al-Tanzim: Jurnal Manajemen Pendidikan Islam",
+      "publisher_name": "Nurul Jadid University",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Special aspects of education",
+        "Islam"
+      ],
+      "subject_display": "Special aspects of education · Islam",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "180 USD",
+      "apc_max_eur": 168.16,
+      "apc_max_usd": 180.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-07-10T10:23:27Z",
+      "created_year": 2019,
+      "created_month": "2019-07",
+      "last_updated": "2026-12-17T12:00:56Z",
+      "website": "https://ejournal.unuja.ac.id/index.php/al-tanzim/index",
+      "author_guidelines_url": "https://ejournal.unuja.ac.id/index.php/al-tanzim/pages/view/Author%20Guideliness",
+      "article_records_exposed": null,
+      "search_text": "al tanzim jurnal manajemen pendidikan islam nurul jadid university id asia special aspects of education islam en id cc by nc sa"
+    },
+    {
+      "id": "c32a07c5eac345e4b9e5883d04f641b8",
+      "title": "Revista UniVap",
+      "publisher_name": "Universidade do Vale do Paraíba",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "General Works"
+      ],
+      "subject_display": "General Works",
+      "languages": [
+        "PT"
+      ],
+      "language_display": "PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2014-06-28T13:54:24Z",
+      "created_year": 2014,
+      "created_month": "2014-06",
+      "last_updated": "2026-12-17T11:35:07Z",
+      "website": "http://revista.univap.br",
+      "author_guidelines_url": "http://www.univap.br/univap/pro_reitorias/int_uni_soc/normas.php",
+      "article_records_exposed": null,
+      "search_text": "revista univap universidade do vale do paraiba br south america general works pt cc by"
+    },
+    {
+      "id": "0c7b64b53e644b83b4498126308d83c0",
+      "title": "Exercise Medicine",
+      "publisher_name": "Sapientia Publishing Group",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Sports medicine"
+      ],
+      "subject_display": "Sports medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1200 USD",
+      "apc_max_eur": 1121.08,
+      "apc_max_usd": 1200.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2018-03-19T13:49:26Z",
+      "created_year": 2018,
+      "created_month": "2018-03",
+      "last_updated": "2026-12-17T11:22:35Z",
+      "website": "http://exercmed.org/",
+      "author_guidelines_url": "http://exercmed.org/authors/authors.php",
+      "article_records_exposed": null,
+      "search_text": "exercise medicine sapientia publishing group kr asia sports medicine en cc by"
+    },
+    {
+      "id": "4bcdc00a3beb4f2c8407d983af2359a0",
+      "title": "Tạp chí Sức khỏe và Lão hóa (Journal of Health and Aging)",
+      "publisher_name": "Thong Nhat Hospital",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine (General)"
+      ],
+      "subject_display": "Medicine (General)",
+      "languages": [
+        "VI",
+        "EN"
+      ],
+      "language_display": "VI, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2026-04-06T05:17:13Z",
+      "created_year": 2026,
+      "created_month": "2026-04",
+      "last_updated": "2026-12-17T11:22:18Z",
+      "website": "https://tcsuckhoelaohoa.vn/bvtn/vi/",
+      "author_guidelines_url": "https://tcsuckhoelaohoa.vn/bvtn/vi/information/authors",
+      "article_records_exposed": null,
+      "search_text": "tap chi suc khoe va lao hoa journal of health and aging thong nhat hospital vn asia medicine general vi en cc by nc nd"
+    },
+    {
+      "id": "193086a2ad25447c804587cf21598b42",
+      "title": "Kembara: Jurnal Keilmuan Bahasa, Sastra, dan Pengajarannya",
+      "publisher_name": "Lembaga Pengembangan Publikasi Ilmiah (LPPI) Universitas Muhammadiyah Malang",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Language and Literature"
+      ],
+      "subject_display": "Language and Literature",
+      "languages": [
+        "ID"
+      ],
+      "language_display": "ID",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "2000000 IDR",
+      "apc_max_eur": 101.48,
+      "apc_max_usd": 108.63,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-08-13T03:51:58Z",
+      "created_year": 2019,
+      "created_month": "2019-08",
+      "last_updated": "2026-12-17T11:22:06Z",
+      "website": "http://ejournal.umm.ac.id/index.php/kembara/index",
+      "author_guidelines_url": "https://ejournal.umm.ac.id/index.php/kembara/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "kembara jurnal keilmuan bahasa sastra dan pengajarannya lembaga pengembangan publikasi ilmiah lppi universitas muhammadiyah malang id asia language and literature id cc by"
+    },
+    {
+      "id": "434396c1702a4c80a165dd2131140576",
+      "title": "Encephalitis",
+      "publisher_name": "Korean Encephalitis and Neuroinflammation Society",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Infectious and parasitic diseases",
+        "Neurology. Diseases of the nervous system"
+      ],
+      "subject_display": "Infectious and parasitic diseases · Neurology. Diseases of the nervous system",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-10-11T12:14:17Z",
+      "created_year": 2021,
+      "created_month": "2021-10",
+      "last_updated": "2026-12-17T11:21:52Z",
+      "website": "https://www.encephalitisjournal.org/",
+      "author_guidelines_url": "https://www.encephalitisjournal.org/authors/authors.php",
+      "article_records_exposed": null,
+      "search_text": "encephalitis korean encephalitis and neuroinflammation society kr asia infectious and parasitic diseases neurology diseases of the nervous system en cc by nc"
+    },
+    {
+      "id": "2d11016b025e4caf997ae62a2e8ee2d1",
+      "title": "Mathema",
+      "publisher_name": "Universitas Teknokrat Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education (General)",
+        "Mathematics"
+      ],
+      "subject_display": "Education (General) · Mathematics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "500000 IDR",
+      "apc_max_eur": 25.37,
+      "apc_max_usd": 27.16,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2022-06-03T02:00:53Z",
+      "created_year": 2022,
+      "created_month": "2022-06",
+      "last_updated": "2026-12-17T11:21:26Z",
+      "website": "https://publikasi.teknokrat.ac.id/index.php/jurnalmathema/index",
+      "author_guidelines_url": "https://publikasi.teknokrat.ac.id/index.php/jurnalmathema/authorguideline",
+      "article_records_exposed": null,
+      "search_text": "mathema universitas teknokrat indonesia id asia education general mathematics en cc by sa"
+    },
+    {
+      "id": "daf0ab64ca4b420e8b3b3d0b39eb9cd3",
+      "title": "Gut and Liver",
+      "publisher_name": "Gastroenterology Council for Gut and Liver",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Diseases of the digestive system. Gastroenterology"
+      ],
+      "subject_display": "Diseases of the digestive system. Gastroenterology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1300 USD",
+      "apc_max_eur": 1214.5,
+      "apc_max_usd": 1300.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC"
+      ],
+      "created_date": "2023-10-13T15:29:10Z",
+      "created_year": 2023,
+      "created_month": "2023-10",
+      "last_updated": "2026-12-17T11:21:11Z",
+      "website": "https://www.gutnliver.org/main.html",
+      "author_guidelines_url": "https://www.gutnliver.org/content/authors/instruction_for_authors.html",
+      "article_records_exposed": null,
+      "search_text": "gut and liver gastroenterology council for gut and liver kr asia diseases of the digestive system gastroenterology en cc by nc"
+    },
+    {
+      "id": "474e72f4b038415db7321c4eca70e297",
+      "title": "Jurnal Tumbuhan Obat Indonesia",
+      "publisher_name": "Universitas Tidar",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Pharmacy and materia medica"
+      ],
+      "subject_display": "Pharmacy and materia medica",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1500000 IDR",
+      "apc_max_eur": 76.11,
+      "apc_max_usd": 81.47,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2026-01-27T09:15:42Z",
+      "created_year": 2026,
+      "created_month": "2026-01",
+      "last_updated": "2026-12-17T11:20:58Z",
+      "website": "https://journal.untidar.ac.id/index.php/toi/index",
+      "author_guidelines_url": "https://journal.untidar.ac.id/index.php/toi/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "jurnal tumbuhan obat indonesia universitas tidar id asia pharmacy and materia medica id en cc by"
+    },
+    {
+      "id": "e970b99a786b4240b30ef75e2044e87e",
+      "title": "Pediatric Emergency Medicine Journal",
+      "publisher_name": "Korean Society of Pediatric Emergency Medicine",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "300000 KRW / 300 USD",
+      "apc_max_eur": 280.27,
+      "apc_max_usd": 300.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-11-15T09:51:35Z",
+      "created_year": 2022,
+      "created_month": "2022-11",
+      "last_updated": "2026-12-17T11:20:43Z",
+      "website": "https://www.pemj.org/",
+      "author_guidelines_url": "https://www.pemj.org/authors/authors.php",
+      "article_records_exposed": null,
+      "search_text": "pediatric emergency medicine journal korean society of pediatric emergency medicine kr asia medicine en cc by nc"
+    },
+    {
+      "id": "058603b06a974a99869451d49a3660de",
+      "title": "Ascarya",
+      "publisher_name": "Perkumpulan Alumni dan Santri Mahyajatul Qurro'",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Islam",
+        "Social Sciences"
+      ],
+      "subject_display": "Islam · Social Sciences",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "550 USD / 5000000 IDR",
+      "apc_max_eur": 513.83,
+      "apc_max_usd": 550.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-07-29T12:36:34Z",
+      "created_year": 2022,
+      "created_month": "2022-07",
+      "last_updated": "2026-12-17T11:20:27Z",
+      "website": "https://journal.ascarya.or.id/index.php/iscs/index",
+      "author_guidelines_url": "https://journal.ascarya.or.id/index.php/iscs/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "ascarya perkumpulan alumni dan santri mahyajatul qurro id asia islam social sciences id en cc by nc"
+    },
+    {
+      "id": "ba5d6e820fe5482c8d6e6a33b85b1c5c",
+      "title": "Zwitscher-Maschine",
+      "publisher_name": "Zentrum Paul Klee",
+      "country": "CH",
+      "continent": "Europe",
+      "subjects": [
+        "Arts in general"
+      ],
+      "subject_display": "Arts in general",
+      "languages": [
+        "DE",
+        "EN"
+      ],
+      "language_display": "DE, EN",
+      "license_types": [
+        "CC BY-SA",
+        "CC BY-ND",
+        "CC BY-NC",
+        "CC BY-NC-SA",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-SA, CC BY-ND, CC BY-NC, CC BY-NC-SA, CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Open peer review"
+      ],
+      "peer_review_display": "Open peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "arthistoricum.net Publishing by Heidelberg University Library"
+      ],
+      "created_date": "2021-02-26T13:41:45Z",
+      "created_year": 2021,
+      "created_month": "2021-02",
+      "last_updated": "2026-12-17T11:12:39Z",
+      "website": "https://zwitscher-maschine.org/",
+      "author_guidelines_url": "https://zwitscher-maschine.org/for-authors",
+      "article_records_exposed": null,
+      "search_text": "zwitscher maschine zentrum paul klee ch europe arts in general de en cc by sa cc by nd cc by nc cc by nc sa cc by nc nd"
+    },
+    {
+      "id": "0ffa8f9c18024c18987e86b6343c04f3",
+      "title": "De Musica Disserenda",
+      "publisher_name": "ZRC SAZU, Založba ZRC",
+      "country": "SI",
+      "continent": "Europe",
+      "subjects": [
+        "Music",
+        "Musical instruction and study",
+        "Literature on music"
+      ],
+      "subject_display": "Music · Musical instruction and study",
+      "languages": [
+        "FR",
+        "IT",
+        "DE",
+        "EN",
+        "SL"
+      ],
+      "language_display": "FR, IT, DE, EN, SL",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-07-26T10:47:29Z",
+      "created_year": 2022,
+      "created_month": "2022-07",
+      "last_updated": "2026-12-17T11:02:59Z",
+      "website": "https://ojs.zrc-sazu.si/dmd",
+      "author_guidelines_url": "https://ojs.zrc-sazu.si/dmd/prispevki",
+      "article_records_exposed": null,
+      "search_text": "de musica disserenda zrc sazu zalozba zrc si europe music musical instruction and study literature on music fr it de en sl cc by nc nd"
+    },
+    {
+      "id": "303f4edcf7ba451c8b7aa8547c235f29",
+      "title": "Acta Historiae Artis Slovenica",
+      "publisher_name": "ZRC SAZU, Založba ZRC",
+      "country": "SI",
+      "continent": "Europe",
+      "subjects": [
+        "History of the arts"
+      ],
+      "subject_display": "History of the arts",
+      "languages": [
+        "SL",
+        "EN",
+        "DE",
+        "IT"
+      ],
+      "language_display": "SL, EN, DE, IT",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-10-07T08:22:36Z",
+      "created_year": 2022,
+      "created_month": "2022-10",
+      "last_updated": "2026-12-17T10:59:40Z",
+      "website": "https://ojs.zrc-sazu.si/ahas",
+      "author_guidelines_url": "https://ojs.zrc-sazu.si/ahas/prispevki",
+      "article_records_exposed": null,
+      "search_text": "acta historiae artis slovenica zrc sazu zalozba zrc si europe history of the arts sl en de it cc by nc nd"
+    },
+    {
+      "id": "3b83ed307076445bafbe12257afc7c45",
+      "title": "Acta Gymnica",
+      "publisher_name": "Palacký University Olomouc",
+      "country": "CZ",
+      "continent": "Europe",
+      "subjects": [
+        "Sports medicine"
+      ],
+      "subject_display": "Sports medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2015-12-19T17:33:16Z",
+      "created_year": 2015,
+      "created_month": "2015-12",
+      "last_updated": "2026-12-17T10:53:23Z",
+      "website": "https://gymnica.upol.cz/",
+      "author_guidelines_url": "https://gymnica.upol.cz/artkey/inf-990000-2200_Author_Guidelines.php",
+      "article_records_exposed": null,
+      "search_text": "acta gymnica palacky university olomouc cz europe sports medicine en cc by"
+    },
+    {
+      "id": "d5d934e51efe472db0ac056bc08b737d",
+      "title": "Saúde, Ética & Justiça",
+      "publisher_name": "Universidade de Sao Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Public aspects of medicine"
+      ],
+      "subject_display": "Public aspects of medicine",
+      "languages": [
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "ES, EN, PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-01-30T09:40:58Z",
+      "created_year": 2021,
+      "created_month": "2021-01",
+      "last_updated": "2026-12-17T10:41:39Z",
+      "website": "https://www.revistas.usp.br/sej/index",
+      "author_guidelines_url": "https://www.revistas.usp.br/sej/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "saude etica justica universidade de sao paulo br south america public aspects of medicine es en pt cc by"
+    },
+    {
+      "id": "0c17abd1ded344239afb51f130a4423b",
+      "title": "Studi di Estetica",
+      "publisher_name": "Mimesis Edizioni",
+      "country": "IT",
+      "continent": "Europe",
+      "subjects": [
+        "Aesthetics",
+        "Philosophy (General)"
+      ],
+      "subject_display": "Aesthetics · Philosophy (General)",
+      "languages": [
+        "EN",
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "language_display": "EN, FR, DE, IT, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-02-12T10:53:32Z",
+      "created_year": 2019,
+      "created_month": "2019-02",
+      "last_updated": "2026-12-17T10:05:38Z",
+      "website": "http://mimesisedizioni.it/journals/index.php/studi-di-estetica/index",
+      "author_guidelines_url": "https://journals.mimesisedizioni.it/index.php/studi-di-estetica/callforpapers",
+      "article_records_exposed": null,
+      "search_text": "studi di estetica mimesis edizioni it europe aesthetics philosophy general en fr de it es cc by"
+    },
+    {
+      "id": "d40ae18ada3b459e99dffdfb0cfecefc",
+      "title": "Journal of Religious and Social Studies",
+      "publisher_name": "School of Religious and Social Studies -SRSS",
+      "country": "PK",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "30000 PKR / 200 USD",
+      "apc_max_eur": 186.85,
+      "apc_max_usd": 200.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Triple-anonymous peer review"
+      ],
+      "peer_review_display": "Triple-anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Internet Archive"
+      ],
+      "created_date": "2024-03-20T16:58:23Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-17T09:49:15Z",
+      "website": "http://ejrss.com/index.php/jrss/index",
+      "author_guidelines_url": "http://ejrss.com/index.php/jrss/guidelines-for-authors",
+      "article_records_exposed": null,
+      "search_text": "journal of religious and social studies school of religious and social studies srss pk asia islam en cc by nc"
+    },
+    {
+      "id": "85323c433ce14e9fb1761ef6a677ff6f",
+      "title": "Tourist Destination",
+      "publisher_name": "Bekir Bora Dedeoğlu",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Hospitality industry. Hotels, clubs, restaurants, etc. Food service"
+      ],
+      "subject_display": "Hospitality industry. Hotels, clubs, restaurants, etc. Food service",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T09:28:14Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T09:28:14Z",
+      "website": "https://tourdes.org/index.php",
+      "author_guidelines_url": "https://tourdes.org/index.php?page=policies&slug=author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "tourist destination bekir bora dedeoglu tr asia hospitality industry hotels clubs restaurants etc food service en cc by"
+    },
+    {
+      "id": "345c98d9b2f9476a89b219e832743092",
+      "title": "U. Llacta",
+      "publisher_name": "Universidad Ricardo Palma",
+      "country": "PE",
+      "continent": "South America",
+      "subjects": [
+        "Architecture"
+      ],
+      "subject_display": "Architecture",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T09:24:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T09:24:15Z",
+      "website": "https://revistas.urp.edu.pe/index.php/ullaqta/index",
+      "author_guidelines_url": "https://revistas.urp.edu.pe/index.php/ullaqta/information/authors",
+      "article_records_exposed": null,
+      "search_text": "u llacta universidad ricardo palma pe south america architecture en es cc by nc sa"
+    },
+    {
+      "id": "b84e62453f414517a992ecaf8dce5259",
+      "title": "Міжнародні та політичні дослідження",
+      "publisher_name": "Publishing House \"Helvetica\"",
+      "country": "UA",
+      "continent": "Europe",
+      "subjects": [
+        "Political science"
+      ],
+      "subject_display": "Political science",
+      "languages": [
+        "EN",
+        "UK"
+      ],
+      "language_display": "EN, UK",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1400 UAH",
+      "apc_max_eur": 28.8,
+      "apc_max_usd": 30.87,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review",
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review, Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Journal's website"
+      ],
+      "created_date": "2026-12-17T09:04:07Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T09:04:07Z",
+      "website": "https://journals.onu.in.ua/index.php/interpolis",
+      "author_guidelines_url": "https://journals.onu.in.ua/index.php/interpolis/requirements",
+      "article_records_exposed": null,
+      "search_text": "publishing house helvetica ua europe political science en uk cc by"
+    },
+    {
+      "id": "ddc12bd19d9340579f4b137dbf676e5d",
+      "title": "Культурологічний альманах",
+      "publisher_name": "Publishing House \"Helvetica\"",
+      "country": "UA",
+      "continent": "Europe",
+      "subjects": [
+        "Museums. Collectors and collecting",
+        "Philosophy. Psychology. Religion"
+      ],
+      "subject_display": "Museums. Collectors and collecting · Philosophy. Psychology. Religion",
+      "languages": [
+        "FR",
+        "DE",
+        "PL",
+        "EN",
+        "UK"
+      ],
+      "language_display": "FR, DE, PL, EN, UK",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1900 UAH",
+      "apc_max_eur": 39.09,
+      "apc_max_usd": 41.89,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T09:00:14Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T09:00:14Z",
+      "website": "https://almanac.npu.kiev.ua/index.php/almanac",
+      "author_guidelines_url": "https://almanac.npu.kiev.ua/index.php/almanac/requirements",
+      "article_records_exposed": null,
+      "search_text": "publishing house helvetica ua europe museums collectors and collecting philosophy psychology religion fr de pl en uk cc by"
+    },
+    {
+      "id": "8992b80e0a5148da903290561e3c5587",
+      "title": "UDA Law Review",
+      "publisher_name": "Universidad del Azuay",
+      "country": "EC",
+      "continent": "South America",
+      "subjects": [
+        "Law in general. Comparative and uniform law. Jurisprudence"
+      ],
+      "subject_display": "Law in general. Comparative and uniform law. Jurisprudence",
+      "languages": [
+        "ES",
+        "EN"
+      ],
+      "language_display": "ES, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-17T08:50:01Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T08:50:01Z",
+      "website": "https://revistas.uazuay.edu.ec/index.php/udalawreview/",
+      "author_guidelines_url": "https://revistas.uazuay.edu.ec/index.php/udalawreview/informacion_articulista",
+      "article_records_exposed": null,
+      "search_text": "uda law review universidad del azuay ec south america law in general comparative and uniform law jurisprudence es en cc by nc sa"
+    },
+    {
+      "id": "7275e71336ab496a842c37ee9d380373",
+      "title": "Revista 3i Ingeniería, Innovación, Investigación",
+      "publisher_name": "Universidad Privada Domingo Savio – Sede Santa Cruz",
+      "country": "BO",
+      "continent": "South America",
+      "subjects": [
+        "Engineering (General). Civil engineering (General)"
+      ],
+      "subject_display": "Engineering (General). Civil engineering (General)",
+      "languages": [
+        "ES",
+        "EN"
+      ],
+      "language_display": "ES, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T08:18:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T08:18:15Z",
+      "website": "https://revista3i.com/index.php/home",
+      "author_guidelines_url": "https://revista3i.com/index.php/home/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista 3i ingenieria innovacion investigacion universidad privada domingo savio sede santa cruz bo south america engineering general civil engineering general es en cc by"
+    },
+    {
+      "id": "53d8ba81b121461b868e19ab8b3fd4ba",
+      "title": "Tribology Online",
+      "publisher_name": "Japanese Society of Tribologists",
+      "country": "JP",
+      "continent": "Asia",
+      "subjects": [
+        "Physics",
+        "Engineering (General). Civil engineering (General)",
+        "Mechanical engineering and machinery",
+        "Chemistry"
+      ],
+      "subject_display": "Physics · Engineering (General). Civil engineering (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2021-06-10T13:06:08Z",
+      "created_year": 2021,
+      "created_month": "2021-06",
+      "last_updated": "2026-12-17T07:54:40Z",
+      "website": "https://www.tribology.jp/trol/",
+      "author_guidelines_url": "https://www.tribology.jp/trol/info.html",
+      "article_records_exposed": null,
+      "search_text": "tribology online japanese society of tribologists jp asia physics engineering general civil engineering general mechanical engineering and machinery chemistry en cc by nc nd"
+    },
+    {
+      "id": "44e4c66a5c574cc6ba8607ced09779db",
+      "title": "BMB Reports",
+      "publisher_name": "Korean Society for Biochemistry and Molecular Biology",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Biology (General)",
+        "Biochemistry"
+      ],
+      "subject_display": "Biology (General) · Biochemistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "2500 USD / 1000 USD",
+      "apc_max_eur": 2335.57,
+      "apc_max_usd": 2500.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC"
+      ],
+      "created_date": "2008-12-10T11:59:50Z",
+      "created_year": 2008,
+      "created_month": "2008-12",
+      "last_updated": "2026-12-17T07:54:17Z",
+      "website": "https://www.bmbreports.org/",
+      "author_guidelines_url": "https://www.bmbreports.org/authors/sub01.html",
+      "article_records_exposed": null,
+      "search_text": "bmb reports korean society for biochemistry and molecular biology kr asia biology general biochemistry en cc by"
+    },
+    {
+      "id": "02b044ef25734c5b875742cf5da0bf73",
+      "title": "Veterinary Integrative Sciences",
+      "publisher_name": "Faculty of Veterinary Medicine, Chiang Mai University",
+      "country": "TH",
+      "continent": "Asia",
+      "subjects": [
+        "Veterinary medicine"
+      ],
+      "subject_display": "Veterinary medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2023-04-17T19:42:55Z",
+      "created_year": 2023,
+      "created_month": "2023-04",
+      "last_updated": "2026-12-17T07:53:53Z",
+      "website": "https://he02.tci-thaijo.org/index.php/vis/about",
+      "author_guidelines_url": "https://he02.tci-thaijo.org/index.php/vis/author_guidelines",
+      "article_records_exposed": null,
+      "search_text": "veterinary integrative sciences faculty of veterinary medicine chiang mai university th asia veterinary medicine en cc by"
+    },
+    {
+      "id": "7ab22e8794234778a657f5fafa667f59",
+      "title": "Journal of Clinical and Health Sciences",
+      "publisher_name": "UiTM Press",
+      "country": "MY",
+      "continent": "Asia",
+      "subjects": [
+        "Public aspects of medicine",
+        "Medicine (General)"
+      ],
+      "subject_display": "Public aspects of medicine · Medicine (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2023-03-27T11:52:48Z",
+      "created_year": 2023,
+      "created_month": "2023-03",
+      "last_updated": "2026-12-17T07:53:31Z",
+      "website": "https://jchs-medicine.uitm.edu.my",
+      "author_guidelines_url": "https://jchs-medicine.uitm.edu.my/index.php/for-authors/submission-guideline",
+      "article_records_exposed": null,
+      "search_text": "journal of clinical and health sciences uitm press my asia public aspects of medicine medicine general en cc by cc by nc nd"
+    },
+    {
+      "id": "0aed9bd11a5a4d24ba390f743dc2e35f",
+      "title": "Vietnam Journal of Mechanics",
+      "publisher_name": "Publishing House for Science and Technology",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Mechanical engineering and machinery",
+        "Descriptive and experimental mechanics"
+      ],
+      "subject_display": "Mechanical engineering and machinery · Descriptive and experimental mechanics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "Internet Archive",
+        "PKP PN"
+      ],
+      "created_date": "2025-02-28T07:41:59Z",
+      "created_year": 2025,
+      "created_month": "2025-02",
+      "last_updated": "2026-12-17T07:53:05Z",
+      "website": "https://vjs.ac.vn/index.php/vjmech",
+      "author_guidelines_url": "https://vjs.ac.vn/index.php/vjmech/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "vietnam journal of mechanics publishing house for science and technology vn asia mechanical engineering and machinery descriptive and experimental mechanics en cc by sa"
+    },
+    {
+      "id": "3b999a07c59748c085639cb76cc0290d",
+      "title": "Ho Chi Minh City Open University Journal of Science - Engineering and Technology",
+      "publisher_name": "Ho Chi Minh City Open University Journal of Science",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Biotechnology"
+      ],
+      "subject_display": "Biotechnology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-05-26T14:24:37Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-17T07:52:43Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/tech-en",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/tech-en/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "ho chi minh city open university journal of science engineering and technology ho chi minh city open university journal of science vn asia biotechnology en cc by nc"
+    },
+    {
+      "id": "a524b8168b464cbdbb0574b043790426",
+      "title": "Ho Chi Minh City Open University Journal of Science - Social Sciences",
+      "publisher_name": "Ho Chi Minh City Open University Journal of Science",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Sociology (General)"
+      ],
+      "subject_display": "Sociology (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-05-26T14:26:40Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-17T07:52:21Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/soci-en",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/soci-en/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "ho chi minh city open university journal of science social sciences ho chi minh city open university journal of science vn asia sociology general en cc by nc"
+    },
+    {
+      "id": "f808a5ff430d44e99cf449eddae7022d",
+      "title": "Ho Chi Minh City Open University Journal of Science - Economics and Business Administration",
+      "publisher_name": "Ho Chi Minh City Open University Journal of Science",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Economic theory. Demography"
+      ],
+      "subject_display": "Economic theory. Demography",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-05-26T14:19:43Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-17T07:51:59Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/econ-en/index",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/econ-en/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "ho chi minh city open university journal of science economics and business administration ho chi minh city open university journal of science vn asia economic theory demography en cc by nc"
+    },
+    {
+      "id": "c507dee7ae774dbcbb89e507d049a120",
+      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Kỹ thuật và Công nghệ",
+      "publisher_name": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Biotechnology"
+      ],
+      "subject_display": "Biotechnology",
+      "languages": [
+        "VI"
+      ],
+      "language_display": "VI",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-05-26T14:28:19Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-17T07:51:37Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/tech-vi",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/tech-vi/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh ky thuat va cong nghe tap chi khoa hoc ai hoc mo thanh pho ho chi minh vn asia biotechnology vi cc by nc"
+    },
+    {
+      "id": "3d4219d30eeb40d5b45e783838f13e73",
+      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Khoa học Xã hội",
+      "publisher_name": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Sociology (General)"
+      ],
+      "subject_display": "Sociology (General)",
+      "languages": [
+        "VI"
+      ],
+      "language_display": "VI",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-05-26T14:31:43Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-17T07:51:12Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/soci-vi",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/soci-vi/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh khoa hoc xa hoi tap chi khoa hoc ai hoc mo thanh pho ho chi minh vn asia sociology general vi cc by nc"
+    },
+    {
+      "id": "2391b718d42843bca2a0d8b236a81f57",
+      "title": "Environmental Monitoring and Contaminants Research",
+      "publisher_name": "Japan Society for Environmental Chemistry",
+      "country": "JP",
+      "continent": "Asia",
+      "subjects": [
+        "Environmental pollution"
+      ],
+      "subject_display": "Environmental pollution",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-ND",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-ND, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "500 USD",
+      "apc_max_eur": 467.12,
+      "apc_max_usd": 500.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2023-11-21T16:28:54Z",
+      "created_year": 2023,
+      "created_month": "2023-11",
+      "last_updated": "2026-12-17T07:50:49Z",
+      "website": "https://emcr-journal.org/",
+      "author_guidelines_url": "https://emcr-journal.org/authors/",
+      "article_records_exposed": null,
+      "search_text": "environmental monitoring and contaminants research japan society for environmental chemistry jp asia environmental pollution en cc by cc by nd cc by nc nd"
+    },
+    {
+      "id": "f27dca73d9a44035b8e29768632a3c2d",
+      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Kinh tế và Quản trị kinh doanh",
+      "publisher_name": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh",
+      "country": "VN",
+      "continent": "Asia",
+      "subjects": [
+        "Banking"
+      ],
+      "subject_display": "Banking",
+      "languages": [
+        "VI"
+      ],
+      "language_display": "VI",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2021-08-18T08:44:37Z",
+      "created_year": 2021,
+      "created_month": "2021-08",
+      "last_updated": "2026-12-17T07:50:27Z",
+      "website": "https://journalofscience.ou.edu.vn/index.php/econ-vi/index",
+      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/econ-vi/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh kinh te va quan tri kinh doanh tap chi khoa hoc ai hoc mo thanh pho ho chi minh vn asia banking vi cc by nc"
+    },
+    {
+      "id": "5f247ee6ecbb43cfbbb11d47373f254d",
+      "title": "The Philippine Journal of Fisheries",
+      "publisher_name": "National Fisheries Research and Development Institute",
+      "country": "PH",
+      "continent": "Asia",
+      "subjects": [
+        "Aquaculture. Fisheries. Angling"
+      ],
+      "subject_display": "Aquaculture. Fisheries. Angling",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "AquaDocs and NFRDI Digital Repository (metadata collection stage)"
+      ],
+      "created_date": "2023-01-20T10:52:07Z",
+      "created_year": 2023,
+      "created_month": "2023-01",
+      "last_updated": "2026-12-17T07:50:05Z",
+      "website": "https://www.nfrdi.da.gov.ph/tpjf/",
+      "author_guidelines_url": "https://www.nfrdi.da.gov.ph/tpjf/guidelines",
+      "article_records_exposed": null,
+      "search_text": "the philippine journal of fisheries national fisheries research and development institute ph asia aquaculture fisheries angling en cc by nc"
+    },
+    {
+      "id": "44c7ed859c8643779f6b5fc8ff502fe8",
+      "title": "Journal of Cosmetic Medicine",
+      "publisher_name": "Korean Society of Korean Cosmetic Surgery and medicine",
+      "country": "KR",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "330 USD",
+      "apc_max_eur": 308.3,
+      "apc_max_usd": 330.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-01-03T14:33:45Z",
+      "created_year": 2022,
+      "created_month": "2022-01",
+      "last_updated": "2026-12-17T07:49:41Z",
+      "website": "https://www.jcosmetmed.org/main.html",
+      "author_guidelines_url": "https://www.jcosmetmed.org/content/authors/instruction_for_authors.html",
+      "article_records_exposed": null,
+      "search_text": "journal of cosmetic medicine korean society of korean cosmetic surgery and medicine kr asia medicine en cc by nc"
+    },
+    {
+      "id": "ac2d514d2a284b0b914b7031fec2bb6d",
+      "title": "Genes & Genetic Systems",
+      "publisher_name": "The Genetics Society of Japan",
+      "country": "JP",
+      "continent": "Asia",
+      "subjects": [
+        "Biology (General)",
+        "Medicine (General)"
+      ],
+      "subject_display": "Biology (General) · Medicine (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "300000 JPY",
+      "apc_max_eur": 1729.89,
+      "apc_max_usd": 1851.69,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2021-03-02T11:40:13Z",
+      "created_year": 2021,
+      "created_month": "2021-03",
+      "last_updated": "2026-12-17T07:47:39Z",
+      "website": "https://gsj3.org/ggs/",
+      "author_guidelines_url": "https://gsj3.org/ggs/submission/instructions/",
+      "article_records_exposed": null,
+      "search_text": "genes genetic systems the genetics society of japan jp asia biology general medicine general en cc by"
+    },
+    {
+      "id": "c4a2bacd626540b0b0249408fdb9761f",
+      "title": "Philippine Social Science Journal",
+      "publisher_name": "University of Negros Occidental-Recoletos Graduate School",
+      "country": "PH",
+      "continent": "Asia",
+      "subjects": [
+        "History (General)",
+        "Social sciences (General)"
+      ],
+      "subject_display": "History (General) · Social sciences (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-01-22T11:46:10Z",
+      "created_year": 2021,
+      "created_month": "2021-01",
+      "last_updated": "2026-12-17T07:47:14Z",
+      "website": "https://philssj.org/index.php/main",
+      "author_guidelines_url": "https://philssj.org/index.php/main/about#GuidetoAuthors",
+      "article_records_exposed": null,
+      "search_text": "philippine social science journal university of negros occidental recoletos graduate school ph asia history general social sciences general en cc by nc"
+    },
+    {
+      "id": "199079651fd24755ab058c6afe06d663",
+      "title": "Mongolian Geoscientist",
+      "publisher_name": "Mongolian University of Science and Technology",
+      "country": "MN",
+      "continent": "Asia",
+      "subjects": [
+        "Geology"
+      ],
+      "subject_display": "Geology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-01-11T13:57:04Z",
+      "created_year": 2021,
+      "created_month": "2021-01",
+      "last_updated": "2026-12-17T07:46:47Z",
+      "website": "https://www.mongoliajol.info/index.php/MGS",
+      "author_guidelines_url": "https://www.mongoliajol.info/index.php/MGS/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "mongolian geoscientist mongolian university of science and technology mn asia geology en cc by"
+    },
+    {
+      "id": "dcc3728bb9934db0a089fff4bc12dfb6",
+      "title": "Global Journal of Public Health Medicine",
+      "publisher_name": "Education in Action Club",
+      "country": "MY",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine (General)"
+      ],
+      "subject_display": "Medicine (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "100 USD",
+      "apc_max_eur": 93.42,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2021-04-19T12:19:29Z",
+      "created_year": 2021,
+      "created_month": "2021-04",
+      "last_updated": "2026-12-17T07:46:21Z",
+      "website": "https://www.gjphm.org/index.php/gjphm/index",
+      "author_guidelines_url": "https://www.gjphm.org/index.php/gjphm/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "global journal of public health medicine education in action club my asia medicine general en cc by nc"
+    },
+    {
+      "id": "cf3b831af4754844b56bd82ec221e412",
+      "title": "Malaysian Journal of International Relations",
+      "publisher_name": "Department of International and Strategic Studies, University of Malaya, Malaysia'",
+      "country": "MY",
+      "continent": "Asia",
+      "subjects": [
+        "International relations"
+      ],
+      "subject_display": "International relations",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS"
+      ],
+      "created_date": "2020-01-06T11:51:37Z",
+      "created_year": 2020,
+      "created_month": "2020-01",
+      "last_updated": "2026-12-17T07:43:20Z",
+      "website": "https://mjir.um.edu.my",
+      "author_guidelines_url": "https://ejournal.um.edu.my/index.php/mjir/submissionguidelines",
+      "article_records_exposed": null,
+      "search_text": "malaysian journal of international relations department of international and strategic studies university of malaya malaysia my asia international relations en cc by"
+    },
+    {
+      "id": "7b9f42e271104b8e9365d3a52080c522",
+      "title": "Peruvian Journal of Management",
+      "publisher_name": "UNIVERSIDAD DE LIMA",
+      "country": "PE",
+      "continent": "South America",
+      "subjects": [
+        "Business",
+        "Social Sciences"
+      ],
+      "subject_display": "Business · Social Sciences",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T07:28:48Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-17T07:28:48Z",
+      "website": "https://revistas.ulima.edu.pe/index.php/pjm/index",
+      "author_guidelines_url": "https://revistas.ulima.edu.pe/index.php/pjm/directrices-autores",
+      "article_records_exposed": null,
+      "search_text": "peruvian journal of management universidad de lima pe south america business social sciences en es cc by"
+    },
     {
       "id": "d7119503ed4b4b6da0e9382fa8c566b0",
       "title": "International Social Research Nexus",
@@ -40,11 +1896,178 @@
       "created_date": "2026-07-10T04:22:47Z",
       "created_year": 2026,
       "created_month": "2026-07",
-      "last_updated": "2026-12-17T02:34:43Z",
+      "last_updated": "2026-12-17T07:20:06Z",
       "website": "https://scholarcave.com/index.php/isrn/index",
       "author_guidelines_url": "https://scholarcave.com/index.php/isrn/instructions-for-authors",
       "article_records_exposed": null,
       "search_text": "international social research nexus scholar cave bd asia political science social sciences en cc by"
+    },
+    {
+      "id": "697db9548aa44e66b997e833ffb20b4f",
+      "title": "Berkala Arkeologi",
+      "publisher_name": "Balai Arkeologi Yogyakarta",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Archaeology"
+      ],
+      "subject_display": "Archaeology",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-08-21T15:03:26Z",
+      "created_year": 2020,
+      "created_month": "2020-08",
+      "last_updated": "2026-12-17T06:50:24Z",
+      "website": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/index",
+      "author_guidelines_url": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/guidelines",
+      "article_records_exposed": null,
+      "search_text": "berkala arkeologi balai arkeologi yogyakarta id asia archaeology id en cc by nc sa"
+    },
+    {
+      "id": "5fb44202d05a47fb917f549a0e91214e",
+      "title": "Journal of Public Health and Pharmacy",
+      "publisher_name": "Pusat Pengembangan Teknologi Informasi Dan Jurnal Universitas Muhammadiyah Palu",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Pharmacy and materia medica"
+      ],
+      "subject_display": "Pharmacy and materia medica",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "450 USD",
+      "apc_max_eur": 420.4,
+      "apc_max_usd": 450.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS"
+      ],
+      "created_date": "2025-02-10T23:18:32Z",
+      "created_year": 2025,
+      "created_month": "2025-02",
+      "last_updated": "2026-12-17T05:43:40Z",
+      "website": "https://jurnal.unismuhpalu.ac.id/index.php/jphp/index",
+      "author_guidelines_url": "https://jurnal.unismuhpalu.ac.id/index.php/jphp/Author_Guidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of public health and pharmacy pusat pengembangan teknologi informasi dan jurnal universitas muhammadiyah palu id asia pharmacy and materia medica en cc by sa"
+    },
+    {
+      "id": "76209e7e61de494aaf51968c9f965fe0",
+      "title": "Javano Islamicus",
+      "publisher_name": "Universitas Islam Negeri Sunan Ampel",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Islam",
+        "Social Sciences"
+      ],
+      "subject_display": "Islam · Social Sciences",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-12-06T13:27:32Z",
+      "created_year": 2025,
+      "created_month": "2025-12",
+      "last_updated": "2026-12-17T04:44:41Z",
+      "website": "https://jurnalpps.uinsa.ac.id/index.php/JJI",
+      "author_guidelines_url": "https://jurnalpps.uinsa.ac.id/index.php/JJI/authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "javano islamicus universitas islam negeri sunan ampel id asia islam social sciences en id cc by sa"
+    },
+    {
+      "id": "ea3701e28fbe4a15924dd9100d775e5f",
+      "title": "Ekuilibrium: Jurnal Ilmiah Bidan Ilmu Ekonomi",
+      "publisher_name": "Universitas Muhammadiyah Ponorogo",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Business",
+        "Economics as a science"
+      ],
+      "subject_display": "Business · Economics as a science",
+      "languages": [
+        "ID"
+      ],
+      "language_display": "ID",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "2000000 IDR",
+      "apc_max_eur": 101.48,
+      "apc_max_usd": 108.63,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2017-08-07T14:13:03Z",
+      "created_year": 2017,
+      "created_month": "2017-08",
+      "last_updated": "2026-12-17T04:44:14Z",
+      "website": "https://journal.umpo.ac.id/index.php/ekuilibrium",
+      "author_guidelines_url": "https://journal.umpo.ac.id/index.php/ekuilibrium/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "ekuilibrium jurnal ilmiah bidan ilmu ekonomi universitas muhammadiyah ponorogo id asia business economics as a science id cc by sa"
     },
     {
       "id": "fc1695e798ba4a4285ce731f812885d7",
@@ -2719,49 +4742,6 @@
       "author_guidelines_url": "https://dergipark.org.tr/en/pub/tjph/writing-rules",
       "article_records_exposed": null,
       "search_text": "turkish journal of public health halk sagl g uzmanlar dernegi tr asia medicine en cc by nc nd"
-    },
-    {
-      "id": "5fb44202d05a47fb917f549a0e91214e",
-      "title": "Journal of Public Health and Pharmacy",
-      "publisher_name": "Pusat Pengembangan Teknologi Informasi Dan Jurnal Universitas Muhammadiyah Palu",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Pharmacy and materia medica"
-      ],
-      "subject_display": "Pharmacy and materia medica",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "450 USD",
-      "apc_max_eur": 420.4,
-      "apc_max_usd": 450.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS"
-      ],
-      "created_date": "2025-02-10T23:18:32Z",
-      "created_year": 2025,
-      "created_month": "2025-02",
-      "last_updated": "2026-12-16T15:50:02Z",
-      "website": "https://jurnal.unismuhpalu.ac.id/index.php/jphp/index",
-      "author_guidelines_url": "https://jurnal.unismuhpalu.ac.id/index.php/jphp/Author_Guidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of public health and pharmacy pusat pengembangan teknologi informasi dan jurnal universitas muhammadiyah palu id asia pharmacy and materia medica en cc by sa"
     },
     {
       "id": "8194d92d9efd4e409af05df59a81c9eb",
@@ -5876,48 +7856,6 @@
       "search_text": "online brazilian journal of nursing universidade federal fluminense escola de enfermagem aurora de afonso costa br south america nursing es en pt cc by"
     },
     {
-      "id": "ba5d6e820fe5482c8d6e6a33b85b1c5c",
-      "title": "Zwitscher-Maschine",
-      "publisher_name": "Zwitscher-Maschine",
-      "country": "CH",
-      "continent": "Europe",
-      "subjects": [
-        "Arts in general"
-      ],
-      "subject_display": "Arts in general",
-      "languages": [
-        "DE",
-        "EN"
-      ],
-      "language_display": "DE, EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Open peer review",
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Open peer review, Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-02-26T13:41:45Z",
-      "created_year": 2021,
-      "created_month": "2021-02",
-      "last_updated": "2026-12-14T16:52:40Z",
-      "website": "https://www.zwitschermaschine.org",
-      "author_guidelines_url": "https://www.zwitscher-maschine.org/style-sheet",
-      "article_records_exposed": null,
-      "search_text": "zwitscher maschine zwitscher maschine ch europe arts in general de en cc by nc nd"
-    },
-    {
       "id": "873953e2a11e4250a44de0747d742127",
       "title": "Helminthologia",
       "publisher_name": "Sciendo",
@@ -6994,47 +8932,6 @@
       "search_text": "yonetim ve organizasyon arast rmalar dergisi beta publishing tr asia management industrial management organizational behaviour change and effectiveness corporate culture tr en cc by nc nd"
     },
     {
-      "id": "697db9548aa44e66b997e833ffb20b4f",
-      "title": "Berkala Arkeologi",
-      "publisher_name": "Balai Arkeologi Yogyakarta",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Archaeology"
-      ],
-      "subject_display": "Archaeology",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-08-21T15:03:26Z",
-      "created_year": 2020,
-      "created_month": "2020-08",
-      "last_updated": "2026-12-13T11:31:41Z",
-      "website": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/index",
-      "author_guidelines_url": "https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/guidelines",
-      "article_records_exposed": null,
-      "search_text": "berkala arkeologi balai arkeologi yogyakarta id asia archaeology id en cc by nc sa"
-    },
-    {
       "id": "3537b057c3644e989d212d0624962234",
       "title": "توسعه اجتماعی",
       "publisher_name": "Shahid Chamran University Of Ahvaz",
@@ -7113,51 +9010,6 @@
       "author_guidelines_url": "https://journals.squ.edu.om/index.php/tjer/about/submissions",
       "article_records_exposed": null,
       "search_text": "the journal of engineering research sultan qaboos university om asia engineering general civil engineering general en cc by"
-    },
-    {
-      "id": "0c17abd1ded344239afb51f130a4423b",
-      "title": "Studi di Estetica",
-      "publisher_name": "Mimesis Edizioni",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "Aesthetics",
-        "Philosophy (General)"
-      ],
-      "subject_display": "Aesthetics · Philosophy (General)",
-      "languages": [
-        "ES",
-        "IT",
-        "DE",
-        "FR",
-        "EN"
-      ],
-      "language_display": "ES, IT, DE, FR, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-02-12T10:53:32Z",
-      "created_year": 2019,
-      "created_month": "2019-02",
-      "last_updated": "2026-12-12T13:29:32Z",
-      "website": "http://mimesisedizioni.it/journals/index.php/studi-di-estetica/index",
-      "author_guidelines_url": "https://journals.mimesisedizioni.it/index.php/studi-di-estetica/callforpapers",
-      "article_records_exposed": null,
-      "search_text": "studi di estetica mimesis edizioni it europe aesthetics philosophy general es it de fr en cc by"
     },
     {
       "id": "3ca58960ae4b4821bf0ff59b083a2557",
@@ -96719,47 +98571,6 @@
       "search_text": "a priori the association for promotion of culture and thinking sofia ba europe social sciences history of scholarship and learning the humanities hr bs sr en cc by sa"
     },
     {
-      "id": "c4a2bacd626540b0b0249408fdb9761f",
-      "title": "Philippine Social Science Journal",
-      "publisher_name": "University of Negros Occidental-Recoletos Graduate School",
-      "country": "PH",
-      "continent": "Asia",
-      "subjects": [
-        "History (General)",
-        "Social sciences (General)"
-      ],
-      "subject_display": "History (General) · Social sciences (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-01-22T11:46:10Z",
-      "created_year": 2021,
-      "created_month": "2021-01",
-      "last_updated": "2026-09-17T10:55:34Z",
-      "website": "https://philssj.org/index.php/main",
-      "author_guidelines_url": "https://philssj.org/index.php/main/about#GuidetoAuthors",
-      "article_records_exposed": null,
-      "search_text": "philippine social science journal university of negros occidental recoletos graduate school ph asia history general social sciences general en cc by nc"
-    },
-    {
       "id": "4cd6d2e9ad5f4d72b342069038e89b95",
       "title": "RASAL Lingüística",
       "publisher_name": "Sociedad Argentina de Estudios Lingüísticos",
@@ -98850,48 +100661,6 @@
       "author_guidelines_url": "https://czasopisma.uksw.edu.pl/index.php/seb/przygotowanie",
       "article_records_exposed": null,
       "search_text": "studia ecologiae et bioethicae cardinal stefan wyszynski university in warsaw pl europe environmental sciences ecology philosophy general en cc by nd"
-    },
-    {
-      "id": "d5d934e51efe472db0ac056bc08b737d",
-      "title": "Saúde, Ética & Justiça",
-      "publisher_name": "Universidade de Sao Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Public aspects of medicine"
-      ],
-      "subject_display": "Public aspects of medicine",
-      "languages": [
-        "PT",
-        "EN",
-        "ES"
-      ],
-      "language_display": "PT, EN, ES",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-01-30T09:40:58Z",
-      "created_year": 2021,
-      "created_month": "2021-01",
-      "last_updated": "2026-09-17T10:55:31Z",
-      "website": "https://www.revistas.usp.br/sej/index",
-      "author_guidelines_url": "https://www.revistas.usp.br/sej/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "saude etica justica universidade de sao paulo br south america public aspects of medicine pt en es cc by"
     },
     {
       "id": "eda11db8602843178d09ce6cb072941c",
@@ -166284,48 +168053,6 @@
       "search_text": "cleaner energy systems elsevier gb europe renewable energy sources energy industries energy policy fuel trade en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "5f247ee6ecbb43cfbbb11d47373f254d",
-      "title": "The Philippine Journal of Fisheries",
-      "publisher_name": "National Fisheries Research and Development Institute",
-      "country": "PH",
-      "continent": "Asia",
-      "subjects": [
-        "Aquaculture. Fisheries. Angling"
-      ],
-      "subject_display": "Aquaculture. Fisheries. Angling",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "AquaDocs and NFRDI Digital Repository (metadata collection stage)"
-      ],
-      "created_date": "2023-01-20T10:52:07Z",
-      "created_year": 2023,
-      "created_month": "2023-01",
-      "last_updated": "2026-09-17T10:54:27Z",
-      "website": "https://www.nfrdi.da.gov.ph/tpjf/",
-      "author_guidelines_url": "https://www.nfrdi.da.gov.ph/tpjf/guidelines",
-      "article_records_exposed": null,
-      "search_text": "the philippine journal of fisheries national fisheries research and development institute ph asia aquaculture fisheries angling en cc by nc"
-    },
-    {
       "id": "d176b3ab004b40d19cd7c87c8488e662",
       "title": "Cell Genomics",
       "publisher_name": "Elsevier",
@@ -169033,135 +170760,6 @@
       "author_guidelines_url": "https://www.mdpi.com/journal/electronicmat/instructions",
       "article_records_exposed": null,
       "search_text": "electronic materials mdpi ag ch europe instruments and machines en cc by"
-    },
-    {
-      "id": "3d4219d30eeb40d5b45e783838f13e73",
-      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Khoa học Xã hội",
-      "publisher_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Sociology (General)"
-      ],
-      "subject_display": "Sociology (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2021-05-26T14:31:43Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:54:25Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/soci-vi",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/soci-vi/about/ouuserguide",
-      "article_records_exposed": null,
-      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh khoa hoc xa hoi ho chi minh city open university journal of science vn asia sociology general en cc by nc"
-    },
-    {
-      "id": "3b999a07c59748c085639cb76cc0290d",
-      "title": "Ho Chi Minh City Open University Journal of Science - Engineering and Technology",
-      "publisher_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Biotechnology"
-      ],
-      "subject_display": "Biotechnology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2021-05-26T14:24:37Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:54:25Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/tech-en",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/tech-en/about/ouuserguide",
-      "article_records_exposed": null,
-      "search_text": "ho chi minh city open university journal of science engineering and technology ho chi minh city open university journal of science vn asia biotechnology en cc by nc"
-    },
-    {
-      "id": "f808a5ff430d44e99cf449eddae7022d",
-      "title": "Ho Chi Minh City Open University Journal of Science - Economics and Business Administration",
-      "publisher_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Economic theory. Demography"
-      ],
-      "subject_display": "Economic theory. Demography",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2021-05-26T14:19:43Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:54:25Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/econ-en/index",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/econ-en/about/ouuserguide",
-      "article_records_exposed": null,
-      "search_text": "ho chi minh city open university journal of science economics and business administration ho chi minh city open university journal of science vn asia economic theory demography en cc by nc"
     },
     {
       "id": "7696ab9bd56341afbbd5333bef4d4689",
@@ -177071,46 +178669,6 @@
       "search_text": "anuarul muzeului national al literaturii romane din iasi editura muzeelor literare iasi ro europe museums collectors and collecting history history general history of scholarship and learning the humanities en fr ro cc by nc nd"
     },
     {
-      "id": "44c7ed859c8643779f6b5fc8ff502fe8",
-      "title": "Journal of Cosmetic Medicine",
-      "publisher_name": "Korean Society of Korean Cosmetic Surgery and medicine",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "330 USD",
-      "apc_max_eur": 308.3,
-      "apc_max_usd": 330.0,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-01-03T14:33:45Z",
-      "created_year": 2022,
-      "created_month": "2022-01",
-      "last_updated": "2026-09-17T10:54:18Z",
-      "website": "https://www.jcosmetmed.org/main.html",
-      "author_guidelines_url": "https://www.jcosmetmed.org/content/authors/instruction_for_authors.html",
-      "article_records_exposed": null,
-      "search_text": "journal of cosmetic medicine korean society of korean cosmetic surgery and medicine kr asia medicine en cc by nc"
-    },
-    {
       "id": "831cfb99f3c5496ab8a00b9c6f5c0f47",
       "title": "Наукові Записки Наукма: Соціологія",
       "publisher_name": "National University of Kyiv-Mohyla Academy",
@@ -182150,46 +183708,6 @@
       "search_text": "journal of power sources advances elsevier gb europe industrial electrochemistry electric apparatus and materials electric circuits electric networks en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "193086a2ad25447c804587cf21598b42",
-      "title": "Kembara: Jurnal Keilmuan Bahasa, Sastra, dan Pengajarannya",
-      "publisher_name": "Lembaga Pengembangan Publikasi Ilmiah (LPPI) Universitas Muhammadiyah Malang",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Language and Literature"
-      ],
-      "subject_display": "Language and Literature",
-      "languages": [
-        "ID"
-      ],
-      "language_display": "ID",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "1000000 IDR",
-      "apc_max_eur": 50.74,
-      "apc_max_usd": 54.31,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-08-13T03:51:58Z",
-      "created_year": 2019,
-      "created_month": "2019-08",
-      "last_updated": "2026-09-17T10:54:13Z",
-      "website": "http://ejournal.umm.ac.id/index.php/kembara/index",
-      "author_guidelines_url": "https://ejournal.umm.ac.id/index.php/kembara/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "kembara jurnal keilmuan bahasa sastra dan pengajarannya lembaga pengembangan publikasi ilmiah lppi universitas muhammadiyah malang id asia language and literature id cc by"
-    },
-    {
       "id": "3cee9a2346da403dbe6fa33339495001",
       "title": "Southeastern European Medical Journal",
       "publisher_name": "Faculty of Medicine Osijek",
@@ -185912,47 +187430,6 @@
       "search_text": "the scientific association of manuscript research and codicology of iran ir asia history general and history of europe fa cc by"
     },
     {
-      "id": "e970b99a786b4240b30ef75e2044e87e",
-      "title": "Pediatric Emergency Medicine Journal",
-      "publisher_name": "Korean Society of Pediatric Emergency Medicine",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "KO",
-        "EN"
-      ],
-      "language_display": "KO, EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "200 USD / 200000 KRW",
-      "apc_max_eur": 186.85,
-      "apc_max_usd": 200.0,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-11-15T09:51:35Z",
-      "created_year": 2022,
-      "created_month": "2022-11",
-      "last_updated": "2026-09-17T10:54:09Z",
-      "website": "https://www.pemj.org/",
-      "author_guidelines_url": "https://www.pemj.org/authors/authors.php",
-      "article_records_exposed": null,
-      "search_text": "pediatric emergency medicine journal korean society of pediatric emergency medicine kr asia medicine ko en cc by nc"
-    },
-    {
       "id": "f5209ecf2d84421085f5370b3782cc48",
       "title": "Zeitschrift für Kristallographie - New Crystal Structures",
       "publisher_name": "De Gruyter",
@@ -187974,52 +189451,6 @@
       "author_guidelines_url": "https://onlinelibrary.wiley.com/page/journal/27519457/homepage/author-guidelines",
       "article_records_exposed": null,
       "search_text": "information functional materials wiley us north america materials of engineering and construction mechanics of materials en cc by"
-    },
-    {
-      "id": "0aed9bd11a5a4d24ba390f743dc2e35f",
-      "title": "Vietnam Journal of Mechanics",
-      "publisher_name": "Publishing House for Science and Technology",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Mechanical engineering and machinery",
-        "Descriptive and experimental mechanics"
-      ],
-      "subject_display": "Mechanical engineering and machinery · Descriptive and experimental mechanics",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS",
-        "Internet Archive",
-        "PKP PN"
-      ],
-      "created_date": "2025-02-28T07:41:59Z",
-      "created_year": 2025,
-      "created_month": "2025-02",
-      "last_updated": "2026-09-17T10:54:07Z",
-      "website": "https://vjs.ac.vn/index.php/vjmech",
-      "author_guidelines_url": "https://vjs.ac.vn/index.php/vjmech/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "vietnam journal of mechanics publishing house for science and technology vn asia mechanical engineering and machinery descriptive and experimental mechanics en cc by sa"
     },
     {
       "id": "6bfb6474a50a4b16a35d21f50cdf2bb3",
@@ -192332,46 +193763,6 @@
       "search_text": "iris uga editions universite grenoble alpes fr europe language and literature fr en es cc by nc"
     },
     {
-      "id": "199079651fd24755ab058c6afe06d663",
-      "title": "Mongolian Geoscientist",
-      "publisher_name": "Mongolian University of Science and Technology",
-      "country": "MN",
-      "continent": "Asia",
-      "subjects": [
-        "Geology"
-      ],
-      "subject_display": "Geology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-01-11T13:57:04Z",
-      "created_year": 2021,
-      "created_month": "2021-01",
-      "last_updated": "2026-09-17T10:54:03Z",
-      "website": "https://www.mongoliajol.info/index.php/MGS",
-      "author_guidelines_url": "https://www.mongoliajol.info/index.php/MGS/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "mongolian geoscientist mongolian university of science and technology mn asia geology en cc by"
-    },
-    {
       "id": "6a638493136b4ad6bba78570180f6e4b",
       "title": "Acta Epileptologica",
       "publisher_name": "BMC",
@@ -193358,48 +194749,6 @@
       "author_guidelines_url": "https://journal.ipmafa.ac.id/index.php/kifah/guidelines",
       "article_records_exposed": null,
       "search_text": "kifah mafapress id asia sociology general islam en id cc by sa"
-    },
-    {
-      "id": "dcc3728bb9934db0a089fff4bc12dfb6",
-      "title": "Global Journal of Public Health Medicine",
-      "publisher_name": "Education in Action Club",
-      "country": "MY",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "100 USD",
-      "apc_max_eur": 93.42,
-      "apc_max_usd": 100.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2021-04-19T12:19:29Z",
-      "created_year": 2021,
-      "created_month": "2021-04",
-      "last_updated": "2026-09-17T10:54:02Z",
-      "website": "https://www.gjphm.org/index.php/gjphm/index",
-      "author_guidelines_url": "https://www.gjphm.org/index.php/gjphm/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "global journal of public health medicine education in action club my asia medicine general en cc by nc"
     },
     {
       "id": "6a678a56d6374d3cb3ee9e6afa74700d",
@@ -195639,48 +196988,6 @@
       "search_text": "urban transformations bmc gb europe aesthetics of cities city planning and beautifying cities urban geography en cc by cc by nc nd"
     },
     {
-      "id": "cf3b831af4754844b56bd82ec221e412",
-      "title": "Malaysian Journal of International Relations",
-      "publisher_name": "Department of International and Strategic Studies, University of Malaya, Malaysia'",
-      "country": "MY",
-      "continent": "Asia",
-      "subjects": [
-        "International relations"
-      ],
-      "subject_display": "International relations",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS"
-      ],
-      "created_date": "2020-01-06T11:51:37Z",
-      "created_year": 2020,
-      "created_month": "2020-01",
-      "last_updated": "2026-09-17T10:53:59Z",
-      "website": "https://mjir.um.edu.my",
-      "author_guidelines_url": "https://ejournal.um.edu.my/index.php/mjir/Instruction_for_Authors",
-      "article_records_exposed": null,
-      "search_text": "malaysian journal of international relations department of international and strategic studies university of malaya malaysia my asia international relations en cc by"
-    },
-    {
       "id": "cbf7251bf5824549a327ebca0ee667ba",
       "title": "Intensif: Jurnal Ilmiah Penelitian Teknologi dan Penerapan Sistem Informasi",
       "publisher_name": "Universitas Nusantara PGRI Kediri",
@@ -196700,50 +198007,6 @@
       "author_guidelines_url": "https://afst.centre-mersenne.org/page/information_en/",
       "article_records_exposed": null,
       "search_text": "annales de la faculte des sciences de toulouse universite de toulouse fr europe mathematics en fr cc by"
-    },
-    {
-      "id": "2391b718d42843bca2a0d8b236a81f57",
-      "title": "Environmental Monitoring and Contaminants Research",
-      "publisher_name": "Japan Society for Environmental Chemistry",
-      "country": "JP",
-      "continent": "Asia",
-      "subjects": [
-        "Environmental pollution"
-      ],
-      "subject_display": "Environmental pollution",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-ND",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-ND, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2023-11-21T16:28:54Z",
-      "created_year": 2023,
-      "created_month": "2023-11",
-      "last_updated": "2026-09-17T10:53:57Z",
-      "website": "https://emcr-journal.org/",
-      "author_guidelines_url": "https://emcr-journal.org/authors/",
-      "article_records_exposed": null,
-      "search_text": "environmental monitoring and contaminants research japan society for environmental chemistry jp asia environmental pollution en cc by cc by nd cc by nc nd"
     },
     {
       "id": "eb05147048ce48cfa9a5208184673bbb",
@@ -203825,46 +205088,6 @@
       "search_text": "all russian petroleum research exploration institute vnigri ru europe petroleum refining petroleum products geology en ru cc by"
     },
     {
-      "id": "daf0ab64ca4b420e8b3b3d0b39eb9cd3",
-      "title": "Gut and Liver",
-      "publisher_name": "Gastroenterology Council for Gut and Liver",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Diseases of the digestive system. Gastroenterology"
-      ],
-      "subject_display": "Diseases of the digestive system. Gastroenterology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "1000 USD",
-      "apc_max_eur": 934.23,
-      "apc_max_usd": 1000.0,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2023-10-13T15:29:10Z",
-      "created_year": 2023,
-      "created_month": "2023-10",
-      "last_updated": "2026-09-17T10:53:52Z",
-      "website": "https://www.gutnliver.org/main.html",
-      "author_guidelines_url": "https://www.gutnliver.org/content/authors/instruction_for_authors.html",
-      "article_records_exposed": null,
-      "search_text": "gut and liver gastroenterology council for gut and liver kr asia diseases of the digestive system gastroenterology en cc by nc"
-    },
-    {
       "id": "66b31b905b0c46489d333414f230e1e9",
       "title": "Војно дело",
       "publisher_name": "Ministry of Defence of Serbia - Military Publishing House, Belgrade",
@@ -208831,49 +210054,6 @@
       "author_guidelines_url": "https://pajar.ejournal.unri.ac.id/index.php/PJR/authors-guidelines",
       "article_records_exposed": null,
       "search_text": "jurnal pajar pendidikan dan pengajaran laboratory of elementary teacher education study program faculty of education and teacher training universitas riau pekanbaru indonesia id asia theory and practice of education id en cc by nc sa"
-    },
-    {
-      "id": "ac2d514d2a284b0b914b7031fec2bb6d",
-      "title": "Genes & Genetic Systems",
-      "publisher_name": "The Genetics Society of Japan",
-      "country": "JP",
-      "continent": "Asia",
-      "subjects": [
-        "Biology (General)",
-        "Medicine (General)"
-      ],
-      "subject_display": "Biology (General) · Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "150000 JPY",
-      "apc_max_eur": 864.95,
-      "apc_max_usd": 925.85,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2021-03-02T11:40:13Z",
-      "created_year": 2021,
-      "created_month": "2021-03",
-      "last_updated": "2026-09-17T10:53:49Z",
-      "website": "https://gsj3.org/ggs/index.html",
-      "author_guidelines_url": "https://gsj3.org/ggs/instructions_for.html",
-      "article_records_exposed": null,
-      "search_text": "genes genetic systems the genetics society of japan jp asia biology general medicine general en cc by"
     },
     {
       "id": "bcf717a7785f41a8aed497f2610c9b4a",
@@ -220720,47 +221900,6 @@
       "search_text": "university of m sila dz africa commerce finance fr ar en cc by nc"
     },
     {
-      "id": "4bcdc00a3beb4f2c8407d983af2359a0",
-      "title": "Tạp chí Sức khỏe và Lão hóa (Journal of Health and Aging)",
-      "publisher_name": "Thong Nhat Hospital",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "EN",
-        "VI"
-      ],
-      "language_display": "EN, VI",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-04-06T05:17:13Z",
-      "created_year": 2026,
-      "created_month": "2026-04",
-      "last_updated": "2026-09-17T10:53:38Z",
-      "website": "https://tcsuckhoelaohoa.vn/bvtn/vi/",
-      "author_guidelines_url": "https://tcsuckhoelaohoa.vn/bvtn/vi/information/authors",
-      "article_records_exposed": null,
-      "search_text": "tap chi suc khoe va lao hoa journal of health and aging thong nhat hospital vn asia medicine general en vi cc by nc nd"
-    },
-    {
       "id": "a9dd6dcb03ae472baee7c02a7e9e286d",
       "title": "Obgynia",
       "publisher_name": "Department of Obstetrics and Gynecology, Faculty of Medicine of Universitas Padjadjaran",
@@ -223389,44 +224528,6 @@
       "author_guidelines_url": "https://dma.wns.uz.zgora.pl/index.php/DMA/techreq",
       "article_records_exposed": null,
       "search_text": "dyskursy m odych andragogow university of zielona gora institute of pedagogy pl europe education general special aspects of education pl en cc by"
-    },
-    {
-      "id": "474e72f4b038415db7321c4eca70e297",
-      "title": "Jurnal Tumbuhan Obat Indonesia",
-      "publisher_name": "Universitas Tidar",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Pharmacy and materia medica"
-      ],
-      "subject_display": "Pharmacy and materia medica",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "750000 IDR",
-      "apc_max_eur": 38.06,
-      "apc_max_usd": 40.73,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2026-01-27T09:15:42Z",
-      "created_year": 2026,
-      "created_month": "2026-01",
-      "last_updated": "2026-09-17T10:53:35Z",
-      "website": "https://journal.untidar.ac.id/index.php/toi/index",
-      "author_guidelines_url": "https://journal.untidar.ac.id/index.php/toi/authorguidelines",
-      "article_records_exposed": null,
-      "search_text": "jurnal tumbuhan obat indonesia universitas tidar id asia pharmacy and materia medica en cc by"
     },
     {
       "id": "1ed79de925a84dcf86d25cc44fdc0724",
@@ -227212,49 +228313,6 @@
       "author_guidelines_url": "https://seer.ucp.br/seer/index.php/LexHumana/about/submissions",
       "article_records_exposed": null,
       "search_text": "lex humana universidade catolica de petropolis br south america law jurisprudence philosophy and theory of law pt cc by nc nd"
-    },
-    {
-      "id": "44e4c66a5c574cc6ba8607ced09779db",
-      "title": "BMB Reports",
-      "publisher_name": "Korean Society for Biochemistry and Molecular Biology",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Biology (General)",
-        "Biochemistry"
-      ],
-      "subject_display": "Biology (General) · Biochemistry",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "550 USD",
-      "apc_max_eur": 513.83,
-      "apc_max_usd": 550.0,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PMC"
-      ],
-      "created_date": "2008-12-10T11:59:50Z",
-      "created_year": 2008,
-      "created_month": "2008-12",
-      "last_updated": "2026-09-17T10:53:32Z",
-      "website": "http://www.jbmb.or.kr/index.html",
-      "author_guidelines_url": "http://www.bmbreports.org/authors/sub01.html",
-      "article_records_exposed": null,
-      "search_text": "bmb reports korean society for biochemistry and molecular biology kr asia biology general biochemistry en cc by nc"
     },
     {
       "id": "d4762daa67f64c0d833ded497c561da9",
@@ -390971,52 +392029,6 @@
       "search_text": "kubik uin sunan gunung djati bandung mathematics department id asia mathematics en id cc by sa"
     },
     {
-      "id": "0ffa8f9c18024c18987e86b6343c04f3",
-      "title": "De Musica Disserenda",
-      "publisher_name": "ZRC SAZU, Založba ZRC",
-      "country": "SI",
-      "continent": "Europe",
-      "subjects": [
-        "Music",
-        "Musical instruction and study",
-        "Literature on music"
-      ],
-      "subject_display": "Music · Musical instruction and study",
-      "languages": [
-        "FR",
-        "IT",
-        "DE",
-        "EN",
-        "SL"
-      ],
-      "language_display": "FR, IT, DE, EN, SL",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-07-26T10:47:29Z",
-      "created_year": 2022,
-      "created_month": "2022-07",
-      "last_updated": "2026-09-17T10:50:53Z",
-      "website": "https://ojs.zrc-sazu.si/dmd",
-      "author_guidelines_url": "https://ojs.zrc-sazu.si/dmd/prispevki",
-      "article_records_exposed": null,
-      "search_text": "de musica disserenda zrc sazu zalozba zrc si europe music musical instruction and study literature on music fr it de en sl cc by nc nd"
-    },
-    {
       "id": "212f6e35da6a408494e39264dc91bfa9",
       "title": "Наносистеми, наноматеріали, нанотехнології",
       "publisher_name": "G. V. Kurdyumov Institute for Metal Physics of the N.A.S. of Ukraine",
@@ -487923,46 +488935,6 @@
       "search_text": "alexandria journal of veterinary sciences faculty of veterinary medicine alexandria university eg africa veterinary medicine en cc by nc sa"
     },
     {
-      "id": "0c7b64b53e644b83b4498126308d83c0",
-      "title": "Exercise Medicine",
-      "publisher_name": "Sapientia Publishing Group",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Sports medicine"
-      ],
-      "subject_display": "Sports medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "1200 USD",
-      "apc_max_eur": 1121.08,
-      "apc_max_usd": 1200.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2018-03-19T13:49:26Z",
-      "created_year": 2018,
-      "created_month": "2018-03",
-      "last_updated": "2026-09-17T10:49:08Z",
-      "website": "http://exercmed.org/",
-      "author_guidelines_url": "http://exercmed.org/authors/authors.php",
-      "article_records_exposed": null,
-      "search_text": "exercise medicine sapientia publishing group kr asia sports medicine en cc by"
-    },
-    {
       "id": "2842f42962f648608a0c49f2bebb3a93",
       "title": "Rehuso",
       "publisher_name": "Universidad Técnica de Manabí",
@@ -490310,47 +491282,6 @@
       "author_guidelines_url": "http://revistas.unisinos.br/index.php/filosofia/about/submissions",
       "article_records_exposed": null,
       "search_text": "filosofia unisinos universidade do vale do rio dos sinos br south america philosophy general en pt es cc by"
-    },
-    {
-      "id": "434396c1702a4c80a165dd2131140576",
-      "title": "Encephalitis",
-      "publisher_name": "Korean Encephalitis and Neuroinflammation Society",
-      "country": "KR",
-      "continent": "Asia",
-      "subjects": [
-        "Infectious and parasitic diseases",
-        "Neurology. Diseases of the nervous system"
-      ],
-      "subject_display": "Infectious and parasitic diseases · Neurology. Diseases of the nervous system",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-10-11T12:14:17Z",
-      "created_year": 2021,
-      "created_month": "2021-10",
-      "last_updated": "2026-09-17T10:49:05Z",
-      "website": "https://www.encephalitisjournal.org/",
-      "author_guidelines_url": "https://www.encephalitisjournal.org/authors/authors.php",
-      "article_records_exposed": null,
-      "search_text": "encephalitis korean encephalitis and neuroinflammation society kr asia infectious and parasitic diseases neurology diseases of the nervous system en cc by nc"
     },
     {
       "id": "0d55b2960de64736af8df2022f181a43",
@@ -500544,46 +501475,6 @@
       "search_text": "journal of parkinson s disease sage publishing gb europe medicine en cc by cc by nc"
     },
     {
-      "id": "02b044ef25734c5b875742cf5da0bf73",
-      "title": "Veterinary Integrative Sciences",
-      "publisher_name": "Faculty of Veterinary Medicine, Chiang Mai University",
-      "country": "TH",
-      "continent": "Asia",
-      "subjects": [
-        "Veterinary medicine"
-      ],
-      "subject_display": "Veterinary medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2023-04-17T19:42:55Z",
-      "created_year": 2023,
-      "created_month": "2023-04",
-      "last_updated": "2026-09-17T10:48:54Z",
-      "website": "https://he02.tci-thaijo.org/index.php/vis/about",
-      "author_guidelines_url": "https://he02.tci-thaijo.org/index.php/vis/author_guidelines",
-      "article_records_exposed": null,
-      "search_text": "veterinary integrative sciences faculty of veterinary medicine chiang mai university th asia veterinary medicine en cc by"
-    },
-    {
       "id": "861b02b1d10f4d20bf6f3d78939401e9",
       "title": "Zhongguo dianli",
       "publisher_name": "State Grid Energy Research Institute",
@@ -501479,48 +502370,6 @@
       "author_guidelines_url": "https://journals.sagepub.com/author-instructions/KCA",
       "article_records_exposed": null,
       "search_text": "kidney cancer sage publishing gb europe neoplasms tumors oncology including cancer and carcinogens diseases of the genitourinary system urology en cc by cc by nc"
-    },
-    {
-      "id": "7ab22e8794234778a657f5fafa667f59",
-      "title": "Journal of Clinical and Health Sciences",
-      "publisher_name": "UiTM Press",
-      "country": "MY",
-      "continent": "Asia",
-      "subjects": [
-        "Public aspects of medicine",
-        "Medicine (General)"
-      ],
-      "subject_display": "Public aspects of medicine · Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2023-03-27T11:52:48Z",
-      "created_year": 2023,
-      "created_month": "2023-03",
-      "last_updated": "2026-09-17T10:48:53Z",
-      "website": "https://jchs-medicine.uitm.edu.my",
-      "author_guidelines_url": "https://jchs-medicine.uitm.edu.my/index.php/for-authors/instructions-for-original-articles",
-      "article_records_exposed": null,
-      "search_text": "journal of clinical and health sciences uitm press my asia public aspects of medicine medicine general en cc by cc by nc nd"
     },
     {
       "id": "3b0e9cab1e104585bae4d3a5421655ce",
@@ -587567,44 +588416,6 @@
       "search_text": "pasavento revista de estudios hispanicos universidad de alcala de henares es europe language and literature es cc by nc nd"
     },
     {
-      "id": "c32a07c5eac345e4b9e5883d04f641b8",
-      "title": "Revista UniVap",
-      "publisher_name": "Universidade do Vale do Paraíba",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "General Works"
-      ],
-      "subject_display": "General Works",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2014-06-28T13:54:24Z",
-      "created_year": 2014,
-      "created_month": "2014-06",
-      "last_updated": "2026-09-17T10:47:05Z",
-      "website": "http://revista.univap.br",
-      "author_guidelines_url": "http://www.univap.br/univap/pro_reitorias/int_uni_soc/normas.php",
-      "article_records_exposed": null,
-      "search_text": "revista univap universidade do vale do paraiba br south america general works pt cc by"
-    },
-    {
       "id": "8ba8ae623e924e2990333939dffc8c57",
       "title": "Nova Scientia",
       "publisher_name": "Universidad De La Salle Bajío",
@@ -603521,48 +604332,6 @@
       "search_text": "keluwih direktorat penerbitan dan publikasi ilmiah universitas surabaya id asia medicine en id cc by sa"
     },
     {
-      "id": "7bf271f37c8d420185a288eeb3503664",
-      "title": "Al-Tanzim: Jurnal Manajemen Pendidikan Islam",
-      "publisher_name": "Nurul Jadid University, Islamic Faculty",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Special aspects of education",
-        "Islam"
-      ],
-      "subject_display": "Special aspects of education · Islam",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-07-10T10:23:27Z",
-      "created_year": 2019,
-      "created_month": "2019-07",
-      "last_updated": "2026-09-17T10:46:40Z",
-      "website": "https://ejournal.unuja.ac.id/index.php/al-tanzim/index",
-      "author_guidelines_url": "https://ejournal.unuja.ac.id/index.php/al-tanzim/pages/view/Author%20Guideliness",
-      "article_records_exposed": null,
-      "search_text": "al tanzim jurnal manajemen pendidikan islam nurul jadid university islamic faculty id asia special aspects of education islam id en cc by nc sa"
-    },
-    {
       "id": "a92291fa14874a7b98a72a6ecfde88f9",
       "title": "Studenckie Prace Prawnicze, Administratywistyczne i Ekonomiczne",
       "publisher_name": "Wydawnictwo Uniwersytetu Wrocławskiego",
@@ -611473,46 +612242,6 @@
       "search_text": "finnish journal of social research society of social and economic research in the universities of turku fi europe social sciences en cc by"
     },
     {
-      "id": "2d11016b025e4caf997ae62a2e8ee2d1",
-      "title": "Mathema",
-      "publisher_name": "Universitas Teknokrat Indonesia",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Education (General)",
-        "Mathematics"
-      ],
-      "subject_display": "Education (General) · Mathematics",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "500000 IDR",
-      "apc_max_eur": 25.37,
-      "apc_max_usd": 27.16,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2022-06-03T02:00:53Z",
-      "created_year": 2022,
-      "created_month": "2022-06",
-      "last_updated": "2026-09-17T10:46:28Z",
-      "website": "https://ejurnal.teknokrat.ac.id/index.php/jurnalmathema/index",
-      "author_guidelines_url": "https://ejurnal.teknokrat.ac.id/index.php/jurnalmathema/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "mathema universitas teknokrat indonesia id asia education general mathematics id en cc by sa"
-    },
-    {
       "id": "1d7e02ecea1f4df685de1e45795a676e",
       "title": "Revista Educar +",
       "publisher_name": "Instituto Federal Sul-Rio-Grandense (IFSul)",
@@ -614659,51 +615388,6 @@
       "search_text": "el higo universidad nacional de ingenieria ni north america agriculture science es en cc by nc nd"
     },
     {
-      "id": "53d8ba81b121461b868e19ab8b3fd4ba",
-      "title": "Tribology Online",
-      "publisher_name": "Japanese Society of Tribologists",
-      "country": "JP",
-      "continent": "Asia",
-      "subjects": [
-        "Physics",
-        "Engineering (General). Civil engineering (General)",
-        "Mechanical engineering and machinery",
-        "Chemistry"
-      ],
-      "subject_display": "Physics · Engineering (General). Civil engineering (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2021-06-10T13:06:08Z",
-      "created_year": 2021,
-      "created_month": "2021-06",
-      "last_updated": "2026-09-17T10:46:24Z",
-      "website": "https://www.tribology.jp/trol/",
-      "author_guidelines_url": "https://www.tribology.jp/trol/info.html",
-      "article_records_exposed": null,
-      "search_text": "tribology online japanese society of tribologists jp asia physics engineering general civil engineering general mechanical engineering and machinery chemistry en cc by nc nd"
-    },
-    {
       "id": "70e5011d7e634c488d3a7b417391b2e5",
       "title": "Birds",
       "publisher_name": "MDPI AG",
@@ -616693,92 +617377,6 @@
       "search_text": "acta universitatis nicolai copernici nauki humanistyczno spo eczne zabytkoznawstwo i konserwatorstwo uniwersytet miko aja kopernika w toruniu pl europe museums collectors and collecting fine arts en pl cc by nd"
     },
     {
-      "id": "c507dee7ae774dbcbb89e507d049a120",
-      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Kỹ thuật và Công nghệ",
-      "publisher_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Biotechnology"
-      ],
-      "subject_display": "Biotechnology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2021-05-26T14:28:19Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:46:21Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/tech-vi",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/tech-vi/about/ouuserguide",
-      "article_records_exposed": null,
-      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh ky thuat va cong nghe ho chi minh city open university journal of science vn asia biotechnology en cc by nc"
-    },
-    {
-      "id": "a524b8168b464cbdbb0574b043790426",
-      "title": "Ho Chi Minh City Open University Journal of Science - Social Sciences",
-      "publisher_name": "HO CHI MINH CITY OPEN UNIVERSITY JOURNAL OF SCIENCE",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Sociology (General)"
-      ],
-      "subject_display": "Sociology (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2021-05-26T14:26:40Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:46:21Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/soci-en",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/soci-en/about/ouuserguide",
-      "article_records_exposed": null,
-      "search_text": "ho chi minh city open university journal of science social sciences ho chi minh city open university journal of science vn asia sociology general en cc by nc"
-    },
-    {
       "id": "19691cd41a204c04b6c2b685b0780ebd",
       "title": "International Journal of Dermatology and Venerology",
       "publisher_name": "Wolters Kluwer Health",
@@ -616981,50 +617579,6 @@
       "author_guidelines_url": "https://ejournal.uniska-kediri.ac.id/index.php/CENDEKIA/AuthorGuidelines",
       "article_records_exposed": null,
       "search_text": "cendekia jurnal pengabdian masyarakat universitas islam kadiri id asia science id cc by sa"
-    },
-    {
-      "id": "f27dca73d9a44035b8e29768632a3c2d",
-      "title": "Tạp chí Khoa học Đại học Mở Thành phố Hồ Chí Minh - Kinh tế và Quản trị kinh doanh",
-      "publisher_name": "TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH",
-      "country": "VN",
-      "continent": "Asia",
-      "subjects": [
-        "Banking"
-      ],
-      "subject_display": "Banking",
-      "languages": [
-        "VI"
-      ],
-      "language_display": "VI",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "Internet Archive",
-        "PKP PN"
-      ],
-      "created_date": "2021-08-18T08:44:37Z",
-      "created_year": 2021,
-      "created_month": "2021-08",
-      "last_updated": "2026-09-17T10:46:20Z",
-      "website": "https://journalofscience.ou.edu.vn/index.php/econ-vi/index",
-      "author_guidelines_url": "https://journalofscience.ou.edu.vn/index.php/econ-vi/pages/view/userguide-account",
-      "article_records_exposed": null,
-      "search_text": "tap chi khoa hoc ai hoc mo thanh pho ho chi minh kinh te va quan tri kinh doanh tap chi khoa hoc ai hoc mo thanh pho ho chi minh vn asia banking vi cc by nc"
     },
     {
       "id": "1b83d0d909e84cb08225200bd8ca7d55",
@@ -617697,48 +618251,6 @@
       "author_guidelines_url": "https://jurnal.ar-raniry.ac.id/index.php/almuashirah/pages/view/Author",
       "article_records_exposed": null,
       "search_text": "jurnal ilmiah al mu ashirah media kajian al qur an dan al hadits multi perspektif forum intelektual qur an dan hadits asia tenggara searfiqh kota banda aceh id asia islam en id cc by sa"
-    },
-    {
-      "id": "058603b06a974a99869451d49a3660de",
-      "title": "Ascarya",
-      "publisher_name": "Perkumpulan Alumni dan Santri Mahyajatul Qurro'",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Islam",
-        "Social Sciences"
-      ],
-      "subject_display": "Islam · Social Sciences",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "1500000 IDR",
-      "apc_max_eur": 76.11,
-      "apc_max_usd": 81.47,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-07-29T12:36:34Z",
-      "created_year": 2022,
-      "created_month": "2022-07",
-      "last_updated": "2026-09-17T10:46:19Z",
-      "website": "https://journal.ascarya.or.id/index.php/iscs/index",
-      "author_guidelines_url": "https://journal.ascarya.or.id/index.php/iscs/author-guidelines",
-      "article_records_exposed": null,
-      "search_text": "ascarya perkumpulan alumni dan santri mahyajatul qurro id asia islam social sciences en id cc by nc"
     },
     {
       "id": "27f92864c1cd4fbd8f3d788b21a73e96",
@@ -687069,47 +687581,6 @@
       "search_text": "saint petersburg mining university ru europe mining engineering metallurgy en ru cc by"
     },
     {
-      "id": "ea3701e28fbe4a15924dd9100d775e5f",
-      "title": "Ekuilibrium: Jurnal Ilmiah Bidan Ilmu Ekonomi",
-      "publisher_name": "Universitas Muhammadiyah Ponorogo",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Business",
-        "Economics as a science"
-      ],
-      "subject_display": "Business · Economics as a science",
-      "languages": [
-        "ID"
-      ],
-      "language_display": "ID",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "2000000 IDR",
-      "apc_max_eur": 101.48,
-      "apc_max_usd": 108.63,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-08-07T14:13:03Z",
-      "created_year": 2017,
-      "created_month": "2017-08",
-      "last_updated": "2026-09-17T10:44:48Z",
-      "website": "https://journal.umpo.ac.id/index.php/ekuilibrium",
-      "author_guidelines_url": "https://journal.umpo.ac.id/index.php/ekuilibrium/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "ekuilibrium jurnal ilmiah bidan ilmu ekonomi universitas muhammadiyah ponorogo id asia business economics as a science id cc by sa"
-    },
-    {
       "id": "60250876a9c04e64b5a1f6be3f0b41ed",
       "title": "Matter and Radiation at Extremes",
       "publisher_name": "AIP Publishing LLC",
@@ -688659,48 +689130,6 @@
       "author_guidelines_url": "https://e-journal.unair.ac.id/CMSNJ/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "critical medical and surgical nursing journal universitas airlangga id asia medicine general nursing en cc by"
-    },
-    {
-      "id": "76209e7e61de494aaf51968c9f965fe0",
-      "title": "Javano Islamicus",
-      "publisher_name": "Universitas Islam Negeri Sunan Ampel",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Islam",
-        "Social Sciences"
-      ],
-      "subject_display": "Islam · Social Sciences",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-12-06T13:27:32Z",
-      "created_year": 2025,
-      "created_month": "2025-12",
-      "last_updated": "2026-09-17T10:44:46Z",
-      "website": "https://jurnalpps.uinsa.ac.id/index.php/JJI",
-      "author_guidelines_url": "https://jurnalpps.uinsa.ac.id/index.php/JJI/authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "javano islamicus universitas islam negeri sunan ampel id asia islam social sciences en id cc by sa"
     },
     {
       "id": "fb0a23359c814be0915209a7fa972a39",
@@ -695985,48 +696414,6 @@
       "author_guidelines_url": "https://ftrj.journals.ekb.eg/journal/authors.note",
       "article_records_exposed": null,
       "search_text": "food technology research journal food technology research institute arc eg africa food processing and manufacture nutrition foods and food supply en cc by"
-    },
-    {
-      "id": "d40ae18ada3b459e99dffdfb0cfecefc",
-      "title": "Journal of Religious and Social Studies",
-      "publisher_name": "School of Religious and Social Studies -SRSS",
-      "country": "PK",
-      "continent": "Asia",
-      "subjects": [
-        "Islam"
-      ],
-      "subject_display": "Islam",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "30000 PKR / 200 USD",
-      "apc_max_eur": 186.85,
-      "apc_max_usd": 200.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Triple-anonymous peer review"
-      ],
-      "peer_review_display": "Triple-anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Internet Archive"
-      ],
-      "created_date": "2024-03-20T16:58:23Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-09-17T10:44:37Z",
-      "website": "http://ejrss.com/index.php/jrss/index",
-      "author_guidelines_url": "http://ejrss.com/index.php/jrss/guidelines-for-authors",
-      "article_records_exposed": null,
-      "search_text": "journal of religious and social studies school of religious and social studies srss pk asia islam en cc by nc"
     },
     {
       "id": "247da4be37974bc5af5e960bfd8ab84d",
@@ -848288,46 +848675,6 @@
       "search_text": "suan sunandha rajabhat university journal of science and technology suan sunandha rajabhat university th asia technology technology general science science general en cc by"
     },
     {
-      "id": "3b83ed307076445bafbe12257afc7c45",
-      "title": "Acta Gymnica",
-      "publisher_name": "Palacký University Olomouc",
-      "country": "CZ",
-      "continent": "Europe",
-      "subjects": [
-        "Sports medicine"
-      ],
-      "subject_display": "Sports medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2015-12-19T17:33:16Z",
-      "created_year": 2015,
-      "created_month": "2015-12",
-      "last_updated": "2026-09-17T10:41:27Z",
-      "website": "https://gymnica.upol.cz/",
-      "author_guidelines_url": "https://gymnica.upol.cz/artkey/inf-990000-2200_Author_Guidelines.php",
-      "article_records_exposed": null,
-      "search_text": "acta gymnica palacky university olomouc cz europe sports medicine en cc by"
-    },
-    {
       "id": "1f3b99801f6843dab086d51e5bd3a50c",
       "title": "REA: Revista Eletrônica de Administração",
       "publisher_name": "Uni-FACEF Centro Universitário Municipal de Franca",
@@ -962002,49 +962349,6 @@
       "author_guidelines_url": "https://egyjnm.journals.ekb.eg/journal/authors.note",
       "article_records_exposed": null,
       "search_text": "egyptian journal of nuclear medicine egyptian society of nuclear medicine specialists eg africa medical physics medical radiology nuclear medicine en cc by"
-    },
-    {
-      "id": "303f4edcf7ba451c8b7aa8547c235f29",
-      "title": "Acta Historiae Artis Slovenica",
-      "publisher_name": "ZRC SAZU, Založba ZRC",
-      "country": "SI",
-      "continent": "Europe",
-      "subjects": [
-        "History of the arts"
-      ],
-      "subject_display": "History of the arts",
-      "languages": [
-        "SL",
-        "EN",
-        "DE",
-        "IT"
-      ],
-      "language_display": "SL, EN, DE, IT",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-10-07T08:22:36Z",
-      "created_year": 2022,
-      "created_month": "2022-10",
-      "last_updated": "2026-09-17T10:38:57Z",
-      "website": "https://ojs.zrc-sazu.si/ahas",
-      "author_guidelines_url": "https://ojs.zrc-sazu.si/ahas/prispevki",
-      "article_records_exposed": null,
-      "search_text": "acta historiae artis slovenica zrc sazu zalozba zrc si europe history of the arts sl en de it cc by nc nd"
     },
     {
       "id": "58827daf07d846529853baf64d843de8",
