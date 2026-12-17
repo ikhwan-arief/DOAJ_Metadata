@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T23:39:57.523979+00:00",
+  "generated_at": "2026-12-17T03:49:28.037617+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23432,
-  "article_total": 14172757,
+  "article_total": 14173332,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14172757,
+      "value": 14173332,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,11 +869,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14629
+          "value": 14621
         },
         {
           "name": "Yes",
-          "value": 8803
+          "value": 8811
         }
       ]
     },
@@ -883,11 +883,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15210
+          "value": 15209
         },
         {
           "name": "No",
-          "value": 8222
+          "value": 8223
         }
       ]
     },
@@ -973,7 +973,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19755
+          "value": 19758
         },
         {
           "name": "ES",
@@ -989,7 +989,7 @@
         },
         {
           "name": "ID",
-          "value": 1780
+          "value": 1773
         },
         {
           "name": "RU",
@@ -1009,7 +1009,7 @@
         },
         {
           "name": "AR",
-          "value": 657
+          "value": 656
         }
       ]
     },
@@ -1107,11 +1107,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15430
+          "value": 15432
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6386
+          "value": 6384
         },
         {
           "name": "Unspecified peer review",
@@ -1163,15 +1163,15 @@
         },
         {
           "name": "Portico",
-          "value": 4604
+          "value": 4607
         },
         {
           "name": "LOCKSS",
-          "value": 2052
+          "value": 2058
         },
         {
           "name": "PKP PN",
-          "value": 1963
+          "value": 1967
         },
         {
           "name": "PMC",
@@ -2051,11 +2051,11 @@
           "value": 38
         },
         {
-          "name": "MD",
+          "name": "BD",
           "value": 34
         },
         {
-          "name": "BD",
+          "name": "MD",
           "value": 34
         },
         {
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-16T23:39:56.045984+00:00",
+    "fetched_at": "2026-12-17T03:49:27.020098+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
