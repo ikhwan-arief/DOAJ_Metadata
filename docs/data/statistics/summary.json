@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T12:03:54.068745+00:00",
+  "generated_at": "2026-12-18T00:04:45.201682+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23439,
-  "article_total": 14175961,
+  "article_total": 14176216,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14175961,
+      "value": 14176216,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,11 +869,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14624
+          "value": 14622
         },
         {
           "name": "Yes",
-          "value": 8815
+          "value": 8817
         }
       ]
     },
@@ -1119,7 +1119,7 @@
         },
         {
           "name": "Editorial review",
-          "value": 489
+          "value": 488
         },
         {
           "name": "Open peer review",
@@ -1175,7 +1175,7 @@
         },
         {
           "name": "PMC",
-          "value": 1524
+          "value": 1525
         }
       ]
     },
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-17T12:03:52.879933+00:00",
+    "fetched_at": "2026-12-18T00:04:44.158249+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
