@@ -1,8 +1,522 @@
 {
-  "generated_at": "2026-12-18T04:17:17.558306+00:00",
+  "generated_at": "2026-12-18T11:45:29.781189+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23439,
+  "item_count": 23444,
   "items": [
+    {
+      "id": "b5a90f704c654af2b4f3925276c9122c",
+      "title": "Pasado Abierto",
+      "publisher_name": "Universidad Nacional de Mar del Plata",
+      "country": "AR",
+      "continent": "South America",
+      "subjects": [
+        "Latin America. Spanish America",
+        "Social sciences (General)"
+      ],
+      "subject_display": "Latin America. Spanish America · Social sciences (General)",
+      "languages": [
+        "ES",
+        "PT"
+      ],
+      "language_display": "ES, PT",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2017-05-13T05:21:06Z",
+      "created_year": 2017,
+      "created_month": "2017-05",
+      "last_updated": "2026-12-18T11:39:02Z",
+      "website": "http://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/index",
+      "author_guidelines_url": "http://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "pasado abierto universidad nacional de mar del plata ar south america latin america spanish america social sciences general es pt cc by nc"
+    },
+    {
+      "id": "c9fda8152eee42ae9b5c555d0f779ca5",
+      "title": "Arteoficio",
+      "publisher_name": "Universidad de Santiago de Chile",
+      "country": "CL",
+      "continent": "South America",
+      "subjects": [
+        "Architecture"
+      ],
+      "subject_display": "Architecture",
+      "languages": [
+        "EN",
+        "IT",
+        "ES"
+      ],
+      "language_display": "EN, IT, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-18T07:37:50Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-18T11:25:44Z",
+      "website": "https://revistas.usach.cl/ojs/index.php/arteoficio/index",
+      "author_guidelines_url": "https://revistas.usach.cl/ojs/index.php/arteoficio/normas_minimas",
+      "article_records_exposed": null,
+      "search_text": "arteoficio universidad de santiago de chile cl south america architecture en it es cc by"
+    },
+    {
+      "id": "b732b9de4ff1448a89231ead1e08f60c",
+      "title": "JSFK (Jurnal Sains Farmasi dan Klinis)",
+      "publisher_name": "Faculty of Pharmacy Universitas Andalas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Pharmacy and materia medica"
+      ],
+      "subject_display": "Pharmacy and materia medica",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "1500000 IDR",
+      "apc_max_eur": 75.91,
+      "apc_max_usd": 81.31,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-18T11:16:36Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-18T11:16:36Z",
+      "website": "https://jsfk.ffarmasi.unand.ac.id/index.php/jsfk/index",
+      "author_guidelines_url": "https://jsfk.ffarmasi.unand.ac.id/index.php/jsfk/guidelines",
+      "article_records_exposed": null,
+      "search_text": "jsfk jurnal sains farmasi dan klinis faculty of pharmacy universitas andalas id asia pharmacy and materia medica en cc by sa"
+    },
+    {
+      "id": "1b97b1f964ee482ca066479d49628b5a",
+      "title": "Journal of Hydrology and Hydromechanics",
+      "publisher_name": "Sciendo",
+      "country": "PL",
+      "continent": "Europe",
+      "subjects": [
+        "Hydraulic engineering"
+      ],
+      "subject_display": "Hydraulic engineering",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2015-04-19T12:32:04Z",
+      "created_year": 2015,
+      "created_month": "2015-04",
+      "last_updated": "2026-12-18T11:14:27Z",
+      "website": "https://reference-global.com/journal/JOHH",
+      "author_guidelines_url": "https://reference-global.com/journal/JOHH?tab=submission-guidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of hydrology and hydromechanics sciendo pl europe hydraulic engineering en cc by nc nd"
+    },
+    {
+      "id": "1a905e84c47b4b4fbf2ebb569ee59c57",
+      "title": "Dampak: Jurnal Teknik Lingkungan Universitas Andalas",
+      "publisher_name": "Jurusan Teknik Lingkungan Universitas Andalas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Environmental engineering"
+      ],
+      "subject_display": "Environmental engineering",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "1000000 IDR",
+      "apc_max_eur": 50.61,
+      "apc_max_usd": 54.21,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-18T11:13:55Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-18T11:13:55Z",
+      "website": "https://jurnaldampak.ft.unand.ac.id/index.php/Dampak/index",
+      "author_guidelines_url": "https://jurnaldampak.ft.unand.ac.id/index.php/Dampak/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "dampak jurnal teknik lingkungan universitas andalas jurusan teknik lingkungan universitas andalas id asia environmental engineering id en cc by nc sa"
+    },
+    {
+      "id": "48d0d44fc86d4fe285b6957b62c90975",
+      "title": "Zeitschrift für Ostmitteleuropa-Forschung",
+      "publisher_name": "Verlag Herder Institut",
+      "country": "DE",
+      "continent": "Europe",
+      "subjects": [
+        "History of Eastern Europe"
+      ],
+      "subject_display": "History of Eastern Europe",
+      "languages": [
+        "EN",
+        "DE"
+      ],
+      "language_display": "EN, DE",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "repository Osmikon, provided by Bavarian State Library, Munich"
+      ],
+      "created_date": "2022-08-10T13:22:24Z",
+      "created_year": 2022,
+      "created_month": "2022-08",
+      "last_updated": "2026-12-18T11:03:23Z",
+      "website": "https://openjournals.osmikon.de/zfo/index",
+      "author_guidelines_url": "https://openjournals.osmikon.de/public/zfo-ui/MAN_Style_guide_JECES_eng_2024-06.pdf",
+      "article_records_exposed": null,
+      "search_text": "zeitschrift fur ostmitteleuropa forschung verlag herder institut de europe history of eastern europe en de cc by nc nd"
+    },
+    {
+      "id": "bd600f0742fe4629bc4ab101bd3d154c",
+      "title": "Acta Universitatis Carolinae Studia Territorialia",
+      "publisher_name": "Karolinum Press",
+      "country": "CZ",
+      "continent": "Europe",
+      "subjects": [
+        "History (General) and history of Europe",
+        "Political science (General)"
+      ],
+      "subject_display": "History (General) and history of Europe · Political science (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2020-01-13T19:24:16Z",
+      "created_year": 2020,
+      "created_month": "2020-01",
+      "last_updated": "2026-12-18T10:32:18Z",
+      "website": "https://stuter.fsv.cuni.cz/stuter",
+      "author_guidelines_url": "https://stuter.fsv.cuni.cz/stuter/submissions/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "acta universitatis carolinae studia territorialia karolinum press cz europe history general and history of europe political science general en cc by nc nd"
+    },
+    {
+      "id": "176bd0ce6158419bb01376364aba5156",
+      "title": "European Poultry Science",
+      "publisher_name": "Elsevier",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Animal culture"
+      ],
+      "subject_display": "Animal culture",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2000 USD",
+      "apc_max_eur": 1867.24,
+      "apc_max_usd": 2000.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2026-12-18T10:04:36Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-18T10:04:36Z",
+      "website": "https://www.sciencedirect.com/journal/european-poultry-science",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/european-poultry-science/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "european poultry science elsevier us north america animal culture en cc by cc by nc nd"
+    },
+    {
+      "id": "d7119503ed4b4b6da0e9382fa8c566b0",
+      "title": "International Social Research Nexus",
+      "publisher_name": "Scholar Cave",
+      "country": "BD",
+      "continent": "Asia",
+      "subjects": [
+        "Political science",
+        "Social Sciences"
+      ],
+      "subject_display": "Political science · Social Sciences",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "150 USD",
+      "apc_max_eur": 140.04,
+      "apc_max_usd": 150.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Internet Archive",
+        "PKP PN",
+        "Journal's website"
+      ],
+      "created_date": "2026-07-10T04:22:47Z",
+      "created_year": 2026,
+      "created_month": "2026-07",
+      "last_updated": "2026-12-18T09:13:09Z",
+      "website": "https://scholarcave.com/index.php/isrn/index",
+      "author_guidelines_url": "https://scholarcave.com/index.php/isrn/instructions-for-authors",
+      "article_records_exposed": null,
+      "search_text": "international social research nexus scholar cave bd asia political science social sciences en cc by"
+    },
+    {
+      "id": "bd2fc1d02cca4109abfc2af07529eb5b",
+      "title": "Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease",
+      "publisher_name": "Wiley",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Diseases of the circulatory (Cardiovascular) system"
+      ],
+      "subject_display": "Diseases of the circulatory (Cardiovascular) system",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "3180 USD / 2370 GBP / 3090 EUR",
+      "apc_max_eur": 3090.0,
+      "apc_max_usd": 3309.7,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "PMC",
+        "Portico"
+      ],
+      "created_date": "2012-08-23T11:50:20Z",
+      "created_year": 2012,
+      "created_month": "2012-08",
+      "last_updated": "2026-12-18T08:34:06Z",
+      "website": "https://www.ahajournals.org/journal/jaha",
+      "author_guidelines_url": "https://www.ahajournals.org/jaha/manuscript-preparation",
+      "article_records_exposed": null,
+      "search_text": "journal of the american heart association cardiovascular and cerebrovascular disease wiley us north america diseases of the circulatory cardiovascular system en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "5726344a500e495ab60705e5600c9466",
+      "title": "International Journal of Distributed Sensor Networks",
+      "publisher_name": "Wiley",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Electronic computers. Computer science"
+      ],
+      "subject_display": "Electronic computers. Computer science",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "2760 USD / 2270 GBP / 2610 EUR",
+      "apc_max_eur": 2707.2,
+      "apc_max_usd": 2899.7,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2011-04-12T15:20:29Z",
+      "created_year": 2011,
+      "created_month": "2011-04",
+      "last_updated": "2026-12-18T08:32:55Z",
+      "website": "https://onlinelibrary.wiley.com/journal/dsn",
+      "author_guidelines_url": "https://onlinelibrary.wiley.com/page/journal/dsn/homepage/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "international journal of distributed sensor networks wiley gb europe electronic computers computer science en cc by"
+    },
+    {
+      "id": "5051268a22e048a7ac1b1ce7b4924039",
+      "title": "Historia y Cultura",
+      "publisher_name": "Museo Nacional de Arqueología, Antropología e Historia del Perú",
+      "country": "PE",
+      "continent": "South America",
+      "subjects": [
+        "Latin America. Spanish America"
+      ],
+      "subject_display": "Latin America. Spanish America",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-18T07:48:52Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-18T07:48:52Z",
+      "website": "https://revistas.cultura.gob.pe/index.php/historiaycultura/index",
+      "author_guidelines_url": "https://revistas.cultura.gob.pe/index.php/historiaycultura/normaenvios",
+      "article_records_exposed": null,
+      "search_text": "historia y cultura museo nacional de arqueologia antropologia e historia del peru pe south america latin america spanish america en es cc by nc"
+    },
     {
       "id": "eaad32ea78f749cfa9360f9851c863a8",
       "title": "Lamahu",
@@ -2490,49 +3004,6 @@
       "author_guidelines_url": "https://revistas.ulima.edu.pe/index.php/pjm/directrices-autores",
       "article_records_exposed": null,
       "search_text": "peruvian journal of management universidad de lima pe south america business social sciences en es cc by"
-    },
-    {
-      "id": "d7119503ed4b4b6da0e9382fa8c566b0",
-      "title": "International Social Research Nexus",
-      "publisher_name": "Scholar Cave",
-      "country": "BD",
-      "continent": "Asia",
-      "subjects": [
-        "Political science",
-        "Social Sciences"
-      ],
-      "subject_display": "Political science · Social Sciences",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "100 USD",
-      "apc_max_eur": 93.36,
-      "apc_max_usd": 100.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Journal's website"
-      ],
-      "created_date": "2026-07-10T04:22:47Z",
-      "created_year": 2026,
-      "created_month": "2026-07",
-      "last_updated": "2026-12-17T07:20:06Z",
-      "website": "https://scholarcave.com/index.php/isrn/index",
-      "author_guidelines_url": "https://scholarcave.com/index.php/isrn/instructions-for-authors",
-      "article_records_exposed": null,
-      "search_text": "international social research nexus scholar cave bd asia political science social sciences en cc by"
     },
     {
       "id": "697db9548aa44e66b997e833ffb20b4f",
@@ -64361,49 +64832,6 @@
       "author_guidelines_url": "https://www.keaipublishing.com/en/journals/virtual-reality-and-intelligent-hardware/guide-for-authors/",
       "article_records_exposed": null,
       "search_text": "virtual reality intelligent hardware keai communications co ltd cn asia computer engineering computer hardware en cc by cc by nc nd"
-    },
-    {
-      "id": "48d0d44fc86d4fe285b6957b62c90975",
-      "title": "Zeitschrift für Ostmitteleuropa-Forschung",
-      "publisher_name": "Verlag Herder Institut",
-      "country": "DE",
-      "continent": "Europe",
-      "subjects": [
-        "History of Eastern Europe"
-      ],
-      "subject_display": "History of Eastern Europe",
-      "languages": [
-        "EN",
-        "DE"
-      ],
-      "language_display": "EN, DE",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "repository Osmikon, provided by Bavarian State Library, Munich"
-      ],
-      "created_date": "2022-08-10T13:22:24Z",
-      "created_year": 2022,
-      "created_month": "2022-08",
-      "last_updated": "2026-10-27T15:32:36Z",
-      "website": "https://openjournals.osmikon.de/zfo/index",
-      "author_guidelines_url": "https://openjournals.osmikon.de/public/zfo-ui/MAN_Style_guide_JECES_eng_2024-06.pdf",
-      "article_records_exposed": null,
-      "search_text": "zeitschrift fur ostmitteleuropa forschung verlag herder institut de europe history of eastern europe en de cc by nc nd"
     },
     {
       "id": "01c3bb0515e44ba18e8fbe9a2c1c08e9",
@@ -130215,49 +130643,6 @@
       "author_guidelines_url": "https://ejournal.uinsalatiga.ac.id/index.php/jopr/authorguidelines",
       "article_records_exposed": null,
       "search_text": "journal of pragmatics research universitas islam negeri salatiga id asia philology linguistics language linguistic theory comparative grammar discourse analysis id en cc by sa"
-    },
-    {
-      "id": "bd600f0742fe4629bc4ab101bd3d154c",
-      "title": "Acta Universitatis Carolinae Studia Territorialia",
-      "publisher_name": "Karolinum Press",
-      "country": "CZ",
-      "continent": "Europe",
-      "subjects": [
-        "History (General) and history of Europe",
-        "Political science (General)"
-      ],
-      "subject_display": "History (General) and history of Europe · Political science (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2020-01-13T19:24:16Z",
-      "created_year": 2020,
-      "created_month": "2020-01",
-      "last_updated": "2026-09-17T10:54:59Z",
-      "website": "https://stuter.fsv.cuni.cz/stuter",
-      "author_guidelines_url": "https://stuter.fsv.cuni.cz/stuter/submissions/authorguidelines",
-      "article_records_exposed": null,
-      "search_text": "acta universitatis carolinae studia territorialia karolinum press cz europe history general and history of europe political science general en cc by nc nd"
     },
     {
       "id": "11c17f54426f4b22bef861b33a39bd77",
@@ -204945,52 +205330,6 @@
       "search_text": "kaohsiung journal of medical sciences wiley au oceania medicine general en cc by cc by nc nd"
     },
     {
-      "id": "bd2fc1d02cca4109abfc2af07529eb5b",
-      "title": "Journal of the American Heart Association: Cardiovascular and Cerebrovascular Disease",
-      "publisher_name": "Wiley",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Diseases of the circulatory (Cardiovascular) system"
-      ],
-      "subject_display": "Diseases of the circulatory (Cardiovascular) system",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": true,
-      "apc_native_display": "3180 USD / 2370 GBP / 3090 EUR",
-      "apc_max_eur": 3090.0,
-      "apc_max_usd": 3309.7,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico",
-        "PMC"
-      ],
-      "created_date": "2012-08-23T11:50:20Z",
-      "created_year": 2012,
-      "created_month": "2012-08",
-      "last_updated": "2026-09-17T10:53:53Z",
-      "website": "https://www.ahajournals.org/journal/jaha",
-      "author_guidelines_url": "https://www.ahajournals.org/jaha/manuscript-preparation",
-      "article_records_exposed": null,
-      "search_text": "journal of the american heart association cardiovascular and cerebrovascular disease wiley us north america diseases of the circulatory cardiovascular system en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "6f822c03b9a7428f8cebe2d5ecc7fde4",
       "title": "Slovo",
       "publisher_name": "Uppsala University",
@@ -224608,48 +224947,6 @@
       "author_guidelines_url": "https://reference-global.com/journal/NGOE?tab=submission-guidelines",
       "article_records_exposed": null,
       "search_text": "nase gospodarstvo sciendo pl europe business en cc by nc nd"
-    },
-    {
-      "id": "1b97b1f964ee482ca066479d49628b5a",
-      "title": "Journal of Hydrology and Hydromechanics",
-      "publisher_name": "Sciendo",
-      "country": "PL",
-      "continent": "Europe",
-      "subjects": [
-        "Hydraulic engineering"
-      ],
-      "subject_display": "Hydraulic engineering",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Portico"
-      ],
-      "created_date": "2015-04-19T12:32:04Z",
-      "created_year": 2015,
-      "created_month": "2015-04",
-      "last_updated": "2026-09-17T10:53:36Z",
-      "website": "https://reference-global.com/journal/JOHH",
-      "author_guidelines_url": "https://reference-global.com/journal/JOHH?tab=submission-guidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of hydrology and hydromechanics sciendo pl europe hydraulic engineering en cc by nc nd"
     },
     {
       "id": "9d9275e3cdb44b7da0672fe1da30130b",
@@ -502188,49 +502485,6 @@
       "search_text": "al jami ah journal of islamic studies state islamic university sunan kalijaga id asia islam ar en id cc by nc"
     },
     {
-      "id": "5726344a500e495ab60705e5600c9466",
-      "title": "International Journal of Distributed Sensor Networks",
-      "publisher_name": "Wiley",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Electronic computers. Computer science"
-      ],
-      "subject_display": "Electronic computers. Computer science",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "2760 USD / 2270 GBP / 2610 EUR",
-      "apc_max_eur": 2707.2,
-      "apc_max_usd": 2899.7,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2011-04-12T15:20:29Z",
-      "created_year": 2011,
-      "created_month": "2011-04",
-      "last_updated": "2026-09-17T10:48:54Z",
-      "website": "https://onlinelibrary.wiley.com/journal/dsn",
-      "author_guidelines_url": "https://onlinelibrary.wiley.com/page/journal/dsn/homepage/author-guidelines",
-      "article_records_exposed": null,
-      "search_text": "international journal of distributed sensor networks wiley gb europe electronic computers computer science en cc by"
-    },
-    {
       "id": "dbab7a942aed4fbf87f6353787414c2c",
       "title": "International Journal of Endocrinology",
       "publisher_name": "Wiley",
@@ -598568,46 +598822,6 @@
       "author_guidelines_url": "https://ria.inta.gob.ar/writting-your-paper/",
       "article_records_exposed": null,
       "search_text": "ria revista investigaciones agropecuarias instituto nacional de tecnologia agropecuaria inta ar south america agriculture agriculture general es en cc by nc"
-    },
-    {
-      "id": "b5a90f704c654af2b4f3925276c9122c",
-      "title": "Pasado Abierto",
-      "publisher_name": "Universidad Nacional de Mar del Plata",
-      "country": "AR",
-      "continent": "South America",
-      "subjects": [
-        "Latin America. Spanish America",
-        "Social sciences (General)"
-      ],
-      "subject_display": "Latin America. Spanish America · Social sciences (General)",
-      "languages": [
-        "ES",
-        "PT"
-      ],
-      "language_display": "ES, PT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2017-05-13T05:21:06Z",
-      "created_year": 2017,
-      "created_month": "2017-05",
-      "last_updated": "2026-09-17T10:46:49Z",
-      "website": "http://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/index",
-      "author_guidelines_url": "http://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "pasado abierto universidad nacional de mar del plata ar south america latin america spanish america social sciences general es pt cc by nc"
     },
     {
       "id": "3f6e09f1682c451f9ecf281666df2a1a",
