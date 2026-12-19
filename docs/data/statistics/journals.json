@@ -1,8 +1,134 @@
 {
-  "generated_at": "2026-12-19T14:49:19.871071+00:00",
+  "generated_at": "2026-12-19T18:59:25.289320+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "item_count": 23458,
   "items": [
+    {
+      "id": "eb35d6bb83334bb894adb1d6fad1557d",
+      "title": "Forum Juridic",
+      "publisher_name": "Faculty of Law, University of Bucharest",
+      "country": "RO",
+      "continent": "Europe",
+      "subjects": [
+        "Law"
+      ],
+      "subject_display": "Law",
+      "languages": [
+        "FR",
+        "EN",
+        "RO"
+      ],
+      "language_display": "FR, EN, RO",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2021-07-29T21:20:08Z",
+      "created_year": 2021,
+      "created_month": "2021-07",
+      "last_updated": "2026-12-19T18:50:12Z",
+      "website": "https://drept.unibuc.ro/Legal-Forum-s938-en.htm",
+      "author_guidelines_url": "https://drept.unibuc.ro/Publication-Conditions-s93-en.htm",
+      "article_records_exposed": null,
+      "search_text": "forum juridic faculty of law university of bucharest ro europe law fr en ro cc by nc"
+    },
+    {
+      "id": "345c98d9b2f9476a89b219e832743092",
+      "title": "U. Llacta",
+      "publisher_name": "Universidad Ricardo Palma",
+      "country": "PE",
+      "continent": "South America",
+      "subjects": [
+        "Architecture"
+      ],
+      "subject_display": "Architecture",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-17T09:24:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-19T18:36:58Z",
+      "website": "https://revistas.urp.edu.pe/index.php/ullaqta/index",
+      "author_guidelines_url": "https://revistas.urp.edu.pe/index.php/ullaqta/information/authors",
+      "article_records_exposed": null,
+      "search_text": "u llacta universidad ricardo palma pe south america architecture en es cc by nc sa"
+    },
+    {
+      "id": "e08fa3d461de46a98c479190778e937e",
+      "title": "Horizontes",
+      "publisher_name": "Universidade São Francisco",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Education (General)"
+      ],
+      "subject_display": "Education (General)",
+      "languages": [
+        "PT",
+        "EN",
+        "ES",
+        "FR"
+      ],
+      "language_display": "PT, EN, ES, FR",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2021-05-15T10:06:19Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-19T16:39:09Z",
+      "website": "https://revistahorizontes.usf.edu.br/horizontes/index",
+      "author_guidelines_url": "https://revistahorizontes.usf.edu.br/horizontes/diretrizes",
+      "article_records_exposed": null,
+      "search_text": "horizontes universidade sao francisco br south america education general pt en es fr cc by"
+    },
     {
       "id": "9ac64ec7b10e486ca280c37b592d81e8",
       "title": "Гербариум",
@@ -3541,47 +3667,6 @@
       "author_guidelines_url": "https://tourdes.org/index.php?page=policies&slug=author-guidelines",
       "article_records_exposed": null,
       "search_text": "tourist destination bekir bora dedeoglu tr asia hospitality industry hotels clubs restaurants etc food service en cc by"
-    },
-    {
-      "id": "345c98d9b2f9476a89b219e832743092",
-      "title": "U. Llacta",
-      "publisher_name": "Universidad Ricardo Palma",
-      "country": "PE",
-      "continent": "South America",
-      "subjects": [
-        "Architecture"
-      ],
-      "subject_display": "Architecture",
-      "languages": [
-        "EN",
-        "ES"
-      ],
-      "language_display": "EN, ES",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-12-17T09:24:15Z",
-      "created_year": 2026,
-      "created_month": "2026-12",
-      "last_updated": "2026-12-17T09:24:15Z",
-      "website": "https://revistas.urp.edu.pe/index.php/ullaqta/index",
-      "author_guidelines_url": "https://revistas.urp.edu.pe/index.php/ullaqta/information/authors",
-      "article_records_exposed": null,
-      "search_text": "u llacta universidad ricardo palma pe south america architecture en es cc by nc sa"
     },
     {
       "id": "b84e62453f414517a992ecaf8dce5259",
@@ -223948,49 +224033,6 @@
       "author_guidelines_url": "https://reference-global.com/journal/ALFA?tab=submission-guidelines#journal-tabs",
       "article_records_exposed": null,
       "search_text": "architecture papers of the faculty of architecture and design stu slovak university of technology sk europe architecture en cc by"
-    },
-    {
-      "id": "e08fa3d461de46a98c479190778e937e",
-      "title": "Horizontes",
-      "publisher_name": "Universidade São Francisco",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Education (General)"
-      ],
-      "subject_display": "Education (General)",
-      "languages": [
-        "FR",
-        "ES",
-        "EN",
-        "PT"
-      ],
-      "language_display": "FR, ES, EN, PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-05-15T10:06:19Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:53:38Z",
-      "website": "https://revistahorizontes.usf.edu.br/horizontes/home",
-      "author_guidelines_url": "https://revistahorizontes.usf.edu.br/horizontes/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "horizontes universidade sao francisco br south america education general fr es en pt cc by"
     },
     {
       "id": "a2240fbcbe154315b75e2578c7238be8",
@@ -588133,46 +588175,6 @@
       "author_guidelines_url": "https://ojshafshawaty.ac.id/index.php/jikes/about",
       "article_records_exposed": null,
       "search_text": "ji kes jurnal ilmu kesehatan lppm stikes hafshawaty zainul hasan id asia medicine general en id cc by nc sa"
-    },
-    {
-      "id": "eb35d6bb83334bb894adb1d6fad1557d",
-      "title": "Forum Juridic",
-      "publisher_name": "Faculty of Law, University of Bucharest",
-      "country": "RO",
-      "continent": "Europe",
-      "subjects": [
-        "Law"
-      ],
-      "subject_display": "Law",
-      "languages": [
-        "FR",
-        "EN",
-        "RO"
-      ],
-      "language_display": "FR, EN, RO",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2021-07-29T21:20:08Z",
-      "created_year": 2021,
-      "created_month": "2021-07",
-      "last_updated": "2026-09-17T10:47:07Z",
-      "website": "https://drept.unibuc.ro/Legal-Forum-s938-en.htm",
-      "author_guidelines_url": "https://drept.unibuc.ro/Publication-Conditions-s93-en.htm",
-      "article_records_exposed": null,
-      "search_text": "forum juridic faculty of law university of bucharest ro europe law fr en ro cc by nc"
     },
     {
       "id": "2b9d864ee0e04620a96b5a4b0917f698",
