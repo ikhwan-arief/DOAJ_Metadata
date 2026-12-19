@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T18:59:25.289320+00:00",
+  "generated_at": "2026-12-19T23:40:02.522735+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23458,
-  "article_total": 14187456,
+  "journal_total": 23460,
+  "article_total": 14188348,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23458
+      "value": 23460
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14187456,
+      "value": 14188348,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,7 +869,7 @@
       "items": [
         {
           "name": "No",
-          "value": 14629
+          "value": 14631
         },
         {
           "name": "Yes",
@@ -883,7 +883,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15240
+          "value": 15242
         },
         {
           "name": "No",
@@ -959,7 +959,7 @@
         },
         {
           "name": "Africa",
-          "value": 946
+          "value": 948
         },
         {
           "name": "Oceania",
@@ -973,7 +973,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19782
+          "value": 19784
         },
         {
           "name": "ES",
@@ -985,7 +985,7 @@
         },
         {
           "name": "FR",
-          "value": 1941
+          "value": 1942
         },
         {
           "name": "ID",
@@ -1009,7 +1009,7 @@
         },
         {
           "name": "AR",
-          "value": 656
+          "value": 657
         }
       ]
     },
@@ -1023,7 +1023,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 993
+          "value": 994
         },
         {
           "name": "Education",
@@ -1073,7 +1073,7 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5158
+          "value": 5159
         },
         {
           "name": "CC BY-NC-SA",
@@ -1081,7 +1081,7 @@
         },
         {
           "name": "CC BY-SA",
-          "value": 2054
+          "value": 2055
         },
         {
           "name": "CC BY-ND",
@@ -1107,7 +1107,7 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15461
+          "value": 15463
         },
         {
           "name": "Single anonymous peer review",
@@ -1133,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20139
+          "value": 20140
         },
         {
           "name": "Handles",
@@ -1163,7 +1163,7 @@
         },
         {
           "name": "Portico",
-          "value": 4608
+          "value": 4609
         },
         {
           "name": "LOCKSS",
@@ -1171,7 +1171,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1979
+          "value": 1980
         },
         {
           "name": "PMC",
@@ -1805,7 +1805,7 @@
             245,
             158,
             215,
-            115
+            117
           ]
         }
       ]
@@ -1924,7 +1924,7 @@
         },
         {
           "name": "ZA",
-          "value": 190
+          "value": 191
         },
         {
           "name": "KR",
@@ -2007,12 +2007,12 @@
           "value": 68
         },
         {
-          "name": "FI",
+          "name": "DZ",
           "value": 66
         },
         {
-          "name": "DZ",
-          "value": 65
+          "name": "FI",
+          "value": 66
         },
         {
           "name": "SK",
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-19T18:59:24.109708+00:00",
+    "fetched_at": "2026-12-19T23:40:01.084842+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24

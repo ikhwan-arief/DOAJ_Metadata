@@ -1,8 +1,223 @@
 {
-  "generated_at": "2026-12-19T18:59:25.289320+00:00",
+  "generated_at": "2026-12-19T23:40:02.522735+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23458,
+  "item_count": 23460,
   "items": [
+    {
+      "id": "30b8d3f837a741f9a64c67c61e999f76",
+      "title": "International Review of Philanthropy and Social Investment",
+      "publisher_name": "Porthologos Press",
+      "country": "ZA",
+      "continent": "Africa",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Portico"
+      ],
+      "created_date": "2026-12-19T22:08:14Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-19T22:08:14Z",
+      "website": "https://irpsi.com",
+      "author_guidelines_url": "https://www.capsi.wits.ac.za/irpsi/index.php/site/guidelines-for-authors",
+      "article_records_exposed": null,
+      "search_text": "international review of philanthropy and social investment porthologos press za africa social sciences en cc by sa"
+    },
+    {
+      "id": "da48a97d43ea44f0aa82503153b82d56",
+      "title": "Revue Algérienne de Finances Publiques",
+      "publisher_name": "Faculty of Economic, Commercial and Management Sciences, Abou Bekr Belkaid University of Tlemcen",
+      "country": "DZ",
+      "continent": "Africa",
+      "subjects": [
+        "Public finance",
+        "Accounting. Bookkeeping"
+      ],
+      "subject_display": "Public finance · Accounting. Bookkeeping",
+      "languages": [
+        "AR",
+        "FR",
+        "EN"
+      ],
+      "language_display": "AR, FR, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [
+        "ASJP (Algerian Scientific Journals Platform - CERIST)"
+      ],
+      "created_date": "2026-12-19T22:03:18Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-19T22:03:18Z",
+      "website": "https://asjp.cerist.dz/en/PresentationRevue/175",
+      "author_guidelines_url": "https://asjp.cerist.dz/downloads/revues?fileKey=8787",
+      "article_records_exposed": null,
+      "search_text": "revue algerienne de finances publiques faculty of economic commercial and management sciences abou bekr belkaid university of tlemcen dz africa public finance accounting bookkeeping ar fr en cc by nc"
+    },
+    {
+      "id": "c860750e4e7a4160909c7bcde8a6eb12",
+      "title": "DST",
+      "publisher_name": "Zeppelini Editorial e Comunicacao",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "PT",
+        "EN"
+      ],
+      "language_display": "PT, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2022-12-07T10:46:39Z",
+      "created_year": 2022,
+      "created_month": "2022-12",
+      "last_updated": "2026-12-19T21:47:51Z",
+      "website": "https://www.bjstd.org/revista/index",
+      "author_guidelines_url": "https://www.bjstd.org/revista/libraryFiles/downloadPublic/5",
+      "article_records_exposed": null,
+      "search_text": "dst zeppelini editorial e comunicacao br south america medicine pt en cc by"
+    },
+    {
+      "id": "c4aac3ac8a274b3c8066ce64a0dffe49",
+      "title": "Revista de Ensino em Artes, Moda e Design",
+      "publisher_name": "University of the State Santa Catarina",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Fine Arts",
+        "Ethnology. Social and cultural anthropology"
+      ],
+      "subject_display": "Fine Arts · Ethnology. Social and cultural anthropology",
+      "languages": [
+        "FR",
+        "IT",
+        "EN",
+        "PT"
+      ],
+      "language_display": "FR, IT, EN, PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2021-10-11T18:49:28Z",
+      "created_year": 2021,
+      "created_month": "2021-10",
+      "last_updated": "2026-12-19T21:30:15Z",
+      "website": "https://www.revistas.udesc.br/index.php/ensinarmode/",
+      "author_guidelines_url": "https://periodicos.udesc.br/index.php/ensinarmode/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista de ensino em artes moda e design university of the state santa catarina br south america fine arts ethnology social and cultural anthropology fr it en pt cc by"
+    },
+    {
+      "id": "cccf081f1ec1416084bae192eabca93d",
+      "title": "Bulletin of Biomathematics",
+      "publisher_name": "Fırat Evirgen",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Applied mathematics. Quantitative methods"
+      ],
+      "subject_display": "Applied mathematics. Quantitative methods",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Editorial review",
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Editorial review, Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-08T11:13:29Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-19T21:15:29Z",
+      "website": "https://dergipark.org.tr/en/pub/bulletinbiomath",
+      "author_guidelines_url": "https://dergipark.org.tr/en/pub/bulletinbiomath/writing-rules",
+      "article_records_exposed": null,
+      "search_text": "bulletin of biomathematics f rat evirgen tr asia applied mathematics quantitative methods en cc by"
+    },
     {
       "id": "eb35d6bb83334bb894adb1d6fad1557d",
       "title": "Forum Juridic",
@@ -16445,47 +16660,6 @@
       "author_guidelines_url": "https://www.modernlanguagesopen.org/about/submissions/",
       "article_records_exposed": null,
       "search_text": "modern languages open liverpool university press gb europe language and literature ca zh en fr de it ja pt es cc by"
-    },
-    {
-      "id": "cccf081f1ec1416084bae192eabca93d",
-      "title": "Bulletin of Biomathematics",
-      "publisher_name": "Fırat Evirgen",
-      "country": "TR",
-      "continent": "Asia",
-      "subjects": [
-        "Applied mathematics. Quantitative methods"
-      ],
-      "subject_display": "Applied mathematics. Quantitative methods",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Editorial review",
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Editorial review, Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-12-08T11:13:29Z",
-      "created_year": 2026,
-      "created_month": "2026-12",
-      "last_updated": "2026-12-08T11:13:29Z",
-      "website": "https://dergipark.org.tr/en/pub/bulletinbiomath",
-      "author_guidelines_url": "https://dergipark.org.tr/en/pub/bulletinbiomath/writing-rules",
-      "article_records_exposed": null,
-      "search_text": "bulletin of biomathematics f rat evirgen tr asia applied mathematics quantitative methods en cc by"
     },
     {
       "id": "38479f677d0d462193b66d3375f4013e",
@@ -69388,49 +69562,6 @@
       "author_guidelines_url": "https://revistaalconpat.org/index.php/RA/about/submissions",
       "article_records_exposed": null,
       "search_text": "revista alconpat pedro castro borges mx north america building construction en es pt cc by"
-    },
-    {
-      "id": "c860750e4e7a4160909c7bcde8a6eb12",
-      "title": "DST",
-      "publisher_name": "Zeppelini Editorial e Comunicacao",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "PT",
-        "EN"
-      ],
-      "language_display": "PT, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2022-12-07T10:46:39Z",
-      "created_year": 2022,
-      "created_month": "2022-12",
-      "last_updated": "2026-10-22T14:38:33Z",
-      "website": "https://www.bjstd.org/revista/index",
-      "author_guidelines_url": "https://www.bjstd.org/revista/libraryFiles/downloadPublic/5",
-      "article_records_exposed": null,
-      "search_text": "dst zeppelini editorial e comunicacao br south america medicine pt en cc by"
     },
     {
       "id": "315a24a1f84c496faadd00c38ddd5bac",
@@ -234621,50 +234752,6 @@
       "author_guidelines_url": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tstf20",
       "article_records_exposed": null,
       "search_text": "statistical theory and related fields taylor francis group gb europe probabilities mathematical statistics en cc by cc by nc"
-    },
-    {
-      "id": "c4aac3ac8a274b3c8066ce64a0dffe49",
-      "title": "Revista de Ensino em Artes, Moda e Design",
-      "publisher_name": "University of the State Santa Catarina",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Fine Arts",
-        "Ethnology. Social and cultural anthropology"
-      ],
-      "subject_display": "Fine Arts · Ethnology. Social and cultural anthropology",
-      "languages": [
-        "FR",
-        "IT",
-        "EN",
-        "PT"
-      ],
-      "language_display": "FR, IT, EN, PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-10-11T18:49:28Z",
-      "created_year": 2021,
-      "created_month": "2021-10",
-      "last_updated": "2026-09-17T10:53:26Z",
-      "website": "https://www.revistas.udesc.br/index.php/ensinarmode/",
-      "author_guidelines_url": "https://periodicos.udesc.br/index.php/ensinarmode/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "revista de ensino em artes moda e design university of the state santa catarina br south america fine arts ethnology social and cultural anthropology fr it en pt cc by"
     },
     {
       "id": "59018bff895243719d343f0d7c130188",
