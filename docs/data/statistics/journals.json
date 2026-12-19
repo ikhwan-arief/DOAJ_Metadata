@@ -1,8 +1,393 @@
 {
-  "generated_at": "2026-12-19T02:59:08.882773+00:00",
+  "generated_at": "2026-12-19T14:49:19.871071+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23457,
+  "item_count": 23458,
   "items": [
+    {
+      "id": "9ac64ec7b10e486ca280c37b592d81e8",
+      "title": "Гербариум",
+      "publisher_name": "Center of Pharmaceutical Analytics",
+      "country": "RU",
+      "continent": "Europe",
+      "subjects": [
+        "Pharmacy and materia medica"
+      ],
+      "subject_display": "Pharmacy and materia medica",
+      "languages": [
+        "RU"
+      ],
+      "language_display": "RU",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "eLibrary.ru"
+      ],
+      "created_date": "2026-12-19T14:20:37Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-19T14:20:37Z",
+      "website": "https://www.herbariumjournal.ru/",
+      "author_guidelines_url": "https://www.herbariumjournal.ru/jour/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "center of pharmaceutical analytics ru europe pharmacy and materia medica ru cc by"
+    },
+    {
+      "id": "65cdae413be74532984ebf38794e7b6d",
+      "title": "Jurnal Sosiologi Andalas",
+      "publisher_name": "Laboratory sociology , Departement of Sociology, Faculty of Social and Political Sciences, Universitas Andalas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Sociology (General)"
+      ],
+      "subject_display": "Sociology (General)",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "1000000 IDR",
+      "apc_max_eur": 50.72,
+      "apc_max_usd": 54.29,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-04-25T11:18:27Z",
+      "created_year": 2022,
+      "created_month": "2022-04",
+      "last_updated": "2026-12-19T12:10:25Z",
+      "website": "http://jsa.fisip.unand.ac.id/index.php/jsa",
+      "author_guidelines_url": "http://jsa.fisip.unand.ac.id/index.php/jsa/AuthorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "jurnal sosiologi andalas laboratory sociology departement of sociology faculty of social and political sciences universitas andalas id asia sociology general id en cc by nc sa"
+    },
+    {
+      "id": "40ba8b8347a74845ad10cfbcfa7592a8",
+      "title": "Revista Negócios em Projeção",
+      "publisher_name": "Faculdade Projeção",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Social Sciences",
+        "Commerce",
+        "Business"
+      ],
+      "subject_display": "Social Sciences · Commerce",
+      "languages": [
+        "PT"
+      ],
+      "language_display": "PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2016-03-29T20:02:21Z",
+      "created_year": 2016,
+      "created_month": "2016-03",
+      "last_updated": "2026-12-19T10:29:20Z",
+      "website": "https://www.sdgbusinessjournal.org/index.php/ojs/index",
+      "author_guidelines_url": "http://revista.faculdadeprojecao.edu.br/index.php/Projecao1/about/submissions#onlineSubmissions",
+      "article_records_exposed": null,
+      "search_text": "revista negocios em projecao faculdade projecao br south america social sciences commerce business pt cc by"
+    },
+    {
+      "id": "373d3e5ea0614e519f780b45efa36707",
+      "title": "Innovación y Software",
+      "publisher_name": "Universidad La Salle",
+      "country": "PE",
+      "continent": "South America",
+      "subjects": [
+        "Technology (General)"
+      ],
+      "subject_display": "Technology (General)",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI",
+        "ARK"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2021-04-19T19:35:59Z",
+      "created_year": 2021,
+      "created_month": "2021-04",
+      "last_updated": "2026-12-19T08:52:11Z",
+      "website": "https://revistas.ulasalle.edu.pe/innosoft",
+      "author_guidelines_url": "https://revistas.ulasalle.edu.pe/innosoft/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "innovacion y software universidad la salle pe south america technology general en es cc by"
+    },
+    {
+      "id": "c489a824950b42139af4518cad74e95c",
+      "title": "Ciencias Sociales y Religión",
+      "publisher_name": "Universidade Estadual de Campinas",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Religion (General)",
+        "Social sciences (General)"
+      ],
+      "subject_display": "Religion (General) · Social sciences (General)",
+      "languages": [
+        "ES",
+        "PT"
+      ],
+      "language_display": "ES, PT",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-05-20T21:03:04Z",
+      "created_year": 2021,
+      "created_month": "2021-05",
+      "last_updated": "2026-12-19T08:46:49Z",
+      "website": "https://periodicos.sbu.unicamp.br/ojs/index.php/csr",
+      "author_guidelines_url": "https://periodicos.sbu.unicamp.br/ojs/index.php/csr/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "ciencias sociales y religion universidade estadual de campinas br south america religion general social sciences general es pt cc by nc sa"
+    },
+    {
+      "id": "2d25291a906247918152805fa04356bd",
+      "title": "Revista da Tulha",
+      "publisher_name": "Universidade de São Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Musical instruction and study"
+      ],
+      "subject_display": "Musical instruction and study",
+      "languages": [
+        "FR",
+        "EN",
+        "PT",
+        "ES"
+      ],
+      "language_display": "FR, EN, PT, ES",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2020-12-05T14:03:14Z",
+      "created_year": 2020,
+      "created_month": "2020-12",
+      "last_updated": "2026-12-19T08:36:54Z",
+      "website": "https://www.revistas.usp.br/revistadatulha/",
+      "author_guidelines_url": "https://www.revistas.usp.br/revistadatulha/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "revista da tulha universidade de sao paulo br south america musical instruction and study fr en pt es cc by nc"
+    },
+    {
+      "id": "1d7e02ecea1f4df685de1e45795a676e",
+      "title": "Revista Educar +",
+      "publisher_name": "Instituto Federal Sul-Rio-Grandense (IFSul)",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Education"
+      ],
+      "subject_display": "Education",
+      "languages": [
+        "PT"
+      ],
+      "language_display": "PT",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-12-30T10:33:20Z",
+      "created_year": 2021,
+      "created_month": "2021-12",
+      "last_updated": "2026-12-19T08:31:10Z",
+      "website": "https://periodicos.ifsul.edu.br/educarmais/pt_BR/",
+      "author_guidelines_url": "https://periodicos.ifsul.edu.br/index.php/educarmais/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista educar instituto federal sul rio grandense ifsul br south america education pt cc by nc"
+    },
+    {
+      "id": "ad8352d001604da49145d13ab2d1612d",
+      "title": "Malala",
+      "publisher_name": "Universidade de São Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "History of Asia",
+        "International relations"
+      ],
+      "subject_display": "History of Asia · International relations",
+      "languages": [
+        "PT",
+        "EN",
+        "ES"
+      ],
+      "language_display": "PT, EN, ES",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2020-06-28T23:37:04Z",
+      "created_year": 2020,
+      "created_month": "2020-06",
+      "last_updated": "2026-12-19T08:25:03Z",
+      "website": "http://www.revistas.usp.br/malala",
+      "author_guidelines_url": "https://www.revistas.usp.br/malala/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "malala universidade de sao paulo br south america history of asia international relations pt en es cc by nc sa"
+    },
+    {
+      "id": "028c1dafa8d141768610ca3a039c2959",
+      "title": "Texto Poético",
+      "publisher_name": "Universidade Federal de Goiás",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Literature (General)",
+        "French literature - Italian literature - Spanish literature - Portuguese literature"
+      ],
+      "subject_display": "Literature (General) · French literature - Italian literature - Spanish literature - Portuguese literature",
+      "languages": [
+        "IT",
+        "ES",
+        "FR",
+        "EN",
+        "PT"
+      ],
+      "language_display": "IT, ES, FR, EN, PT",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-07-23T17:18:39Z",
+      "created_year": 2020,
+      "created_month": "2020-07",
+      "last_updated": "2026-12-19T08:14:26Z",
+      "website": "http://textopoetico.emnuvens.com.br/rtp/index",
+      "author_guidelines_url": "https://textopoetico.emnuvens.com.br/rtp/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "texto poetico universidade federal de goias br south america literature general french literature italian literature spanish literature portuguese literature it es fr en pt cc by nc"
+    },
     {
       "id": "1ac7256f91874410b05553c722def4b9",
       "title": "Czasopismo Naukowe Instytutu Studiów Kobiecych",
@@ -9878,50 +10263,6 @@
       "author_guidelines_url": "https://accesson.kr/jds/menu/4953/4961/",
       "article_records_exposed": null,
       "search_text": "journal of distribution science kodisa foundation kr asia marketing distribution of products en cc by nc"
-    },
-    {
-      "id": "2d25291a906247918152805fa04356bd",
-      "title": "Revista da Tulha",
-      "publisher_name": "Universidade de São Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Musical instruction and study"
-      ],
-      "subject_display": "Musical instruction and study",
-      "languages": [
-        "ES",
-        "PT",
-        "EN"
-      ],
-      "language_display": "ES, PT, EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2020-12-05T14:03:14Z",
-      "created_year": 2020,
-      "created_month": "2020-12",
-      "last_updated": "2026-12-14T20:45:06Z",
-      "website": "https://www.revistas.usp.br/revistadatulha/index",
-      "author_guidelines_url": "https://www.revistas.usp.br/revistadatulha/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "revista da tulha universidade de sao paulo br south america musical instruction and study es pt en cc by nc"
     },
     {
       "id": "88b72ad5eea64615acd09687dd356973",
@@ -101052,47 +101393,6 @@
       "search_text": "digest journal of nanomaterials and biostructures imr press sg asia technology biochemistry en cc by"
     },
     {
-      "id": "028c1dafa8d141768610ca3a039c2959",
-      "title": "Texto Poético",
-      "publisher_name": "Universidade Federal de Goiás",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Literature (General)",
-        "French literature - Italian literature - Spanish literature - Portuguese literature"
-      ],
-      "subject_display": "Literature (General) · French literature - Italian literature - Spanish literature - Portuguese literature",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-07-23T17:18:39Z",
-      "created_year": 2020,
-      "created_month": "2020-07",
-      "last_updated": "2026-09-17T10:55:33Z",
-      "website": "http://textopoetico.emnuvens.com.br/rtp/index",
-      "author_guidelines_url": "http://textopoetico.emnuvens.com.br/rtp/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "texto poetico universidade federal de goias br south america literature general french literature italian literature spanish literature portuguese literature pt cc by nc"
-    },
-    {
       "id": "9815203f5b904062b2c3dc246443da86",
       "title": "Mélanges de la Casa de Velázquez",
       "publisher_name": "Casa de Velázquez",
@@ -168945,49 +169245,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/current-research-in-neurobiology/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "current research in neurobiology elsevier nl europe neurosciences biological psychiatry neuropsychiatry en cc by cc by nc cc by nc nd"
-    },
-    {
-      "id": "c489a824950b42139af4518cad74e95c",
-      "title": "Ciencias Sociales y Religión",
-      "publisher_name": "Universidade Estadual de Campinas",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Religion (General)",
-        "Social sciences (General)"
-      ],
-      "subject_display": "Religion (General) · Social sciences (General)",
-      "languages": [
-        "ES",
-        "PT"
-      ],
-      "language_display": "ES, PT",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Editorial review",
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Editorial review, Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-05-20T21:03:04Z",
-      "created_year": 2021,
-      "created_month": "2021-05",
-      "last_updated": "2026-09-17T10:54:28Z",
-      "website": "https://econtents.bc.unicamp.br/inpec/index.php/csr/index",
-      "author_guidelines_url": "https://econtents.bc.unicamp.br/inpec/index.php/csr/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "ciencias sociales y religion universidade estadual de campinas br south america religion general social sciences general es pt cc by nc sa"
     },
     {
       "id": "1aada44bfffb46eb8008ef3ee1a86b65",
@@ -601024,50 +601281,6 @@
       "search_text": "alzahra university ir asia physics fa cc by nc nd"
     },
     {
-      "id": "373d3e5ea0614e519f780b45efa36707",
-      "title": "Innovación y Software",
-      "publisher_name": "Universidad La Salle",
-      "country": "PE",
-      "continent": "South America",
-      "subjects": [
-        "Technology (General)"
-      ],
-      "subject_display": "Technology (General)",
-      "languages": [
-        "ES",
-        "EN"
-      ],
-      "language_display": "ES, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "ARK",
-        "PURL"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2021-04-19T19:35:59Z",
-      "created_year": 2021,
-      "created_month": "2021-04",
-      "last_updated": "2026-09-17T10:46:46Z",
-      "website": "https://revistas.ulasalle.edu.pe/innosoft",
-      "author_guidelines_url": "https://revistas.ulasalle.edu.pe/innosoft/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "innovacion y software universidad la salle pe south america technology general es en cc by"
-    },
-    {
       "id": "2991a24e44624d459e343fa4a3515f32",
       "title": "Journal of Energy Management and Technology",
       "publisher_name": "Iran Energy Association (IEA)",
@@ -605769,51 +605982,6 @@
       "author_guidelines_url": "http://www.sophiaaustral.cl/index.php/shopiaaustral/Guidelines",
       "article_records_exposed": null,
       "search_text": "sophia austral universidad de magallanes cl south america ethnology social and cultural anthropology special aspects of education es cc by nc"
-    },
-    {
-      "id": "ad8352d001604da49145d13ab2d1612d",
-      "title": "Malala",
-      "publisher_name": "Universidade de São Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "History of Asia",
-        "International relations"
-      ],
-      "subject_display": "History of Asia · International relations",
-      "languages": [
-        "ES",
-        "EN",
-        "PT"
-      ],
-      "language_display": "ES, EN, PT",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2020-06-28T23:37:04Z",
-      "created_year": 2020,
-      "created_month": "2020-06",
-      "last_updated": "2026-09-17T10:46:39Z",
-      "website": "http://www.revistas.usp.br/malala",
-      "author_guidelines_url": "https://www.revistas.usp.br/malala/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "malala universidade de sao paulo br south america history of asia international relations es en pt cc by nc sa"
     },
     {
       "id": "b95601d011a74af881aaf74046482770",
@@ -613159,46 +613327,6 @@
       "author_guidelines_url": "https://fjsr.journal.fi/about/submissions",
       "article_records_exposed": null,
       "search_text": "finnish journal of social research society of social and economic research in the universities of turku fi europe social sciences en cc by"
-    },
-    {
-      "id": "1d7e02ecea1f4df685de1e45795a676e",
-      "title": "Revista Educar +",
-      "publisher_name": "Instituto Federal Sul-Rio-Grandense (IFSul)",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Education"
-      ],
-      "subject_display": "Education",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-12-30T10:33:20Z",
-      "created_year": 2021,
-      "created_month": "2021-12",
-      "last_updated": "2026-09-17T10:46:28Z",
-      "website": "https://periodicos.ifsul.edu.br/index.php/educarmais",
-      "author_guidelines_url": "https://periodicos.ifsul.edu.br/index.php/educarmais/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "revista educar instituto federal sul rio grandense ifsul br south america education pt cc by nc"
     },
     {
       "id": "d660ab48aea846379c9d6be83c8318b9",
@@ -644592,46 +644720,6 @@
       "author_guidelines_url": "http://ejournal2.undip.ac.id/index.php/jwl/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "jurnal wilayah dan lingkungan diponegoro university id asia environmental sciences regional planning id en cc by nc sa"
-    },
-    {
-      "id": "40ba8b8347a74845ad10cfbcfa7592a8",
-      "title": "Negócios em Projeção",
-      "publisher_name": "Faculdade Projeção",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Social Sciences",
-        "Commerce",
-        "Business"
-      ],
-      "subject_display": "Social Sciences · Commerce",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2016-03-29T20:02:21Z",
-      "created_year": 2016,
-      "created_month": "2016-03",
-      "last_updated": "2026-09-17T10:45:46Z",
-      "website": "https://www.sdgbusinessjournal.org/index.php/ojs/index",
-      "author_guidelines_url": "http://revista.faculdadeprojecao.edu.br/index.php/Projecao1/about/submissions#onlineSubmissions",
-      "article_records_exposed": null,
-      "search_text": "negocios em projecao faculdade projecao br south america social sciences commerce business pt cc by"
     },
     {
       "id": "8d92ad237562482a9701db161f0ad556",
@@ -839315,47 +839403,6 @@
       "author_guidelines_url": "https://portalperiodicos.unoesc.edu.br/roteiro/about/submissions",
       "article_records_exposed": null,
       "search_text": "roteiro universidade do oeste de santa catarina br south america education special aspects of education es pt cc by nc"
-    },
-    {
-      "id": "65cdae413be74532984ebf38794e7b6d",
-      "title": "Jurnal Sosiologi Andalas",
-      "publisher_name": "Laboratory sociology , Departement of Sociology, Faculty of Social and Political Sciences, Universitas Andalas",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Sociology (General)"
-      ],
-      "subject_display": "Sociology (General)",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": true,
-      "apc_native_display": "1000000 IDR",
-      "apc_max_eur": 50.72,
-      "apc_max_usd": 54.29,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-04-25T11:18:27Z",
-      "created_year": 2022,
-      "created_month": "2022-04",
-      "last_updated": "2026-09-17T10:41:37Z",
-      "website": "http://jsa.fisip.unand.ac.id/index.php/jsa",
-      "author_guidelines_url": "http://jsa.fisip.unand.ac.id/index.php/jsa/AuthorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "jurnal sosiologi andalas laboratory sociology departement of sociology faculty of social and political sciences universitas andalas id asia sociology general en id cc by nc sa"
     },
     {
       "id": "441db91c24e64370bac283c17836413a",
