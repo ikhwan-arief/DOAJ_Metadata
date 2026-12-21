@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T14:58:50.943576+00:00",
+  "generated_at": "2026-12-21T00:05:12.224391+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23474,
-  "article_total": 14195304,
+  "journal_total": 23477,
+  "article_total": 14195890,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23474
+      "value": 23477
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14195304,
+      "value": 14195890,
       "detail": "Global DOAJ article total"
     },
     {
@@ -869,11 +869,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14637
+          "value": 14639
         },
         {
           "name": "Yes",
-          "value": 8837
+          "value": 8838
         }
       ]
     },
@@ -883,11 +883,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15256
+          "value": 15260
         },
         {
           "name": "No",
-          "value": 8218
+          "value": 8217
         }
       ]
     },
@@ -897,7 +897,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2722
+          "value": 2725
         },
         {
           "name": "GB",
@@ -947,7 +947,7 @@
         },
         {
           "name": "Asia",
-          "value": 7001
+          "value": 7004
         },
         {
           "name": "South America",
@@ -973,7 +973,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19798
+          "value": 19801
         },
         {
           "name": "ES",
@@ -989,7 +989,7 @@
         },
         {
           "name": "ID",
-          "value": 1781
+          "value": 1784
         },
         {
           "name": "RU",
@@ -1023,7 +1023,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 996
+          "value": 997
         },
         {
           "name": "Education",
@@ -1039,7 +1039,7 @@
         },
         {
           "name": "Language and Literature",
-          "value": 633
+          "value": 634
         },
         {
           "name": "Medicine (General)",
@@ -1065,7 +1065,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12179
+          "value": 12181
         },
         {
           "name": "CC BY-NC-ND",
@@ -1073,7 +1073,7 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5163
+          "value": 5164
         },
         {
           "name": "CC BY-NC-SA",
@@ -1107,23 +1107,23 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15471
+          "value": 15474
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6386
+          "value": 6387
         },
         {
           "name": "Unspecified peer review",
-          "value": 1700
+          "value": 1699
         },
         {
           "name": "Editorial review",
-          "value": 485
+          "value": 484
         },
         {
           "name": "Open peer review",
-          "value": 413
+          "value": 412
         }
       ]
     },
@@ -1133,7 +1133,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20154
+          "value": 20157
         },
         {
           "name": "Handles",
@@ -1175,7 +1175,7 @@
         },
         {
           "name": "PMC",
-          "value": 1525
+          "value": 1526
         }
       ]
     },
@@ -1805,7 +1805,7 @@
             245,
             158,
             215,
-            131
+            134
           ]
         }
       ]
@@ -1816,7 +1816,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2722
+          "value": 2725
         },
         {
           "name": "GB",
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-20T14:58:49.633643+00:00",
+    "fetched_at": "2026-12-21T00:05:11.239964+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
