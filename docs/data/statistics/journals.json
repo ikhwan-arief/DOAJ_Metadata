@@ -1,8 +1,599 @@
 {
-  "generated_at": "2026-12-21T04:29:17.909210+00:00",
+  "generated_at": "2026-12-21T13:48:30.673198+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23477,
+  "item_count": 23479,
   "items": [
+    {
+      "id": "43762e7ff12a430ba3a1c4c0fe174c55",
+      "title": "Revista Colombiana de Tecnologías de Avanzada",
+      "publisher_name": "Universidad de Pamplona",
+      "country": "CO",
+      "continent": "South America",
+      "subjects": [
+        "Technology (General)"
+      ],
+      "subject_display": "Technology (General)",
+      "languages": [
+        "ES",
+        "EN"
+      ],
+      "language_display": "ES, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Repositorio Hulago"
+      ],
+      "created_date": "2025-10-28T14:55:39Z",
+      "created_year": 2025,
+      "created_month": "2025-10",
+      "last_updated": "2026-12-21T13:12:19Z",
+      "website": "https://ojs.unipamplona.edu.co/index.php/rcta",
+      "author_guidelines_url": "https://ojs.unipamplona.edu.co/rcta/directricesautor",
+      "article_records_exposed": null,
+      "search_text": "revista colombiana de tecnologias de avanzada universidad de pamplona co south america technology general es en cc by nc"
+    },
+    {
+      "id": "c6ca6e8395944e6c97b684cb8aca1c9d",
+      "title": "تحقیقات کتابداری و اطلاع‌رسانی دانشگاهی",
+      "publisher_name": "University of Tehran",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Information theory",
+        "Bibliography. Library science. Information resources"
+      ],
+      "subject_display": "Information theory · Bibliography. Library science. Information resources",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "4000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": 4.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review",
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review, Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2023-01-30T07:54:40Z",
+      "created_year": 2023,
+      "created_month": "2023-01",
+      "last_updated": "2026-12-21T10:53:36Z",
+      "website": "https://jlib.ut.ac.ir/?lang=en",
+      "author_guidelines_url": "https://jlib.ut.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "university of tehran ir asia information theory bibliography library science information resources fa cc by nc"
+    },
+    {
+      "id": "e4ba22d53f064b1b954e79235df95087",
+      "title": "Life Metabolism",
+      "publisher_name": "Oxford University Press",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Nutritional diseases. Deficiency diseases"
+      ],
+      "subject_display": "Nutritional diseases. Deficiency diseases",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "2780 USD",
+      "apc_max_eur": 2597.16,
+      "apc_max_usd": 2780.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC",
+        "Portico"
+      ],
+      "created_date": "2023-02-28T11:02:19Z",
+      "created_year": 2023,
+      "created_month": "2023-02",
+      "last_updated": "2026-12-21T08:42:33Z",
+      "website": "https://academic.oup.com/lifemeta",
+      "author_guidelines_url": "https://academic.oup.com/lifemeta/pages/general-instructions",
+      "article_records_exposed": null,
+      "search_text": "life metabolism oxford university press gb europe nutritional diseases deficiency diseases en cc by"
+    },
+    {
+      "id": "7b921253f9aa45e7b3097276c6f9dffe",
+      "title": "Enfoque UTE",
+      "publisher_name": "Universidad Tecnológica Equinoccial",
+      "country": "EC",
+      "continent": "South America",
+      "subjects": [
+        "Engineering (General). Civil engineering (General)"
+      ],
+      "subject_display": "Engineering (General). Civil engineering (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-21T07:45:30Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-21T07:47:41Z",
+      "website": "https://ingenieria.ute.edu.ec/index.php/revista",
+      "author_guidelines_url": "https://ingenieria.ute.edu.ec/index.php/revista/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "enfoque ute universidad tecnologica equinoccial ec south america engineering general civil engineering general en cc by"
+    },
+    {
+      "id": "d7b7097e62564389a2c984827fe79e31",
+      "title": "Journal of Awareness-Based Systems Change",
+      "publisher_name": "Presencing Institute",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Social sciences (General)"
+      ],
+      "subject_display": "Social sciences (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review",
+        "Open peer review",
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review, Open peer review, Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2024-06-11T16:12:00Z",
+      "created_year": 2024,
+      "created_month": "2024-06",
+      "last_updated": "2026-12-21T07:15:20Z",
+      "website": "https://jabsc.org/index.php/jabsc/index",
+      "author_guidelines_url": "https://jabsc.org/index.php/jabsc/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "journal of awareness based systems change presencing institute us north america social sciences general en cc by"
+    },
+    {
+      "id": "7571b43497654fcc93e645d221d21083",
+      "title": "Ocean and Coastal Research",
+      "publisher_name": "Instituto Oceanográfico da Universidade de São Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Oceanography"
+      ],
+      "subject_display": "Oceanography",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Cariniana Network"
+      ],
+      "created_date": "2022-05-25T14:48:56Z",
+      "created_year": 2022,
+      "created_month": "2022-05",
+      "last_updated": "2026-12-21T07:03:03Z",
+      "website": "https://ocr-journal.org",
+      "author_guidelines_url": "https://ocr-journal.org/editorial-board",
+      "article_records_exposed": null,
+      "search_text": "ocean and coastal research instituto oceanografico da universidade de sao paulo br south america oceanography en cc by"
+    },
+    {
+      "id": "82c9ac0c4e234d9c98270ad84fa75d7e",
+      "title": "Journal of Heat and Mass Transfer Research",
+      "publisher_name": "Semnan University",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Technology"
+      ],
+      "subject_display": "Technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-03-16T23:06:15Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-21T06:48:50Z",
+      "website": "https://jhmtr.semnan.ac.ir/",
+      "author_guidelines_url": "https://jhmtr.semnan.ac.ir/journal/authors.note",
+      "article_records_exposed": null,
+      "search_text": "journal of heat and mass transfer research semnan university ir asia technology en cc by nc"
+    },
+    {
+      "id": "d7102213e13a43a09e00b895ffbf0332",
+      "title": "Mechanics of Advanced Composite Structures",
+      "publisher_name": "Semnan University",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Mechanics of engineering. Applied mechanics"
+      ],
+      "subject_display": "Mechanics of engineering. Applied mechanics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-12-13T11:07:44Z",
+      "created_year": 2024,
+      "created_month": "2024-12",
+      "last_updated": "2026-12-21T06:32:36Z",
+      "website": "https://macs.semnan.ac.ir/",
+      "author_guidelines_url": "https://macs.semnan.ac.ir/journal/authors.note",
+      "article_records_exposed": null,
+      "search_text": "mechanics of advanced composite structures semnan university ir asia mechanics of engineering applied mechanics en cc by"
+    },
+    {
+      "id": "fac655918c7a412c81eb37dd96c8f82a",
+      "title": "Адам әлемі",
+      "publisher_name": "Institute of Philosophy, Political Science and Religious Studies, Committee of Science, Ministry of Science and Higher Education of the Republic of Kazakhstan",
+      "country": "KZ",
+      "continent": "Asia",
+      "subjects": [
+        "Philosophy. Psychology. Religion",
+        "Political science"
+      ],
+      "subject_display": "Philosophy. Psychology. Religion · Political science",
+      "languages": [
+        "KK",
+        "RU",
+        "EN"
+      ],
+      "language_display": "KK, RU, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "50000 KZT",
+      "apc_max_eur": 100.75,
+      "apc_max_usd": 107.7,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Journal's website"
+      ],
+      "created_date": "2026-12-21T06:28:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-21T06:28:15Z",
+      "website": "https://adamalemijournal.com/index.php/aa/index",
+      "author_guidelines_url": "https://adamalemijournal.com/index.php/aa/authors",
+      "article_records_exposed": null,
+      "search_text": "institute of philosophy political science and religious studies committee of science ministry of science and higher education of the republic of kazakhstan kz asia philosophy psychology religion political science kk ru en cc by"
+    },
+    {
+      "id": "843010cc10374a6e8d087dfc247c23a1",
+      "title": "International Journal of Management, Finance and Accounting",
+      "publisher_name": "MMU Press",
+      "country": "MY",
+      "continent": "Asia",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-11-25T09:58:17Z",
+      "created_year": 2025,
+      "created_month": "2025-11",
+      "last_updated": "2026-12-21T06:18:54Z",
+      "website": "https://journals.mmupress.com/index.php/ijomfa",
+      "author_guidelines_url": "https://journals.mmupress.com/index.php/ijomfa/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "international journal of management finance and accounting mmu press my asia social sciences en cc by nc nd"
+    },
+    {
+      "id": "1a0ff4666671403d9391b85aded6b849",
+      "title": "Revista de Geociências do Nordeste",
+      "publisher_name": "Universidade Federal do Rio Grande do Norte",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Physical geography",
+        "Geography (General)"
+      ],
+      "subject_display": "Physical geography · Geography (General)",
+      "languages": [
+        "PT",
+        "EN"
+      ],
+      "language_display": "PT, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "500 BRL",
+      "apc_max_eur": 82.3,
+      "apc_max_usd": 88.1,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2019-04-23T21:34:04Z",
+      "created_year": 2019,
+      "created_month": "2019-04",
+      "last_updated": "2026-12-21T06:17:32Z",
+      "website": "https://periodicos.ufrn.br/revistadoregne",
+      "author_guidelines_url": "https://periodicos.ufrn.br/revistadoregne/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "revista de geociencias do nordeste universidade federal do rio grande do norte br south america physical geography geography general pt en cc by"
+    },
+    {
+      "id": "2842f42962f648608a0c49f2bebb3a93",
+      "title": "Rehuso",
+      "publisher_name": "Universidad Técnica de Manabí",
+      "country": "EC",
+      "continent": "South America",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "ES, EN, PT",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS"
+      ],
+      "created_date": "2017-11-29T15:42:27Z",
+      "created_year": 2017,
+      "created_month": "2017-11",
+      "last_updated": "2026-12-21T06:12:17Z",
+      "website": "https://revistas.utm.edu.ec/index.php/Rehuso/index",
+      "author_guidelines_url": "https://revistas.utm.edu.ec/index.php/Rehuso/instrucciones_para_autores",
+      "article_records_exposed": null,
+      "search_text": "rehuso universidad tecnica de manabi ec south america social sciences es en pt cc by nc nd"
+    },
+    {
+      "id": "72af5982b1c5464b9a411014b68a32ec",
+      "title": "InfoDesign: Brazilian Journal of Information Design",
+      "publisher_name": "Brazilian Information Design Society (SBDI)",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Information technology"
+      ],
+      "subject_display": "Information technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2013-07-18T09:58:11Z",
+      "created_year": 2013,
+      "created_month": "2013-07",
+      "last_updated": "2026-12-21T06:06:05Z",
+      "website": "http://www.infodesign.org.br",
+      "author_guidelines_url": "https://www.infodesign.org.br/infodesign/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "infodesign brazilian journal of information design brazilian information design society sbdi br south america information technology en cc by"
+    },
+    {
+      "id": "3f914e30ae0642a7858e97494ce27134",
+      "title": "Jurnal Akuntansi dan Governance Andalas",
+      "publisher_name": "Faculty of Economics and Business, Universitas Andalas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Accounting. Bookkeeping"
+      ],
+      "subject_display": "Accounting. Bookkeeping",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-21T05:26:54Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-21T05:26:54Z",
+      "website": "https://jaga.fekon.unand.ac.id/index.php/jaga/index",
+      "author_guidelines_url": "https://jaga.fekon.unand.ac.id/index.php/jaga/Author-Guidelines",
+      "article_records_exposed": null,
+      "search_text": "jurnal akuntansi dan governance andalas faculty of economics and business universitas andalas id asia accounting bookkeeping id en cc by"
+    },
     {
       "id": "7ab22e8794234778a657f5fafa667f59",
       "title": "Journal of Clinical and Health Sciences",
@@ -20419,47 +21010,6 @@
       "author_guidelines_url": "https://www.ujer.org/policies/author-responsibilities",
       "article_records_exposed": null,
       "search_text": "universal journal of educational research saint joseph college ph asia education en cc by"
-    },
-    {
-      "id": "6793ab6c884d451c805b21ff321f9b80",
-      "title": "Psychocentrum Review",
-      "publisher_name": "Universitas Indraprasta PGRI",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Psychology"
-      ],
-      "subject_display": "Psychology",
-      "languages": [
-        "ID",
-        "EN"
-      ],
-      "language_display": "ID, EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "850000 IDR",
-      "apc_max_eur": 43.11,
-      "apc_max_usd": 46.14,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-05-24T10:37:44Z",
-      "created_year": 2019,
-      "created_month": "2019-05",
-      "last_updated": "2026-12-07T10:07:30Z",
-      "website": "http://journal.unindra.ac.id/index.php/",
-      "author_guidelines_url": "https://journal.unindra.ac.id/index.php/pcr/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "psychocentrum review universitas indraprasta pgri id asia psychology id en cc by nc"
     },
     {
       "id": "f7696191db36468db1bff2f308f17088",
@@ -76015,49 +76565,6 @@
       "author_guidelines_url": "https://drsj.fis.ung.ac.id/index.php/DRSJ/authorguidelines",
       "article_records_exposed": null,
       "search_text": "dynamics of rural society journal department of sociology state university of gorontalo id asia societies secret benevolent etc sociology general id en cc by nc"
-    },
-    {
-      "id": "43762e7ff12a430ba3a1c4c0fe174c55",
-      "title": "Revista Colombiana de Tecnologías de Avanzada",
-      "publisher_name": "Universidad de Pamplona",
-      "country": "CO",
-      "continent": "South America",
-      "subjects": [
-        "Technology (General)"
-      ],
-      "subject_display": "Technology (General)",
-      "languages": [
-        "EN",
-        "ES"
-      ],
-      "language_display": "EN, ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Repositorio Institucional DSpace Hulago"
-      ],
-      "created_date": "2025-10-28T14:55:39Z",
-      "created_year": 2025,
-      "created_month": "2025-10",
-      "last_updated": "2026-10-19T16:48:22Z",
-      "website": "https://ojs.unipamplona.edu.co/index.php/rcta/es",
-      "author_guidelines_url": "https://ojs.unipamplona.edu.co/index.php/rcta/es/directricesautor",
-      "article_records_exposed": null,
-      "search_text": "revista colombiana de tecnologias de avanzada universidad de pamplona co south america technology general en es cc by nc"
     },
     {
       "id": "9987be8343444cdc902bdb23c3f2a04d",
@@ -175742,45 +176249,6 @@
       "author_guidelines_url": "https://riviste.unime.it/index.php/IJPS/about/submissions",
       "article_records_exposed": null,
       "search_text": "mantichora edizioni museo pasqualino it europe fine arts it cc by"
-    },
-    {
-      "id": "1a0ff4666671403d9391b85aded6b849",
-      "title": "Revista de Geociências do Nordeste",
-      "publisher_name": "Universidade Federal do Rio Grande do Norte",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Physical geography",
-        "Geography (General)"
-      ],
-      "subject_display": "Physical geography · Geography (General)",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2019-04-23T21:34:04Z",
-      "created_year": 2019,
-      "created_month": "2019-04",
-      "last_updated": "2026-09-17T10:54:25Z",
-      "website": "https://periodicos.ufrn.br/revistadoregne",
-      "author_guidelines_url": "https://periodicos.ufrn.br/revistadoregne/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "revista de geociencias do nordeste universidade federal do rio grande do norte br south america physical geography geography general pt cc by nc sa"
     },
     {
       "id": "92c6aeeecd054154a0bb83a179f7346c",
@@ -492277,48 +492745,6 @@
       "search_text": "revista de medicina e investigacion universidad autonoma del estado de mexico universidad autonoma del estado mexico mx north america medicine general es en cc by nc nd"
     },
     {
-      "id": "7571b43497654fcc93e645d221d21083",
-      "title": "Ocean and Coastal Research",
-      "publisher_name": "Instituto Oceanográfico da Universidade de São Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Oceanography"
-      ],
-      "subject_display": "Oceanography",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Cariniana Network"
-      ],
-      "created_date": "2022-05-25T14:48:56Z",
-      "created_year": 2022,
-      "created_month": "2022-05",
-      "last_updated": "2026-09-17T10:49:08Z",
-      "website": "https://www.ocr-journal.org/",
-      "author_guidelines_url": "https://www.ocr-journal.org/index.php/instructions-for-authors",
-      "article_records_exposed": null,
-      "search_text": "ocean and coastal research instituto oceanografico da universidade de sao paulo br south america oceanography en cc by"
-    },
-    {
       "id": "21c6d85af6ce4e42b774290c0dcba3c4",
       "title": "Українська Інтервенційна Нейрорадіологія та Хірургія",
       "publisher_name": "NAMS of Ukraine, State Organization \"Scientific-Practical Center of Endovascular Neuroradiology, Non-Governmental Organization “All Ukrainian Association of Endovascular Neuroradiology, Shupyk National Healthcare University of Ukraine",
@@ -492826,47 +493252,6 @@
       "author_guidelines_url": "http://www.alexjvs.com/?sec=gfa",
       "article_records_exposed": null,
       "search_text": "alexandria journal of veterinary sciences faculty of veterinary medicine alexandria university eg africa veterinary medicine en cc by nc sa"
-    },
-    {
-      "id": "2842f42962f648608a0c49f2bebb3a93",
-      "title": "Rehuso",
-      "publisher_name": "Universidad Técnica de Manabí",
-      "country": "EC",
-      "continent": "South America",
-      "subjects": [
-        "Social Sciences"
-      ],
-      "subject_display": "Social Sciences",
-      "languages": [
-        "ES",
-        "EN"
-      ],
-      "language_display": "ES, EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-11-29T15:42:27Z",
-      "created_year": 2017,
-      "created_month": "2017-11",
-      "last_updated": "2026-09-17T10:49:08Z",
-      "website": "https://revistas.utm.edu.ec/index.php/Rehuso/index",
-      "author_guidelines_url": "http://revistas.utm.edu.ec/index.php/Rehuso/about#abajo2",
-      "article_records_exposed": null,
-      "search_text": "rehuso universidad tecnica de manabi ec south america social sciences es en cc by nc sa"
     },
     {
       "id": "a8d9db2029dd41a4b174167bdfd5ce64",
@@ -559819,49 +560204,6 @@
       "search_text": "bogoslovska smotra university of zagreb catholic faculty of theology hr europe practical theology hr en de it fr cc by nc"
     },
     {
-      "id": "e4ba22d53f064b1b954e79235df95087",
-      "title": "Life Metabolism",
-      "publisher_name": "Oxford University Press",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Nutritional diseases. Deficiency diseases"
-      ],
-      "subject_display": "Nutritional diseases. Deficiency diseases",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PMC",
-        "Portico"
-      ],
-      "created_date": "2023-02-28T11:02:19Z",
-      "created_year": 2023,
-      "created_month": "2023-02",
-      "last_updated": "2026-09-17T10:47:52Z",
-      "website": "https://academic.oup.com/lifemeta",
-      "author_guidelines_url": "https://academic.oup.com/lifemeta/pages/general-instructions",
-      "article_records_exposed": null,
-      "search_text": "life metabolism oxford university press gb europe nutritional diseases deficiency diseases en cc by"
-    },
-    {
       "id": "f6beae63ebdf44429b4ec98ed7bae226",
       "title": "As-Sibyan",
       "publisher_name": "UIN Sultan Maulana Hasanuddin Banten",
@@ -597312,48 +597654,6 @@
       "author_guidelines_url": "https://revistas.ucu.edu.uy/index.php/cienciaspsicologicas/about/submissions",
       "article_records_exposed": null,
       "search_text": "ciencias psicologicas universidad catolica del uruguay uy south america psychology en es pt cc by"
-    },
-    {
-      "id": "72af5982b1c5464b9a411014b68a32ec",
-      "title": "InfoDesign: Brazilian Journal of Information Design",
-      "publisher_name": "Brazilian Information Design Society (SBDI)",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Information technology"
-      ],
-      "subject_display": "Information technology",
-      "languages": [
-        "EN",
-        "PT",
-        "ES"
-      ],
-      "language_display": "EN, PT, ES",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2013-07-18T09:58:11Z",
-      "created_year": 2013,
-      "created_month": "2013-07",
-      "last_updated": "2026-09-17T10:46:55Z",
-      "website": "http://www.infodesign.org.br",
-      "author_guidelines_url": "https://www.infodesign.org.br/infodesign/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "infodesign brazilian journal of information design brazilian information design society sbdi br south america information technology en pt es cc by"
     },
     {
       "id": "2efd26a26300478aaf15e71a964bba34",
@@ -654095,46 +654395,6 @@
       "author_guidelines_url": "https://vestnikskfu.elpub.ru/jour/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "north caucasus federal university ru europe economics as a science ru cc by"
-    },
-    {
-      "id": "d7102213e13a43a09e00b895ffbf0332",
-      "title": "Mechanics of Advanced Composite Structures",
-      "publisher_name": "Semnan University",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Mechanics of engineering. Applied mechanics"
-      ],
-      "subject_display": "Mechanics of engineering. Applied mechanics",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-12-13T11:07:44Z",
-      "created_year": 2024,
-      "created_month": "2024-12",
-      "last_updated": "2026-09-17T10:45:37Z",
-      "website": "https://macs.semnan.ac.ir/",
-      "author_guidelines_url": "https://macs.semnan.ac.ir/journal/authors.note",
-      "article_records_exposed": null,
-      "search_text": "mechanics of advanced composite structures semnan university ir asia mechanics of engineering applied mechanics en cc by"
     },
     {
       "id": "f17daf0150244f82800cda6ead86bc6f",
@@ -732263,46 +732523,6 @@
       "author_guidelines_url": "https://e-journal.bustanul-ulum.id/index.php/malacca/AuthorGuidelines",
       "article_records_exposed": null,
       "search_text": "malacca yayasan pendidikan islam bustanul ulum mojokerto jawa timur indonesia id asia business en cc by sa"
-    },
-    {
-      "id": "843010cc10374a6e8d087dfc247c23a1",
-      "title": "International Journal of Management, Finance and Accounting",
-      "publisher_name": "MMU Press",
-      "country": "MY",
-      "continent": "Asia",
-      "subjects": [
-        "Social Sciences"
-      ],
-      "subject_display": "Social Sciences",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-11-25T09:58:17Z",
-      "created_year": 2025,
-      "created_month": "2025-11",
-      "last_updated": "2026-09-17T10:43:59Z",
-      "website": "https://journals.mmupress.com/index.php/ijomfa",
-      "author_guidelines_url": "https://journals.mmupress.com/index.php/ijomfa/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "international journal of management finance and accounting mmu press my asia social sciences en cc by nc nd"
     },
     {
       "id": "ca27f9d3717843a9b85aa590f0f3d9cf",
@@ -889692,46 +889912,6 @@
       "search_text": "shahid sattari aeronautical university ir asia employee participation in management employee ownership industrial democracy works councils fa cc by nc"
     },
     {
-      "id": "82c9ac0c4e234d9c98270ad84fa75d7e",
-      "title": "Journal of Heat and Mass Transfer Research",
-      "publisher_name": "Semnan University",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Technology"
-      ],
-      "subject_display": "Technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-03-16T23:06:15Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-09-17T10:40:35Z",
-      "website": "https://jhmtr.semnan.ac.ir/",
-      "author_guidelines_url": "https://jhmtr.semnan.ac.ir/journal/authors.note",
-      "article_records_exposed": null,
-      "search_text": "journal of heat and mass transfer research semnan university ir asia technology en cc by nc"
-    },
-    {
       "id": "8ae24b639f154b0b9a47c094e842e8ff",
       "title": "Iranica Journal of Energy and Environment",
       "publisher_name": "Babol Noshirvani University of Technology",
@@ -906919,50 +907099,6 @@
       "author_guidelines_url": "https://pd.ihu.ac.ir/journal/authors.note?lang=en",
       "article_records_exposed": null,
       "search_text": "imam hussein university ir asia crisis management emergency management inflation fa cc by"
-    },
-    {
-      "id": "d7b7097e62564389a2c984827fe79e31",
-      "title": "Journal of Awareness-Based Systems Change",
-      "publisher_name": "Presencing Institute",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Social sciences (General)"
-      ],
-      "subject_display": "Social sciences (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review",
-        "Open peer review",
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review, Open peer review, Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PKP PN"
-      ],
-      "created_date": "2024-06-11T16:12:00Z",
-      "created_year": 2024,
-      "created_month": "2024-06",
-      "last_updated": "2026-09-17T10:40:10Z",
-      "website": "https://jabsc.org/index.php/jabsc/index",
-      "author_guidelines_url": "https://jabsc.org/index.php/jabsc/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "journal of awareness based systems change presencing institute us north america social sciences general en cc by"
     },
     {
       "id": "9f8a81f9925b4ddcae7c991ff8442547",
@@ -949599,48 +949735,6 @@
       "author_guidelines_url": "https://pipd.ncipd.org/index.php/pipd/about/submissions",
       "article_records_exposed": null,
       "search_text": "problems of infectious and parasitic diseases national center of infectious and parasitic diseases bg europe infectious and parasitic diseases en cc by"
-    },
-    {
-      "id": "c6ca6e8395944e6c97b684cb8aca1c9d",
-      "title": "تحقیقات کتابداری و اطلاع‌رسانی دانشگاهی",
-      "publisher_name": "University of Tehran",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Information theory",
-        "Bibliography. Library science. Information resources"
-      ],
-      "subject_display": "Information theory · Bibliography. Library science. Information resources",
-      "languages": [
-        "FA"
-      ],
-      "language_display": "FA",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "4000000 IRR",
-      "apc_max_eur": null,
-      "apc_max_usd": 4.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review",
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review, Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2023-01-30T07:54:40Z",
-      "created_year": 2023,
-      "created_month": "2023-01",
-      "last_updated": "2026-09-17T10:39:18Z",
-      "website": "https://jlib.ut.ac.ir/?lang=en",
-      "author_guidelines_url": "https://jlib.ut.ac.ir/journal/authors.note?lang=en",
-      "article_records_exposed": null,
-      "search_text": "university of tehran ir asia information theory bibliography library science information resources fa cc by nc"
     },
     {
       "id": "5c15f3a3be254dd2a2dafeedf86b3786",
