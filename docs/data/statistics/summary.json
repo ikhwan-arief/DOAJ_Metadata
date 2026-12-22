@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T13:48:30.673198+00:00",
+  "generated_at": "2026-12-22T04:45:07.678587+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23479,
-  "article_total": 14198455,
+  "article_total": 14201748,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14198455,
+      "value": 14201748,
       "detail": "Global DOAJ article total"
     },
     {
@@ -977,7 +977,7 @@
         },
         {
           "name": "ES",
-          "value": 4086
+          "value": 4087
         },
         {
           "name": "PT",
@@ -985,7 +985,7 @@
         },
         {
           "name": "FR",
-          "value": 1942
+          "value": 1943
         },
         {
           "name": "ID",
@@ -1159,7 +1159,7 @@
       "items": [
         {
           "name": "CLOCKSS",
-          "value": 4752
+          "value": 4753
         },
         {
           "name": "Portico",
@@ -1171,7 +1171,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1984
+          "value": 1985
         },
         {
           "name": "PMC",
@@ -1201,7 +1201,7 @@
         },
         {
           "name": "Wolters Kluwer Medknow Publications",
-          "value": 259
+          "value": 260
         },
         {
           "name": "Taylor & Francis Group",
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-21T13:48:29.328307+00:00",
+    "fetched_at": "2026-12-22T04:45:06.599721+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
