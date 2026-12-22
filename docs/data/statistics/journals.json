@@ -1,8 +1,427 @@
 {
-  "generated_at": "2026-12-22T04:45:07.678587+00:00",
+  "generated_at": "2026-12-22T13:09:53.805226+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23479,
+  "item_count": 23482,
   "items": [
+    {
+      "id": "118315175c8d473fb5cfb71e26445211",
+      "title": "Journal of International Advanced Otology",
+      "publisher_name": "Caleo",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Otorhinolaryngology"
+      ],
+      "subject_display": "Otorhinolaryngology",
+      "languages": [
+        "TR"
+      ],
+      "language_display": "TR",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1600 EUR",
+      "apc_max_eur": 1600.0,
+      "apc_max_usd": 1713.12,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC"
+      ],
+      "created_date": "2026-12-22T11:34:59Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-22T11:34:59Z",
+      "website": "https://advancedotology.org/index.php/pub",
+      "author_guidelines_url": "https://www.advancedotology.org/index.php/pub/instructions",
+      "article_records_exposed": null,
+      "search_text": "journal of international advanced otology caleo tr asia otorhinolaryngology tr cc by"
+    },
+    {
+      "id": "bb6e44a2f57e41f39fc28e80e1f42eaf",
+      "title": "Sexual Offending",
+      "publisher_name": "PsychOpen GOLD/ Leibniz Institute for Psychology",
+      "country": "DE",
+      "continent": "Europe",
+      "subjects": [
+        "Psychology"
+      ],
+      "subject_display": "Psychology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "1950 EUR",
+      "apc_max_eur": 1950.0,
+      "apc_max_usd": 2087.86,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS"
+      ],
+      "created_date": "2021-11-02T16:31:01Z",
+      "created_year": 2021,
+      "created_month": "2021-11",
+      "last_updated": "2026-12-22T10:30:20Z",
+      "website": "https://sotrap.psychopen.eu/",
+      "author_guidelines_url": "https://sotrap.psychopen.eu/index.php/sotrap/author-guidelines",
+      "article_records_exposed": null,
+      "search_text": "sexual offending psychopen gold leibniz institute for psychology de europe psychology en cc by"
+    },
+    {
+      "id": "81373c945ba04a01a75e9070fea06ee3",
+      "title": "Information Technologies and Systems",
+      "publisher_name": "The Publishing House “Akademperiodika” of the NASciences of Ukraine",
+      "country": "UA",
+      "continent": "Europe",
+      "subjects": [
+        "Electronic computers. Computer science"
+      ],
+      "subject_display": "Electronic computers. Computer science",
+      "languages": [
+        "UK",
+        "EN"
+      ],
+      "language_display": "UK, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-12-08T08:54:45Z",
+      "created_year": 2025,
+      "created_month": "2025-12",
+      "last_updated": "2026-12-22T10:04:14Z",
+      "website": "https://nasu-periodicals.org.ua/index.php/its",
+      "author_guidelines_url": "https://nasu-periodicals.org.ua/index.php/its/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "information technologies and systems the publishing house akademperiodika of the nasciences of ukraine ua europe electronic computers computer science uk en cc by nc nd"
+    },
+    {
+      "id": "af9cadfeed634aae84b2067bf701e4c4",
+      "title": "Journal of Transnational American Studies",
+      "publisher_name": "eScholarship Publishing, University of California",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Language and Literature",
+        "History America"
+      ],
+      "subject_display": "Language and Literature · History America",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI",
+        "ARK"
+      ],
+      "preservation_services": [
+        "Merritt Preservation Repository"
+      ],
+      "created_date": "2009-07-08T14:48:04Z",
+      "created_year": 2009,
+      "created_month": "2009-07",
+      "last_updated": "2026-12-22T09:16:59Z",
+      "website": "https://escholarship.org/uc/jtas",
+      "author_guidelines_url": "https://escholarship.org/uc/jtas/submissionguidelines",
+      "article_records_exposed": null,
+      "search_text": "journal of transnational american studies escholarship publishing university of california us north america language and literature history america en cc by nc nd"
+    },
+    {
+      "id": "ae241e55c20c4d4bb4e3615df6041b63",
+      "title": "Edutech Research",
+      "publisher_name": "NEU PRESS",
+      "country": "TR",
+      "continent": "Asia",
+      "subjects": [
+        "Education (General)"
+      ],
+      "subject_display": "Education (General)",
+      "languages": [
+        "EN",
+        "TR"
+      ],
+      "language_display": "EN, TR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Internet Archive"
+      ],
+      "created_date": "2026-12-22T08:54:30Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-22T08:54:30Z",
+      "website": "https://edutechres.com/en-us/",
+      "author_guidelines_url": "https://edutechres.com/en-us/author-guidelines/",
+      "article_records_exposed": null,
+      "search_text": "edutech research neu press tr asia education general en tr cc by nc"
+    },
+    {
+      "id": "0550473e123948e3bdf6ba6e253110eb",
+      "title": "The South East Asian Journal of Management",
+      "publisher_name": "Universitas Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Business"
+      ],
+      "subject_display": "Business",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "150 USD / 2500000 IDR",
+      "apc_max_eur": 140.1,
+      "apc_max_usd": 150.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2022-12-12T15:10:24Z",
+      "created_year": 2022,
+      "created_month": "2022-12",
+      "last_updated": "2026-12-22T08:42:49Z",
+      "website": "https://scholarhub.ui.ac.id/seam",
+      "author_guidelines_url": "https://scholarhub.ui.ac.id/seam/styleguide.html",
+      "article_records_exposed": null,
+      "search_text": "the south east asian journal of management universitas indonesia id asia business en cc by sa"
+    },
+    {
+      "id": "627b4410cbba40bf9127577ed7c769d4",
+      "title": "Al-Bāhir",
+      "publisher_name": "University of AlKafeel",
+      "country": "IQ",
+      "continent": "Asia",
+      "subjects": [
+        "Chemical technology",
+        "Science"
+      ],
+      "subject_display": "Chemical technology · Science",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS"
+      ],
+      "created_date": "2024-04-07T17:24:13Z",
+      "created_year": 2024,
+      "created_month": "2024-04",
+      "last_updated": "2026-12-22T07:41:10Z",
+      "website": "https://bjeps.alkafeel.edu.iq/journal/",
+      "author_guidelines_url": "https://bjeps.alkafeel.edu.iq/journal/author_guidelines.html",
+      "article_records_exposed": null,
+      "search_text": "al bahir university of alkafeel iq asia chemical technology science en cc by nc"
+    },
+    {
+      "id": "ba77a9fd2c1f42f08ce159e7b27f4648",
+      "title": "Journal of Indonesian Dental Association",
+      "publisher_name": "Persatuan Dokter Gigi Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Dentistry"
+      ],
+      "subject_display": "Dentistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-22T06:43:58Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-22T06:43:58Z",
+      "website": "https://jurnal.pdgi.or.id/index.php/jida/index",
+      "author_guidelines_url": "https://jurnal.pdgi.or.id/index.php/jida/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "journal of indonesian dental association persatuan dokter gigi indonesia id asia dentistry en cc by"
+    },
+    {
+      "id": "42f1480bc1914257bdec22a8b76fdc11",
+      "title": "Jurnal Kajian Komunikasi",
+      "publisher_name": "Universitas Padjadjaran",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Communication. Mass media"
+      ],
+      "subject_display": "Communication. Mass media",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "1500000 IDR",
+      "apc_max_eur": 76.22,
+      "apc_max_usd": 81.61,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-06-23T23:35:17Z",
+      "created_year": 2026,
+      "created_month": "2026-06",
+      "last_updated": "2026-12-22T06:35:58Z",
+      "website": "https://jurnal.unpad.ac.id/jkk/index",
+      "author_guidelines_url": "https://jurnal.unpad.ac.id/jkk/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "jurnal kajian komunikasi universitas padjadjaran id asia communication mass media en cc by nc sa"
+    },
+    {
+      "id": "9ee524c7bc9a4248bdaa6d616d638c53",
+      "title": "Sillogés",
+      "publisher_name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS)",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Museums. Collectors and collecting",
+        "Diplomatics. Archives. Seals"
+      ],
+      "subject_display": "Museums. Collectors and collecting · Diplomatics. Archives. Seals",
+      "languages": [
+        "EN",
+        "FR",
+        "PT",
+        "ES"
+      ],
+      "language_display": "EN, FR, PT, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review",
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review, Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2018-09-29T19:34:12Z",
+      "created_year": 2018,
+      "created_month": "2018-09",
+      "last_updated": "2026-12-22T05:25:50Z",
+      "website": "https://periodicos.ifrs.edu.br/index.php/Silloges/",
+      "author_guidelines_url": "https://periodicos.ifrs.edu.br/index.php/Silloges/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "silloges instituto federal de educacao ciencia e tecnologia do rio grande do sul ifrs br south america museums collectors and collecting diplomatics archives seals en fr pt es cc by"
+    },
     {
       "id": "e8f91fafaf2c45c9a72e0daa9b624853",
       "title": "Journal of Clinical and Biomedical Sciences",
@@ -20494,49 +20913,6 @@
       "author_guidelines_url": "https://cpe.psychopen.eu/index.php/cpe/for-authors-guidelines",
       "article_records_exposed": null,
       "search_text": "clinical psychology in europe psychopen gold leibniz institute for psychology de europe psychology en cc by"
-    },
-    {
-      "id": "bb6e44a2f57e41f39fc28e80e1f42eaf",
-      "title": "Sexual Offending",
-      "publisher_name": "PsychOpen GOLD/ Leibniz Institute for Psychology",
-      "country": "DE",
-      "continent": "Europe",
-      "subjects": [
-        "Psychology"
-      ],
-      "subject_display": "Psychology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS"
-      ],
-      "created_date": "2021-11-02T16:31:01Z",
-      "created_year": 2021,
-      "created_month": "2021-11",
-      "last_updated": "2026-12-08T15:31:10Z",
-      "website": "https://sotrap.psychopen.eu/",
-      "author_guidelines_url": "https://sotrap.psychopen.eu/index.php/sotrap/author-guidelines",
-      "article_records_exposed": null,
-      "search_text": "sexual offending psychopen gold leibniz institute for psychology de europe psychology en cc by"
     },
     {
       "id": "8e1dd76ee7514f259cf543ab14d200d5",
@@ -76613,48 +76989,6 @@
       "author_guidelines_url": "https://revistas.ucr.ac.cr/index.php/restudios/about/submissions",
       "article_records_exposed": null,
       "search_text": "revista estudios universidad de costa rica cr north america social sciences es it fr en cc by nc nd"
-    },
-    {
-      "id": "9ee524c7bc9a4248bdaa6d616d638c53",
-      "title": "Sillogés",
-      "publisher_name": "Associação Nacional de História - Seção Rio Grande do Sul - GT Acervos",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Museums. Collectors and collecting",
-        "Diplomatics. Archives. Seals"
-      ],
-      "subject_display": "Museums. Collectors and collecting · Diplomatics. Archives. Seals",
-      "languages": [
-        "ES",
-        "PT",
-        "FR",
-        "EN"
-      ],
-      "language_display": "ES, PT, FR, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2018-09-29T19:34:12Z",
-      "created_year": 2018,
-      "created_month": "2018-09",
-      "last_updated": "2026-10-19T17:22:16Z",
-      "website": "http://historiasocialecomparada.org/revistas/index.php/silloges",
-      "author_guidelines_url": "http://historiasocialecomparada.org/revistas/index.php/silloges/about/submissions#onlineSubmissions",
-      "article_records_exposed": null,
-      "search_text": "silloges associacao nacional de historia secao rio grande do sul gt acervos br south america museums collectors and collecting diplomatics archives seals es pt fr en cc by"
     },
     {
       "id": "d3d12cfff64a49388132663f90b99914",
@@ -149513,46 +149847,6 @@
       "author_guidelines_url": "https://abmir.yazd.ac.ir/page_35.html?lang=en",
       "article_records_exposed": null,
       "search_text": "yazd university ir asia science technology fa cc by"
-    },
-    {
-      "id": "42f1480bc1914257bdec22a8b76fdc11",
-      "title": "Jurnal Kajian Komunikasi",
-      "publisher_name": "Universitas Padjadjaran",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Communication. Mass media"
-      ],
-      "subject_display": "Communication. Mass media",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": true,
-      "apc_native_display": "1500000 IDR",
-      "apc_max_eur": 76.22,
-      "apc_max_usd": 81.61,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-06-23T23:35:17Z",
-      "created_year": 2026,
-      "created_month": "2026-06",
-      "last_updated": "2026-09-17T10:54:48Z",
-      "website": "https://jurnal.unpad.ac.id/jkk/index",
-      "author_guidelines_url": "https://jurnal.unpad.ac.id/jkk/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "jurnal kajian komunikasi universitas padjadjaran id asia communication mass media en cc by nc sa"
     },
     {
       "id": "1b3b11fa89a94fa19d1113506c9d1f13",
@@ -401591,46 +401885,6 @@
       "search_text": "paleoanthropology paleoanthropology society us north america fossil man human paleontology archaeology en cc by nc"
     },
     {
-      "id": "0550473e123948e3bdf6ba6e253110eb",
-      "title": "The South East Asian Journal of Management",
-      "publisher_name": "Universitas Indonesia",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Business"
-      ],
-      "subject_display": "Business",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2022-12-12T15:10:24Z",
-      "created_year": 2022,
-      "created_month": "2022-12",
-      "last_updated": "2026-09-17T10:50:48Z",
-      "website": "https://scholarhub.ui.ac.id/seam",
-      "author_guidelines_url": "https://scholarhub.ui.ac.id/seam/styleguide.html",
-      "article_records_exposed": null,
-      "search_text": "the south east asian journal of management universitas indonesia id asia business en cc by sa"
-    },
-    {
       "id": "00e57bd7d269470daf5cc6d58c8fb3f7",
       "title": "Zhongguo youliao zuowu xuebao",
       "publisher_name": "Oil Crops Research Institute, Chinese Academy of Agricultural Sciences",
@@ -601128,49 +601382,6 @@
       "search_text": "journal of social health sciences logixs journals private limited pk asia social sciences medicine general en cc by"
     },
     {
-      "id": "627b4410cbba40bf9127577ed7c769d4",
-      "title": "Al-Bāhir",
-      "publisher_name": "University of AlKafeel",
-      "country": "IQ",
-      "continent": "Asia",
-      "subjects": [
-        "Chemical technology",
-        "Science"
-      ],
-      "subject_display": "Chemical technology · Science",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS"
-      ],
-      "created_date": "2024-04-07T17:24:13Z",
-      "created_year": 2024,
-      "created_month": "2024-04",
-      "last_updated": "2026-09-17T10:46:50Z",
-      "website": "https://bjeps.alkafeel.edu.iq/journal/",
-      "author_guidelines_url": "https://bjeps.alkafeel.edu.iq/journal/author_guidelines.html",
-      "article_records_exposed": null,
-      "search_text": "al bahir university of alkafeel iq asia chemical technology science en cc by nc"
-    },
-    {
       "id": "3204508de44f4ef691980be847432dd0",
       "title": "Технічна інженерія",
       "publisher_name": "Zhytomyr Polytechnic State University",
@@ -724474,49 +724685,6 @@
       "search_text": "qualitative studies state library aalborg university dk europe social sciences general en publisher s own license"
     },
     {
-      "id": "af9cadfeed634aae84b2067bf701e4c4",
-      "title": "Journal of Transnational American Studies",
-      "publisher_name": "eScholarship Publishing, University of California",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Social sciences (General)"
-      ],
-      "subject_display": "Social sciences (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI",
-        "ARK"
-      ],
-      "preservation_services": [
-        "Merritt Preservation Repository"
-      ],
-      "created_date": "2009-07-08T14:48:04Z",
-      "created_year": 2009,
-      "created_month": "2009-07",
-      "last_updated": "2026-09-17T10:44:10Z",
-      "website": "https://escholarship.org/uc/jtas",
-      "author_guidelines_url": "https://escholarship.org/uc/jtas/submissionguidelines",
-      "article_records_exposed": null,
-      "search_text": "journal of transnational american studies escholarship publishing university of california us north america social sciences general en cc by nc nd"
-    },
-    {
       "id": "21e7f53224a34df69351f9e26d1d9850",
       "title": "Public Reason",
       "publisher_name": "he Keele-Oxford-St Andrews Kantian Research Centre (University of Keele)",
@@ -729769,47 +729937,6 @@
       "author_guidelines_url": "https://link.springer.com/journal/44417/submission-guidelines",
       "article_records_exposed": null,
       "search_text": "discover endocrinology and metabolism springer nature sg asia diseases of the endocrine glands clinical endocrinology en cc by cc by nc nd"
-    },
-    {
-      "id": "81373c945ba04a01a75e9070fea06ee3",
-      "title": "Information Technologies and Systems",
-      "publisher_name": "The Publishing House “Akademperiodika” of the NASciences of Ukraine",
-      "country": "UA",
-      "continent": "Europe",
-      "subjects": [
-        "Electronic computers. Computer science"
-      ],
-      "subject_display": "Electronic computers. Computer science",
-      "languages": [
-        "UK",
-        "EN"
-      ],
-      "language_display": "UK, EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-12-08T08:54:45Z",
-      "created_year": 2025,
-      "created_month": "2025-12",
-      "last_updated": "2026-09-17T10:44:03Z",
-      "website": "https://nasu-periodicals.org.ua/index.php/its",
-      "author_guidelines_url": "https://nasu-periodicals.org.ua/index.php/its/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "information technologies and systems the publishing house akademperiodika of the nasciences of ukraine ua europe electronic computers computer science uk en cc by nc nd"
     },
     {
       "id": "339310005c8042b1b2a3848606e665a4",
