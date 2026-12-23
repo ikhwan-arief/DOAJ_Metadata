@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T13:09:53.805226+00:00",
+  "generated_at": "2026-12-23T09:22:52.631258+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23482,
-  "article_total": 14206308,
+  "article_total": 14212699,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14206308,
+      "value": 14212699,
       "detail": "Global DOAJ article total"
     },
     {
@@ -1107,11 +1107,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15481
+          "value": 15482
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6387
+          "value": 6386
         },
         {
           "name": "Unspecified peer review",
@@ -1159,7 +1159,7 @@
       "items": [
         {
           "name": "CLOCKSS",
-          "value": 4753
+          "value": 4754
         },
         {
           "name": "Portico",
@@ -1167,11 +1167,11 @@
         },
         {
           "name": "LOCKSS",
-          "value": 2063
+          "value": 2064
         },
         {
           "name": "PKP PN",
-          "value": 1985
+          "value": 1987
         },
         {
           "name": "PMC",
@@ -2386,7 +2386,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-22T13:09:52.609839+00:00",
+    "fetched_at": "2026-12-23T09:22:51.595438+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
