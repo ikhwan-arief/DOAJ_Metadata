@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T09:37:53.814434+00:00",
+  "generated_at": "2026-12-24T18:03:25.460259+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23493,
-  "article_total": 14219008,
+  "journal_total": 23502,
+  "article_total": 14243705,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23493
+      "value": 23502
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14219008,
+      "value": 14243705,
       "detail": "Global DOAJ article total"
     },
     {
@@ -736,6 +736,7 @@
       "Double Blind Peer review",
       "Double anonymous peer review",
       "Editorial review",
+      "For some articles in a special issue, one anonymous peer review and one review from a guest editor of the special issue.",
       "Open peer commentary",
       "Open peer review",
       "Partial double-anonymous peer review",
@@ -870,11 +871,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14643
+          "value": 14648
         },
         {
           "name": "Yes",
-          "value": 8850
+          "value": 8854
         }
       ]
     },
@@ -884,7 +885,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15278
+          "value": 15287
         },
         {
           "name": "No",
@@ -910,11 +911,11 @@
         },
         {
           "name": "US",
-          "value": 1355
+          "value": 1357
         },
         {
           "name": "IR",
-          "value": 1125
+          "value": 1132
         },
         {
           "name": "ES",
@@ -948,7 +949,7 @@
         },
         {
           "name": "Asia",
-          "value": 7014
+          "value": 7021
         },
         {
           "name": "South America",
@@ -956,7 +957,7 @@
         },
         {
           "name": "North America",
-          "value": 2089
+          "value": 2091
         },
         {
           "name": "Africa",
@@ -974,7 +975,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19814
+          "value": 19816
         },
         {
           "name": "ES",
@@ -1006,7 +1007,7 @@
         },
         {
           "name": "FA",
-          "value": 691
+          "value": 698
         },
         {
           "name": "AR",
@@ -1024,7 +1025,7 @@
         },
         {
           "name": "Social Sciences",
-          "value": 997
+          "value": 998
         },
         {
           "name": "Education",
@@ -1048,7 +1049,7 @@
         },
         {
           "name": "Special aspects of education",
-          "value": 567
+          "value": 568
         },
         {
           "name": "Business",
@@ -1066,7 +1067,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12195
+          "value": 12201
         },
         {
           "name": "CC BY-NC-ND",
@@ -1074,7 +1075,7 @@
         },
         {
           "name": "CC BY-NC",
-          "value": 5168
+          "value": 5171
         },
         {
           "name": "CC BY-NC-SA",
@@ -1108,11 +1109,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15493
+          "value": 15501
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6387
+          "value": 6388
         },
         {
           "name": "Unspecified peer review",
@@ -1120,7 +1121,7 @@
         },
         {
           "name": "Editorial review",
-          "value": 483
+          "value": 484
         },
         {
           "name": "Open peer review",
@@ -1134,7 +1135,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20175
+          "value": 20183
         },
         {
           "name": "Handles",
@@ -1806,7 +1807,7 @@
             245,
             158,
             215,
-            151
+            160
           ]
         }
       ]
@@ -1829,11 +1830,11 @@
         },
         {
           "name": "US",
-          "value": 1355
+          "value": 1357
         },
         {
           "name": "IR",
-          "value": 1125
+          "value": 1132
         },
         {
           "name": "ES",
@@ -2387,7 +2388,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-24T09:37:52.290779+00:00",
+    "fetched_at": "2026-12-24T18:03:24.524094+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
