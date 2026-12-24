@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T01:01:55.529122+00:00",
+  "generated_at": "2026-12-24T09:37:53.814434+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23493,
-  "article_total": 14215949,
+  "article_total": 14219008,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14215949,
+      "value": 14219008,
       "detail": "Global DOAJ article total"
     },
     {
@@ -746,6 +746,7 @@
       "Single-Blind",
       "Transparent peer review",
       "Triple Anonymous Peer Review",
+      "Triple anonymous peer review",
       "Triple-Anonymous Peer Review",
       "Triple-anonymous peer review",
       "Unspecified peer review",
@@ -1115,7 +1116,7 @@
         },
         {
           "name": "Unspecified peer review",
-          "value": 1697
+          "value": 1696
         },
         {
           "name": "Editorial review",
@@ -2386,7 +2387,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-24T01:01:54.288412+00:00",
+    "fetched_at": "2026-12-24T09:37:52.290779+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
