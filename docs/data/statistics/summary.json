@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T18:03:25.460259+00:00",
+  "generated_at": "2026-12-25T00:58:33.197468+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23502,
-  "article_total": 14243705,
+  "article_total": 14244857,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14243705,
+      "value": 14244857,
       "detail": "Global DOAJ article total"
     },
     {
@@ -885,11 +885,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15287
+          "value": 15288
         },
         {
           "name": "No",
-          "value": 8215
+          "value": 8214
         }
       ]
     },
@@ -1173,7 +1173,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 1987
+          "value": 1986
         },
         {
           "name": "PMC",
@@ -2388,7 +2388,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-24T18:03:24.524094+00:00",
+    "fetched_at": "2026-12-25T00:58:32.073158+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
