@@ -1,8 +1,49 @@
 {
-  "generated_at": "2026-12-26T00:46:02.052333+00:00",
+  "generated_at": "2026-12-26T09:14:48.021795+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "item_count": 23511,
   "items": [
+    {
+      "id": "0c7801d60c3c414a964164c8227cf89d",
+      "title": "Medicina Clínica y Social",
+      "publisher_name": "Cátedra de Socioantropología, Facultad de Ciencias Médicas, Universidad Nacional de Asunción, Filial Santa Rosa del Aguaray",
+      "country": "PY",
+      "continent": "South America",
+      "subjects": [
+        "Medicine (General)"
+      ],
+      "subject_display": "Medicine (General)",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-06-02T14:19:00Z",
+      "created_year": 2020,
+      "created_month": "2020-06",
+      "last_updated": "2026-12-26T02:49:37Z",
+      "website": "http://medicinaclinicaysocial.org/index.php/MCS",
+      "author_guidelines_url": "http://www.medicinaclinicaysocial.org/index.php/MCS/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "medicina clinica y social catedra de socioantropologia facultad de ciencias medicas universidad nacional de asuncion filial santa rosa del aguaray py south america medicine general en es cc by"
+    },
     {
       "id": "daa7a7e79c3f4d5fb686645dea2a089c",
       "title": "L'Europe Unie",
@@ -402198,47 +402239,6 @@
       "author_guidelines_url": "https://ojs.ministeriopublico.gov.py/index.php/rjmp/information/authors",
       "article_records_exposed": null,
       "search_text": "revista juridica centro de entrenamiento del ministerio publico py south america law in general comparative and uniform law jurisprudence gn en es cc by"
-    },
-    {
-      "id": "0c7801d60c3c414a964164c8227cf89d",
-      "title": "Medicina Clínica y Social",
-      "publisher_name": "Cátedra de Socioantropología, Facultad de Ciencias Médicas, Universidad Nacional de Asunción, Filial Santa Rosa del Aguaray",
-      "country": "PY",
-      "continent": "South America",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "EN",
-        "ES"
-      ],
-      "language_display": "EN, ES",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-06-02T14:19:00Z",
-      "created_year": 2020,
-      "created_month": "2020-06",
-      "last_updated": "2026-09-17T10:50:50Z",
-      "website": "http://medicinaclinicaysocial.org/index.php/MCS",
-      "author_guidelines_url": "http://www.medicinaclinicaysocial.org/index.php/MCS/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "medicina clinica y social catedra de socioantropologia facultad de ciencias medicas universidad nacional de asuncion filial santa rosa del aguaray py south america medicine general en es cc by"
     },
     {
       "id": "f1c786d3b6da4a1589a8918b08017026",
