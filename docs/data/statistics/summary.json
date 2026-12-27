@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T03:16:26.247637+00:00",
+  "generated_at": "2026-12-27T12:19:31.907015+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23525,
-  "article_total": 14251450,
+  "article_total": 14253359,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14251450,
+      "value": 14253359,
       "detail": "Global DOAJ article total"
     },
     {
@@ -2388,7 +2388,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-27T03:16:24.815247+00:00",
+    "fetched_at": "2026-12-27T12:19:30.760824+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
