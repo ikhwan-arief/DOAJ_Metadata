@@ -1,8 +1,420 @@
 {
-  "generated_at": "2026-12-27T12:19:31.907015+00:00",
+  "generated_at": "2026-12-27T19:18:51.752782+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23525,
+  "item_count": 23534,
   "items": [
+    {
+      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
+      "title": "Железобетонные конструкции",
+      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
+      "country": "RU",
+      "continent": "Europe",
+      "subjects": [
+        "Materials of engineering and construction. Mechanics of materials"
+      ],
+      "subject_display": "Materials of engineering and construction. Mechanics of materials",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "language_display": "RU, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-03-06T17:10:51Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-27T16:50:18Z",
+      "website": "https://www.g-b-k.ru/jour/index",
+      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials ru en cc by"
+    },
+    {
+      "id": "54a3d4ae05a3495cba05d9b8114e77b4",
+      "title": "مطالعات روان‌شناسی بالینی",
+      "publisher_name": "Allameh Tabataba'i University Press",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Psychology"
+      ],
+      "subject_display": "Psychology",
+      "languages": [
+        "FA",
+        "EN"
+      ],
+      "language_display": "FA, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "15000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "in-house Archiving. Noormags. Magiran"
+      ],
+      "created_date": "2026-12-27T15:48:51Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:48:51Z",
+      "website": "https://jcps.atu.ac.ir/",
+      "author_guidelines_url": "https://jcps.atu.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "allameh tabataba i university press ir asia psychology fa en cc by nc"
+    },
+    {
+      "id": "eaef7bc2899943cb8ec935d1397604a3",
+      "title": "روانشناسی تجربی و شناختی",
+      "publisher_name": "Tihrān: Intishārāt-i ̒ilmī-i māhir",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Psychology"
+      ],
+      "subject_display": "Psychology",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "3000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "self-archiving"
+      ],
+      "created_date": "2026-12-27T15:48:33Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:48:33Z",
+      "website": "https://quarterlyecp.com/index.php/ecp/index",
+      "author_guidelines_url": "https://quarterlyecp.com/index.php/ecp/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "tihran intisharat i ilmi i mahir ir asia psychology fa cc by nc"
+    },
+    {
+      "id": "a91af4ac78d94be8b9d2159e51affa4e",
+      "title": "مطالعات اوراسیای مرکزی",
+      "publisher_name": "university of tehran",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Political institutions and public administration - Asia (Asian studies only)"
+      ],
+      "subject_display": "Political institutions and public administration - Asia (Asian studies only)",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "6000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-27T15:45:48Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:45:48Z",
+      "website": "https://jcep.ut.ac.ir/?lang=en",
+      "author_guidelines_url": "https://jcep.ut.ac.ir/p_instructions-authors?lang=en",
+      "article_records_exposed": null,
+      "search_text": "university of tehran ir asia political institutions and public administration asia asian studies only fa cc by"
+    },
+    {
+      "id": "0138dac974a2485caa082354c0cd6769",
+      "title": "Translation and Interpreting Research",
+      "publisher_name": "Allameh Tabataba'i University Press",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Translating and interpreting"
+      ],
+      "subject_display": "Translating and interpreting",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "in-house Archiving. Noormags. Magiran"
+      ],
+      "created_date": "2026-12-27T15:38:01Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:38:01Z",
+      "website": "https://tir.atu.ac.ir",
+      "author_guidelines_url": "https://tir.atu.ac.ir/journal/authors.note",
+      "article_records_exposed": null,
+      "search_text": "translation and interpreting research allameh tabataba i university press ir asia translating and interpreting en cc by nc"
+    },
+    {
+      "id": "d18978cd2ad24ebfab80299eae453795",
+      "title": "مطالعات بین‌رشته‌ای در آموزش",
+      "publisher_name": "Farhangian University",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Education (General)"
+      ],
+      "subject_display": "Education (General)",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-27T15:35:55Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:35:55Z",
+      "website": "https://ise.cfu.ac.ir/?lang=en",
+      "author_guidelines_url": "https://ise.cfu.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "farhangian university ir asia education general fa cc by nc"
+    },
+    {
+      "id": "60e26ab2e9df4059a343ba1656159dd4",
+      "title": "پژوهش نامه نقد آراء تفسیری",
+      "publisher_name": "University of Sciences and Education of Holy Quran",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "19999999 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-27T15:27:40Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:27:40Z",
+      "website": "https://naghdeara.quran.ac.ir/?lang=en",
+      "author_guidelines_url": "https://naghdeara.quran.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "university of sciences and education of holy quran ir asia islam fa cc by"
+    },
+    {
+      "id": "27ad8388ff8b402c8f5299c688e1927c",
+      "title": "گنجینه زبان و ادبیات فارسی",
+      "publisher_name": "Maher Publishing Institute",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Literature (General)"
+      ],
+      "subject_display": "Literature (General)",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "3000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "self-archiving"
+      ],
+      "created_date": "2026-12-27T15:20:35Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:20:35Z",
+      "website": "https://jtpll.com/index.php/jtpll/",
+      "author_guidelines_url": "https://jtpll.com/index.php/jtpll/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "maher publishing institute ir asia literature general fa cc by nc"
+    },
+    {
+      "id": "408cc75520934cedbbb3626c18d61aac",
+      "title": "پژوهش‌های مکانیک ماشین‌های کشاورزی",
+      "publisher_name": "Shahrekord University",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Agricultural industries"
+      ],
+      "subject_display": "Agricultural industries",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-27T15:14:05Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:14:05Z",
+      "website": "https://jrmam.sku.ac.ir/?lang=en",
+      "author_guidelines_url": "https://jrmam.sku.ac.ir/journal/authors.note?lang=en",
+      "article_records_exposed": null,
+      "search_text": "shahrekord university ir asia agricultural industries fa cc by"
+    },
+    {
+      "id": "62fedb9eb94640c6829fb0a5c10ea795",
+      "title": "شریعت، فلسفه و اخلاق",
+      "publisher_name": "Maher Scientific Publication",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "FA"
+      ],
+      "language_display": "FA",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "30000000 IRR",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "self-archiving"
+      ],
+      "created_date": "2026-12-27T15:03:26Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-27T15:03:26Z",
+      "website": "https://journalspe.com/index.php/spe",
+      "author_guidelines_url": "https://journalspe.com/index.php/spe/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "maher scientific publication ir asia islam fa cc by nc"
+    },
     {
       "id": "9f02742de99645e4bb486be0470730e4",
       "title": "Journal of Ayurveda and Holistic Medicine",
@@ -42903,47 +43315,6 @@
       "author_guidelines_url": "https://periodicos.ufersa.edu.br/index.php/rejur/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "revista juridica da ufersa universidade federal rural do semi arido br south america law in general comparative and uniform law jurisprudence pt cc by"
-    },
-    {
-      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
-      "title": "Железобетонные конструкции",
-      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
-      "country": "RU",
-      "continent": "Europe",
-      "subjects": [
-        "Materials of engineering and construction. Mechanics of materials"
-      ],
-      "subject_display": "Materials of engineering and construction. Mechanics of materials",
-      "languages": [
-        "EN",
-        "RU"
-      ],
-      "language_display": "EN, RU",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-03-06T17:10:51Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-11-19T18:47:55Z",
-      "website": "https://www.g-b-k.ru/jour/index",
-      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials en ru cc by"
     },
     {
       "id": "19f095ffaca542d389a7ff2d527e827d",
