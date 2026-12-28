@@ -1,8 +1,612 @@
 {
-  "generated_at": "2026-12-28T00:25:55.299786+00:00",
+  "generated_at": "2026-12-28T10:36:51.324602+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23534,
+  "item_count": 23535,
   "items": [
+    {
+      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
+      "title": "Железобетонные конструкции",
+      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
+      "country": "RU",
+      "continent": "Europe",
+      "subjects": [
+        "Materials of engineering and construction. Mechanics of materials"
+      ],
+      "subject_display": "Materials of engineering and construction. Mechanics of materials",
+      "languages": [
+        "EN",
+        "RU"
+      ],
+      "language_display": "EN, RU",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-03-06T17:10:51Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-28T10:20:00Z",
+      "website": "https://www.g-b-k.ru/jour/index",
+      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials en ru cc by"
+    },
+    {
+      "id": "cfbb73255dd249619a8bc327d2456d74",
+      "title": "ArtCultura",
+      "publisher_name": "Editora da Universidade Federal de Uberlândia",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Arts in general",
+        "History (General)"
+      ],
+      "subject_display": "Arts in general · History (General)",
+      "languages": [
+        "EN",
+        "PT",
+        "ES"
+      ],
+      "language_display": "EN, PT, ES",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-07-17T08:19:21Z",
+      "created_year": 2020,
+      "created_month": "2020-07",
+      "last_updated": "2026-12-28T10:19:03Z",
+      "website": "http://www.seer.ufu.br/index.php/artcultura",
+      "author_guidelines_url": "http://www.seer.ufu.br/index.php/artcultura/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "artcultura editora da universidade federal de uberlandia br south america arts in general history general en pt es cc by nc nd"
+    },
+    {
+      "id": "9f6617ccb2384a299ba820c72eee0616",
+      "title": "Environmental Surfaces and Interfaces",
+      "publisher_name": "KeAi Communications Co., Ltd.",
+      "country": "CN",
+      "continent": "Asia",
+      "subjects": [
+        "Environmental technology. Sanitary engineering",
+        "Chemistry"
+      ],
+      "subject_display": "Environmental technology. Sanitary engineering · Chemistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1000 USD",
+      "apc_max_eur": 935.02,
+      "apc_max_usd": 1000.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2026-12-28T10:15:24Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-28T10:15:24Z",
+      "website": "https://www.keaipublishing.com/en/journals/environmental-surfaces-and-interfaces/",
+      "author_guidelines_url": "https://www.keaipublishing.com/en/journals/environmental-surfaces-and-interfaces/guide-for-authors/",
+      "article_records_exposed": null,
+      "search_text": "environmental surfaces and interfaces keai communications co ltd cn asia environmental technology sanitary engineering chemistry en cc by cc by nc nd"
+    },
+    {
+      "id": "7970edaabee54ec38b396e21fc9906d6",
+      "title": "China Welding",
+      "publisher_name": "KeAi Communications Co., Ltd.",
+      "country": "CN",
+      "continent": "Asia",
+      "subjects": [
+        "Materials of engineering and construction. Mechanics of materials"
+      ],
+      "subject_display": "Materials of engineering and construction. Mechanics of materials",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1000 USD",
+      "apc_max_eur": 935.02,
+      "apc_max_usd": 1000.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2026-12-28T09:35:07Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-28T10:05:03Z",
+      "website": "https://www.keaipublishing.com/en/journals/china-welding/",
+      "author_guidelines_url": "https://www.keaipublishing.com/en/journals/china-welding/guide-for-authors/",
+      "article_records_exposed": null,
+      "search_text": "china welding keai communications co ltd cn asia materials of engineering and construction mechanics of materials en cc by cc by nc nd"
+    },
+    {
+      "id": "7e39dd3840504141bae52698deb32b9f",
+      "title": "Space Habitation",
+      "publisher_name": "KeAi Communications Co., Ltd.",
+      "country": "CN",
+      "continent": "Asia",
+      "subjects": [
+        "Motor vehicles. Aeronautics. Astronautics"
+      ],
+      "subject_display": "Motor vehicles. Aeronautics. Astronautics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1000 USD",
+      "apc_max_eur": 935.02,
+      "apc_max_usd": 1000.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2026-12-28T10:03:46Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-28T10:04:37Z",
+      "website": "https://www.keaipublishing.com/en/journals/space-habitation/",
+      "author_guidelines_url": "https://www.keaipublishing.com/en/journals/space-habitation/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "space habitation keai communications co ltd cn asia motor vehicles aeronautics astronautics en cc by cc by nc nd"
+    },
+    {
+      "id": "7af3bdd687574a0c8f06263eae294c1e",
+      "title": "Revista de História",
+      "publisher_name": "Universidade de São Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "History (General)",
+        "Latin America. Spanish America"
+      ],
+      "subject_display": "History (General) · Latin America. Spanish America",
+      "languages": [
+        "FR",
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "FR, ES, EN, PT",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2016-11-23T21:44:05Z",
+      "created_year": 2016,
+      "created_month": "2016-11",
+      "last_updated": "2026-12-28T09:59:11Z",
+      "website": "https://www.revistas.usp.br/revhistoria",
+      "author_guidelines_url": "https://revistas.usp.br/revhistoria/pt_BR/especificacoes-tecnicas",
+      "article_records_exposed": null,
+      "search_text": "revista de historia universidade de sao paulo br south america history general latin america spanish america fr es en pt cc by nc"
+    },
+    {
+      "id": "4cb873eb0510452e8e205233310e0d0f",
+      "title": "Archivum",
+      "publisher_name": "Universidad de Oviedo",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Philology. Linguistics",
+        "French literature - Italian literature - Spanish literature - Portuguese literature"
+      ],
+      "subject_display": "Philology. Linguistics · French literature - Italian literature - Spanish literature - Portuguese literature",
+      "languages": [
+        "ES",
+        "IT",
+        "FR",
+        "EN"
+      ],
+      "language_display": "ES, IT, FR, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2018-12-03T17:04:26Z",
+      "created_year": 2018,
+      "created_month": "2018-12",
+      "last_updated": "2026-12-28T09:42:37Z",
+      "website": "https://www.unioviedo.es/reunido/index.php/RFF/index",
+      "author_guidelines_url": "https://reunido.uniovi.es/index.php/RFF/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "archivum universidad de oviedo es europe philology linguistics french literature italian literature spanish literature portuguese literature es it fr en cc by nc nd"
+    },
+    {
+      "id": "e1302c215cd14bcaa665873ba8396652",
+      "title": "Revista Opinião Filosófica",
+      "publisher_name": "Fundação Fênix",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Philosophy (General)"
+      ],
+      "subject_display": "Philosophy (General)",
+      "languages": [
+        "DE",
+        "FR",
+        "EN",
+        "ES",
+        "PT"
+      ],
+      "language_display": "DE, FR, EN, ES, PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2011-04-13T10:52:54Z",
+      "created_year": 2011,
+      "created_month": "2011-04",
+      "last_updated": "2026-12-28T08:47:28Z",
+      "website": "https://opiniaofilosofica.org/index.php/opiniaofilosofica/index",
+      "author_guidelines_url": "https://opiniaofilosofica.org/index.php/opiniaofilosofica/diretrizes-autores",
+      "article_records_exposed": null,
+      "search_text": "revista opiniao filosofica fundacao fenix br south america philosophy general de fr en es pt cc by"
+    },
+    {
+      "id": "c5a0fdf907e842048b1de78f756b6fa6",
+      "title": "Prometeica",
+      "publisher_name": "Universidade Federal de São Paulo",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Philosophy (General)",
+        "Science",
+        "Social sciences (General)"
+      ],
+      "subject_display": "Philosophy (General) · Science",
+      "languages": [
+        "ES",
+        "PT",
+        "EN"
+      ],
+      "language_display": "ES, PT, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2017-09-16T00:45:10Z",
+      "created_year": 2017,
+      "created_month": "2017-09",
+      "last_updated": "2026-12-28T08:29:32Z",
+      "website": "https://periodicos.unifesp.br/index.php/prometeica/",
+      "author_guidelines_url": "https://periodicos.unifesp.br/index.php/prometeica/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "prometeica universidade federal de sao paulo br south america philosophy general science social sciences general es pt en cc by nc"
+    },
+    {
+      "id": "976740e23e334d16a83a53e57f88ef16",
+      "title": "Caderno de Educação Física e Esporte",
+      "publisher_name": "Universidade Estadual do Oeste do Paraná",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Sports"
+      ],
+      "subject_display": "Sports",
+      "languages": [
+        "ES",
+        "PT"
+      ],
+      "language_display": "ES, PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2018-02-25T15:15:22Z",
+      "created_year": 2018,
+      "created_month": "2018-02",
+      "last_updated": "2026-12-28T08:04:07Z",
+      "website": "http://e-revista.unioeste.br/index.php/cadernoedfisica/index",
+      "author_guidelines_url": "http://e-revista.unioeste.br/index.php/cadernoedfisica/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "caderno de educacao fisica e esporte universidade estadual do oeste do parana br south america sports es pt cc by"
+    },
+    {
+      "id": "cdf3a890cd2a4219ad4d9dae4ed79079",
+      "title": "Laboratorio dell'ISPF",
+      "publisher_name": "Consiglio Nazionale delle Ricerche (CNR)",
+      "country": "IT",
+      "continent": "Europe",
+      "subjects": [
+        "History of scholarship and learning. The humanities",
+        "Philosophy (General)"
+      ],
+      "subject_display": "History of scholarship and learning. The humanities · Philosophy (General)",
+      "languages": [
+        "IT",
+        "FR",
+        "EN"
+      ],
+      "language_display": "IT, FR, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2010-01-18T11:13:57Z",
+      "created_year": 2010,
+      "created_month": "2010-01",
+      "last_updated": "2026-12-28T07:35:52Z",
+      "website": "http://www.ispf-lab.cnr.it/",
+      "author_guidelines_url": "http://www.ispf-lab.cnr.it/ISPF-LAB_Norme_Redazionali.pdf",
+      "article_records_exposed": null,
+      "search_text": "laboratorio dell ispf consiglio nazionale delle ricerche cnr it europe history of scholarship and learning the humanities philosophy general it fr en cc by nc"
+    },
+    {
+      "id": "9e1fb4b6b1c64d9faab174f968b2d6b3",
+      "title": "Acta Scientiarum. Health Sciences",
+      "publisher_name": "Universidade Estadual de Maringá",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Medicine (General)",
+        "Pharmacy and materia medica"
+      ],
+      "subject_display": "Medicine (General) · Pharmacy and materia medica",
+      "languages": [
+        "PT",
+        "EN"
+      ],
+      "language_display": "PT, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "Cariniana Network"
+      ],
+      "created_date": "2008-09-08T11:57:14Z",
+      "created_year": 2008,
+      "created_month": "2008-09",
+      "last_updated": "2026-12-28T04:23:10Z",
+      "website": "https://periodicos.uem.br/ojs/index.php/ActaSciHealthSci/",
+      "author_guidelines_url": "https://periodicos.uem.br/ojs/index.php/ActaSciHealthSci/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "acta scientiarum health sciences universidade estadual de maringa br south america medicine general pharmacy and materia medica pt en cc by"
+    },
+    {
+      "id": "313b121a6d2f4960a179e542985ea8eb",
+      "title": "The Sunan Ampel Review of Political and Social Sciences",
+      "publisher_name": "Universitas Islam Negeri Sunan Ampel",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Political science (General)"
+      ],
+      "subject_display": "Political science (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "500000 IDR",
+      "apc_max_eur": 25.37,
+      "apc_max_usd": 27.13,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-09-14T22:19:36Z",
+      "created_year": 2025,
+      "created_month": "2025-09",
+      "last_updated": "2026-12-28T03:38:30Z",
+      "website": "https://jurnalfisip.uinsa.ac.id/index.php/sarpass/index",
+      "author_guidelines_url": "https://jurnalfisip.uinsa.ac.id/index.php/sarpass/authorgidelines",
+      "article_records_exposed": null,
+      "search_text": "the sunan ampel review of political and social sciences universitas islam negeri sunan ampel id asia political science general en cc by sa"
+    },
+    {
+      "id": "59e05b2d5d544cc8a5fe668521bfa5b4",
+      "title": "Dilemas: Revista de Estudos de Conflito e Controle Social",
+      "publisher_name": "Universidade Federal do Rio de Janeiro",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Social history and conditions. Social problems. Social reform",
+        "Sociology (General)"
+      ],
+      "subject_display": "Social history and conditions. Social problems. Social reform · Sociology (General)",
+      "languages": [
+        "PT",
+        "ES",
+        "EN"
+      ],
+      "language_display": "PT, ES, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2017-08-16T20:19:55Z",
+      "created_year": 2017,
+      "created_month": "2017-08",
+      "last_updated": "2026-12-28T02:36:17Z",
+      "website": "https://revistas.ufrj.br/index.php/dilemas/index",
+      "author_guidelines_url": "https://revistas.ufrj.br/index.php/dilemas/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "dilemas revista de estudos de conflito e controle social universidade federal do rio de janeiro br south america social history and conditions social problems social reform sociology general pt es en cc by"
+    },
     {
       "id": "befab317d3954a14811e5f25b7cb5ccf",
       "title": "REVCOM",
@@ -41,47 +645,6 @@
       "author_guidelines_url": "http://perio.unlp.edu.ar/ojs/index.php/revcom/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "revcom asociacion civil red de carreras de comunicacion social y periodismo ar south america communication mass media journalism the periodical press etc es cc by nc sa"
-    },
-    {
-      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
-      "title": "Железобетонные конструкции",
-      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
-      "country": "RU",
-      "continent": "Europe",
-      "subjects": [
-        "Materials of engineering and construction. Mechanics of materials"
-      ],
-      "subject_display": "Materials of engineering and construction. Mechanics of materials",
-      "languages": [
-        "RU",
-        "EN"
-      ],
-      "language_display": "RU, EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-03-06T17:10:51Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-12-27T16:50:18Z",
-      "website": "https://www.g-b-k.ru/jour/index",
-      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials ru en cc by"
     },
     {
       "id": "54a3d4ae05a3495cba05d9b8114e77b4",
@@ -19160,48 +19723,6 @@
       "search_text": "turk yogun bak m dergisi turkish society of intensive care tr asia medical emergencies critical care intensive care first aid en cc by"
     },
     {
-      "id": "4cb873eb0510452e8e205233310e0d0f",
-      "title": "Archivum",
-      "publisher_name": "Universidad de Oviedo",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Philology. Linguistics",
-        "French literature - Italian literature - Spanish literature - Portuguese literature"
-      ],
-      "subject_display": "Philology. Linguistics · French literature - Italian literature - Spanish literature - Portuguese literature",
-      "languages": [
-        "EN",
-        "FR",
-        "IT",
-        "ES"
-      ],
-      "language_display": "EN, FR, IT, ES",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2018-12-03T17:04:26Z",
-      "created_year": 2018,
-      "created_month": "2018-12",
-      "last_updated": "2026-12-16T08:39:57Z",
-      "website": "https://www.unioviedo.es/reunido/index.php/RFF/index",
-      "author_guidelines_url": "https://reunido.uniovi.es/index.php/RFF/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "archivum universidad de oviedo es europe philology linguistics french literature italian literature spanish literature portuguese literature en fr it es cc by nc nd"
-    },
-    {
       "id": "df9cbfc411da4bc4999503d3fbae1149",
       "title": "Glasnik Etnografskog Instituta SANU",
       "publisher_name": "Institute of Ethnography, SASA, Belgrade",
@@ -29793,48 +30314,6 @@
       "author_guidelines_url": "https://dergipark.org.tr/en/pub/izujed/writing-rules",
       "article_records_exposed": null,
       "search_text": "izu egitim dergisi istanbul sabahattin zaim universitesi tr asia education general en tr cc by nc"
-    },
-    {
-      "id": "019f99c3175e4bfeb187d1c480b36f9d",
-      "title": "Fysioterapeuten",
-      "publisher_name": "Norwegian Physiotherapist Association",
-      "country": "NO",
-      "continent": "Europe",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "NB",
-        "DA",
-        "EN",
-        "NN",
-        "SV"
-      ],
-      "language_display": "NB, DA, EN, NN, SV",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2019-04-09T11:28:17Z",
-      "created_year": 2019,
-      "created_month": "2019-04",
-      "last_updated": "2026-12-03T09:27:17Z",
-      "website": "https://fysioterapeuten.no/fag",
-      "author_guidelines_url": "https://fysioterapeuten.no/Fag-og-vitenskap/Forfatterveiledning",
-      "article_records_exposed": null,
-      "search_text": "fysioterapeuten norwegian physiotherapist association no europe medicine general nb da en nn sv cc by nc"
     },
     {
       "id": "5e4a40b43b8847cf8a0df932307f6d6a",
@@ -76586,46 +77065,6 @@
       "author_guidelines_url": "https://www.bmjour.ru/jour/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "irkutsk state medical university ru europe medicine general en ru cc by"
-    },
-    {
-      "id": "59e05b2d5d544cc8a5fe668521bfa5b4",
-      "title": "Dilemas: Revista de Estudos de Conflito e Controle Social",
-      "publisher_name": "Universidade Federal do Rio de Janeiro",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Social history and conditions. Social problems. Social reform",
-        "Sociology (General)"
-      ],
-      "subject_display": "Social history and conditions. Social problems. Social reform · Sociology (General)",
-      "languages": [
-        "PT",
-        "ES"
-      ],
-      "language_display": "PT, ES",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2017-08-16T20:19:55Z",
-      "created_year": 2017,
-      "created_month": "2017-08",
-      "last_updated": "2026-10-23T20:30:02Z",
-      "website": "https://revistas.ufrj.br/index.php/dilemas/index",
-      "author_guidelines_url": "https://revistas.ufrj.br/index.php/dilemas/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "dilemas revista de estudos de conflito e controle social universidade federal do rio de janeiro br south america social history and conditions social problems social reform sociology general pt es cc by"
     },
     {
       "id": "997850921d544e76bceab124c0a2068d",
@@ -140313,50 +140752,6 @@
       "search_text": "knukim publishing centre ua europe bibliography library science information resources uk en cc by"
     },
     {
-      "id": "c5a0fdf907e842048b1de78f756b6fa6",
-      "title": "Prometeica",
-      "publisher_name": "Universidade Federal de São Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Philosophy (General)",
-        "Science",
-        "Social sciences (General)"
-      ],
-      "subject_display": "Philosophy (General) · Science",
-      "languages": [
-        "EN",
-        "PT",
-        "ES"
-      ],
-      "language_display": "EN, PT, ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2017-09-16T00:45:10Z",
-      "created_year": 2017,
-      "created_month": "2017-09",
-      "last_updated": "2026-09-17T10:54:58Z",
-      "website": "https://periodicos.unifesp.br/index.php/prometeica/",
-      "author_guidelines_url": "https://periodicos.unifesp.br/index.php/prometeica/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "prometeica universidade federal de sao paulo br south america philosophy general science social sciences general en pt es cc by nc"
-    },
-    {
       "id": "b9c400c606ea494e8bd7710cd4b02d21",
       "title": "Transplantation Reports",
       "publisher_name": "Elsevier",
@@ -189433,47 +189828,6 @@
       "search_text": "science technology studies european association for the study of science and technology easst finnish association for science and technology studies fsts fi europe technology general social sciences general en cc by"
     },
     {
-      "id": "cfbb73255dd249619a8bc327d2456d74",
-      "title": "ArtCultura",
-      "publisher_name": "Editora da Universidade Federal de Uberlândia",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Arts in general",
-        "History (General)"
-      ],
-      "subject_display": "Arts in general · History (General)",
-      "languages": [
-        "EN",
-        "PT",
-        "ES"
-      ],
-      "language_display": "EN, PT, ES",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2020-07-17T08:19:21Z",
-      "created_year": 2020,
-      "created_month": "2020-07",
-      "last_updated": "2026-09-17T10:54:16Z",
-      "website": "http://www.seer.ufu.br/index.php/artcultura",
-      "author_guidelines_url": "http://www.seer.ufu.br/index.php/artcultura/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "artcultura editora da universidade federal de uberlandia br south america arts in general history general en pt es cc by nc sa"
-    },
-    {
       "id": "fd92701f2bf842aeb1c6808365c69112",
       "title": "Heterocyclic Communications",
       "publisher_name": "De Gruyter",
@@ -203955,44 +204309,6 @@
       "search_text": "fluids and barriers of the cns bmc gb europe neurology diseases of the nervous system en cc by cc by nc nd"
     },
     {
-      "id": "e1302c215cd14bcaa665873ba8396652",
-      "title": "Revista Opinião Filosófica",
-      "publisher_name": "Sociedade Hegel Brasileira",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Philosophy (General)"
-      ],
-      "subject_display": "Philosophy (General)",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2011-04-13T10:52:54Z",
-      "created_year": 2011,
-      "created_month": "2011-04",
-      "last_updated": "2026-09-17T10:54:02Z",
-      "website": "https://opiniaofilosofica.org/index.php/opiniaofilosofica/index",
-      "author_guidelines_url": "https://opiniaofilosofica.org/index.php/opiniaofilosofica/announcement",
-      "article_records_exposed": null,
-      "search_text": "revista opiniao filosofica sociedade hegel brasileira br south america philosophy general pt cc by"
-    },
-    {
       "id": "03292ee4ff2b482fb7502ab85b89885d",
       "title": "European Transport Research Review",
       "publisher_name": "SpringerOpen",
@@ -206059,47 +206375,6 @@
       "author_guidelines_url": "https://www.nature.com/documents/npj-gta.pdf",
       "article_records_exposed": null,
       "search_text": "npj climate and atmospheric science nature portfolio gb europe environmental sciences meteorology climatology en cc by cc by nc nd"
-    },
-    {
-      "id": "976740e23e334d16a83a53e57f88ef16",
-      "title": "Caderno de Educação Física e Esporte",
-      "publisher_name": "Universidade Estadual do Oeste do Paraná",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Sports"
-      ],
-      "subject_display": "Sports",
-      "languages": [
-        "PT"
-      ],
-      "language_display": "PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [
-        "PKP PN",
-        "Cariniana Network"
-      ],
-      "created_date": "2018-02-25T15:15:22Z",
-      "created_year": 2018,
-      "created_month": "2018-02",
-      "last_updated": "2026-09-17T10:53:59Z",
-      "website": "http://e-revista.unioeste.br/index.php/cadernoedfisica/index",
-      "author_guidelines_url": "http://e-revista.unioeste.br/index.php/cadernoedfisica/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "caderno de educacao fisica e esporte universidade estadual do oeste do parana br south america sports pt cc by"
     },
     {
       "id": "5b66cdaf6a274a48adb7f61e96956a6e",
@@ -262503,52 +262778,6 @@
       "author_guidelines_url": "https://journal.walisongo.ac.id/index.php/Nadwa/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "nadwa uin walisongo id asia education general islam en cc by sa"
-    },
-    {
-      "id": "7af3bdd687574a0c8f06263eae294c1e",
-      "title": "Revista de História",
-      "publisher_name": "Universidade de São Paulo",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "History (General)",
-        "Latin America. Spanish America"
-      ],
-      "subject_display": "History (General) · Latin America. Spanish America",
-      "languages": [
-        "PT",
-        "EN",
-        "ES",
-        "FR"
-      ],
-      "language_display": "PT, EN, ES, FR",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Cariniana Network"
-      ],
-      "created_date": "2016-11-23T21:44:05Z",
-      "created_year": 2016,
-      "created_month": "2016-11",
-      "last_updated": "2026-09-17T10:53:05Z",
-      "website": "https://www.revistas.usp.br/revhistoria",
-      "author_guidelines_url": "https://www.revistas.usp.br/revhistoria/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "revista de historia universidade de sao paulo br south america history general latin america spanish america pt en es fr cc by nc"
     },
     {
       "id": "02ffd1f8ab494ae2a31958c92e424cc5",
@@ -524938,46 +525167,6 @@
       "search_text": "jeksyah faculty of islamic economics and business iain sultan amai gorontalo indonesia id asia economic theory demography commerce id en cc by"
     },
     {
-      "id": "313b121a6d2f4960a179e542985ea8eb",
-      "title": "The Sunan Ampel Review of Political and Social Sciences",
-      "publisher_name": "Universitas Islam Negeri Sunan Ampel",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Political science (General)"
-      ],
-      "subject_display": "Political science (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "500000 IDR",
-      "apc_max_eur": 25.37,
-      "apc_max_usd": 27.13,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-09-14T22:19:36Z",
-      "created_year": 2025,
-      "created_month": "2025-09",
-      "last_updated": "2026-09-17T10:48:37Z",
-      "website": "https://jurnalfisip.uinsa.ac.id/index.php/sarpass/index",
-      "author_guidelines_url": "https://jurnalfisip.uinsa.ac.id/index.php/sarpass/authorgidelines",
-      "article_records_exposed": null,
-      "search_text": "the sunan ampel review of political and social sciences universitas islam negeri sunan ampel id asia political science general en cc by sa"
-    },
-    {
       "id": "3997416e91274ae197cf91d1c274ab77",
       "title": "Khidmat",
       "publisher_name": "Universitas Maritim Raja Ali Haji",
@@ -583495,50 +583684,6 @@
       "author_guidelines_url": "https://brill.com/fileasset/downloads_products/Author_Instructions/NWIG.pdf",
       "article_records_exposed": null,
       "search_text": "nwig brill nl europe ethnology social and cultural anthropology latin america spanish america colonies and colonization emigration and immigration international migration en cc by"
-    },
-    {
-      "id": "9e1fb4b6b1c64d9faab174f968b2d6b3",
-      "title": "Acta Scientiarum. Health Sciences",
-      "publisher_name": "Universidade Estadual de Maringá",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Medicine (General)",
-        "Pharmacy and materia medica"
-      ],
-      "subject_display": "Medicine (General) · Pharmacy and materia medica",
-      "languages": [
-        "EN",
-        "PT"
-      ],
-      "language_display": "EN, PT",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "Cariniana Network"
-      ],
-      "created_date": "2008-09-08T11:57:14Z",
-      "created_year": 2008,
-      "created_month": "2008-09",
-      "last_updated": "2026-09-17T10:47:24Z",
-      "website": "https://periodicos.uem.br/ojs/index.php/ActaSciHealthSci/",
-      "author_guidelines_url": "https://periodicos.uem.br/ojs/index.php/ActaSciHealthSci/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "acta scientiarum health sciences universidade estadual de maringa br south america medicine general pharmacy and materia medica en pt cc by"
     },
     {
       "id": "379893473a704720bc584c33bd4578fa",
@@ -765989,49 +766134,6 @@
       "search_text": "european journal of spatial development politecnico di torino it europe urban groups the city urban sociology en cc by"
     },
     {
-      "id": "cdf3a890cd2a4219ad4d9dae4ed79079",
-      "title": "Laboratorio dell'ISPF",
-      "publisher_name": "Consiglio Nazionale delle Ricerche (CNR)",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "History of scholarship and learning. The humanities",
-        "Philosophy (General)"
-      ],
-      "subject_display": "History of scholarship and learning. The humanities · Philosophy (General)",
-      "languages": [
-        "EN",
-        "FR",
-        "IT"
-      ],
-      "language_display": "EN, FR, IT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2010-01-18T11:13:57Z",
-      "created_year": 2010,
-      "created_month": "2010-01",
-      "last_updated": "2026-09-17T10:43:21Z",
-      "website": "http://www.ispf-lab.cnr.it/",
-      "author_guidelines_url": "http://www.ispf-lab.cnr.it/ISPF-LAB_Norme_Redazionali.pdf",
-      "article_records_exposed": null,
-      "search_text": "laboratorio dell ispf consiglio nazionale delle ricerche cnr it europe history of scholarship and learning the humanities philosophy general en fr it cc by nc"
-    },
-    {
       "id": "b18c001531174c55a2d4e8e5f4451bac",
       "title": "Laboreal",
       "publisher_name": "Universidade do Porto",
@@ -860299,48 +860401,6 @@
       "author_guidelines_url": "http://revistes.iec.cat/index.php/RCP/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "revista catalana de pedagogia institut d estudis catalans es europe education general psychology en ca cc by nc nd"
-    },
-    {
-      "id": "5576ada1c4f344c381897b3126a68b5d",
-      "title": "Phenomena Journal",
-      "publisher_name": "Verduci Editore",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "Pathology",
-        "Neurosciences. Biological psychiatry. Neuropsychiatry"
-      ],
-      "subject_display": "Pathology · Neurosciences. Biological psychiatry. Neuropsychiatry",
-      "languages": [
-        "EN",
-        "IT"
-      ],
-      "language_display": "EN, IT",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "50 EUR",
-      "apc_max_eur": 50.0,
-      "apc_max_usd": 53.47,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-05-13T08:00:03Z",
-      "created_year": 2020,
-      "created_month": "2020-05",
-      "last_updated": "2026-09-17T10:41:17Z",
-      "website": "https://phenomenajournal.com/",
-      "author_guidelines_url": "https://phenomenajournal.com/index.php/phenomena/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "phenomena journal verduci editore it europe pathology neurosciences biological psychiatry neuropsychiatry en it cc by nc"
     },
     {
       "id": "b398e425177b438a93b8555d6926c51e",
