@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T10:36:51.324602+00:00",
+  "generated_at": "2026-12-29T05:12:58.302932+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23535,
-  "article_total": 14256289,
+  "journal_total": 23564,
+  "article_total": 14259391,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23535
+      "value": 23564
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14256289,
+      "value": 14259391,
       "detail": "Global DOAJ article total"
     },
     {
@@ -871,11 +871,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14659
+          "value": 14674
         },
         {
           "name": "Yes",
-          "value": 8876
+          "value": 8890
         }
       ]
     },
@@ -885,11 +885,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15317
+          "value": 15334
         },
         {
           "name": "No",
-          "value": 8218
+          "value": 8230
         }
       ]
     },
@@ -899,7 +899,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2726
+          "value": 2730
         },
         {
           "name": "GB",
@@ -915,7 +915,7 @@
         },
         {
           "name": "IR",
-          "value": 1159
+          "value": 1160
         },
         {
           "name": "ES",
@@ -923,7 +923,7 @@
         },
         {
           "name": "PL",
-          "value": 997
+          "value": 999
         },
         {
           "name": "CH",
@@ -931,7 +931,7 @@
         },
         {
           "name": "TR",
-          "value": 734
+          "value": 735
         },
         {
           "name": "RU",
@@ -945,15 +945,15 @@
       "items": [
         {
           "name": "Europe",
-          "value": 10432
+          "value": 10438
         },
         {
           "name": "Asia",
-          "value": 7055
+          "value": 7073
         },
         {
           "name": "South America",
-          "value": 2818
+          "value": 2817
         },
         {
           "name": "North America",
@@ -961,11 +961,11 @@
         },
         {
           "name": "Africa",
-          "value": 949
+          "value": 954
         },
         {
           "name": "Oceania",
-          "value": 190
+          "value": 191
         }
       ]
     },
@@ -975,11 +975,11 @@
       "items": [
         {
           "name": "EN",
-          "value": 19833
+          "value": 19856
         },
         {
           "name": "ES",
-          "value": 4091
+          "value": 4090
         },
         {
           "name": "PT",
@@ -987,23 +987,23 @@
         },
         {
           "name": "FR",
-          "value": 1946
+          "value": 1955
         },
         {
           "name": "ID",
-          "value": 1784
+          "value": 1786
         },
         {
           "name": "RU",
-          "value": 948
+          "value": 950
         },
         {
           "name": "DE",
-          "value": 914
+          "value": 915
         },
         {
           "name": "IT",
-          "value": 904
+          "value": 905
         },
         {
           "name": "FA",
@@ -1011,7 +1011,7 @@
         },
         {
           "name": "AR",
-          "value": 659
+          "value": 662
         }
       ]
     },
@@ -1021,15 +1021,15 @@
       "items": [
         {
           "name": "Medicine",
-          "value": 1160
+          "value": 1161
         },
         {
           "name": "Social Sciences",
-          "value": 1001
+          "value": 1002
         },
         {
           "name": "Education",
-          "value": 842
+          "value": 844
         },
         {
           "name": "Social sciences (General)",
@@ -1041,11 +1041,11 @@
         },
         {
           "name": "Language and Literature",
-          "value": 636
+          "value": 638
         },
         {
           "name": "Medicine (General)",
-          "value": 622
+          "value": 623
         },
         {
           "name": "Special aspects of education",
@@ -1057,7 +1057,7 @@
         },
         {
           "name": "Biology (General)",
-          "value": 470
+          "value": 471
         }
       ]
     },
@@ -1067,23 +1067,23 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12221
-        },
-        {
-          "name": "CC BY-NC",
-          "value": 5185
+          "value": 12231
         },
         {
           "name": "CC BY-NC-ND",
-          "value": 5178
+          "value": 5189
+        },
+        {
+          "name": "CC BY-NC",
+          "value": 5188
         },
         {
           "name": "CC BY-NC-SA",
-          "value": 2180
+          "value": 2181
         },
         {
           "name": "CC BY-SA",
-          "value": 2056
+          "value": 2060
         },
         {
           "name": "CC BY-ND",
@@ -1091,7 +1091,7 @@
         },
         {
           "name": "Publisher's own license",
-          "value": 154
+          "value": 155
         },
         {
           "name": "CC0",
@@ -1109,19 +1109,19 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15532
+          "value": 15556
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6390
+          "value": 6396
         },
         {
           "name": "Unspecified peer review",
-          "value": 1696
+          "value": 1695
         },
         {
           "name": "Editorial review",
-          "value": 485
+          "value": 484
         },
         {
           "name": "Open peer review",
@@ -1135,11 +1135,11 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20222
+          "value": 20249
         },
         {
           "name": "Handles",
-          "value": 363
+          "value": 367
         },
         {
           "name": "ARK",
@@ -1161,23 +1161,23 @@
       "items": [
         {
           "name": "CLOCKSS",
-          "value": 4757
+          "value": 4758
         },
         {
           "name": "Portico",
-          "value": 4618
+          "value": 4619
         },
         {
           "name": "LOCKSS",
-          "value": 2064
+          "value": 2066
         },
         {
           "name": "PKP PN",
-          "value": 1987
+          "value": 1993
         },
         {
           "name": "PMC",
-          "value": 1526
+          "value": 1527
         }
       ]
     },
@@ -1219,7 +1219,7 @@
         },
         {
           "name": "KeAi Communications Co., Ltd.",
-          "value": 146
+          "value": 147
         },
         {
           "name": "SpringerOpen",
@@ -1715,7 +1715,7 @@
             102,
             188,
             169,
-            165,
+            164,
             176,
             144,
             124,
@@ -1807,7 +1807,7 @@
             245,
             158,
             215,
-            195
+            225
           ]
         }
       ]
@@ -1818,7 +1818,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2726
+          "value": 2730
         },
         {
           "name": "GB",
@@ -1834,7 +1834,7 @@
         },
         {
           "name": "IR",
-          "value": 1159
+          "value": 1160
         },
         {
           "name": "ES",
@@ -1842,7 +1842,7 @@
         },
         {
           "name": "PL",
-          "value": 997
+          "value": 999
         },
         {
           "name": "CH",
@@ -1850,7 +1850,7 @@
         },
         {
           "name": "TR",
-          "value": 734
+          "value": 735
         },
         {
           "name": "RU",
@@ -1858,11 +1858,11 @@
         },
         {
           "name": "CN",
-          "value": 587
+          "value": 594
         },
         {
           "name": "UA",
-          "value": 542
+          "value": 544
         },
         {
           "name": "IT",
@@ -1885,16 +1885,16 @@
           "value": 445
         },
         {
+          "name": "FR",
+          "value": 419
+        },
+        {
           "name": "AR",
           "value": 419
         },
         {
-          "name": "FR",
-          "value": 417
-        },
-        {
           "name": "EG",
-          "value": 401
+          "value": 405
         },
         {
           "name": "RO",
@@ -1922,7 +1922,7 @@
         },
         {
           "name": "IQ",
-          "value": 196
+          "value": 197
         },
         {
           "name": "ZA",
@@ -1942,7 +1942,7 @@
         },
         {
           "name": "AU",
-          "value": 163
+          "value": 164
         },
         {
           "name": "PE",
@@ -1978,7 +1978,7 @@
         },
         {
           "name": "EC",
-          "value": 106
+          "value": 105
         },
         {
           "name": "LT",
@@ -1997,12 +1997,12 @@
           "value": 78
         },
         {
-          "name": "SE",
+          "name": "NG",
           "value": 71
         },
         {
-          "name": "NG",
-          "value": 70
+          "name": "SE",
+          "value": 71
         },
         {
           "name": "AT",
@@ -2054,7 +2054,7 @@
         },
         {
           "name": "BD",
-          "value": 34
+          "value": 36
         },
         {
           "name": "MD",
@@ -2133,20 +2133,20 @@
           "value": 18
         },
         {
+          "name": "AM",
+          "value": 16
+        },
+        {
+          "name": "YE",
+          "value": 16
+        },
+        {
           "name": "BO",
           "value": 16
         },
         {
           "name": "QA",
           "value": 16
-        },
-        {
-          "name": "AM",
-          "value": 15
-        },
-        {
-          "name": "YE",
-          "value": 15
         },
         {
           "name": "CD",
@@ -2388,7 +2388,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-28T10:36:50.344681+00:00",
+    "fetched_at": "2026-12-29T05:12:57.357881+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
