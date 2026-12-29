@@ -1,8 +1,2431 @@
 {
-  "generated_at": "2026-12-29T05:12:58.302932+00:00",
+  "generated_at": "2026-12-29T14:10:51.641451+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
-  "item_count": 23564,
+  "item_count": 23582,
   "items": [
+    {
+      "id": "f7ecdb2fb1544c65a8cef9d4afad4bd9",
+      "title": "[re]Design",
+      "publisher_name": "Editora IFMA",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Architecture",
+        "Arts in general",
+        "Drawing. Design. Illustration"
+      ],
+      "subject_display": "Architecture · Arts in general",
+      "languages": [
+        "ES",
+        "EN",
+        "PT"
+      ],
+      "language_display": "ES, EN, PT",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI",
+        "ARK"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN",
+        "Cariniana Network"
+      ],
+      "created_date": "2023-06-01T11:23:55Z",
+      "created_year": 2023,
+      "created_month": "2023-06",
+      "last_updated": "2026-12-29T14:02:57Z",
+      "website": "https://periodicos.ifma.edu.br/redesign",
+      "author_guidelines_url": "https://periodicos.ifma.edu.br/index.php/redesign/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "re design editora ifma br south america architecture arts in general drawing design illustration es en pt cc by"
+    },
+    {
+      "id": "a76ad089046643d795afcb02888d6745",
+      "title": "Accounting and Management Information Systems",
+      "publisher_name": "Bucharest University of Economic Studies",
+      "country": "RO",
+      "continent": "Europe",
+      "subjects": [
+        "Business",
+        "Accounting. Bookkeeping"
+      ],
+      "subject_display": "Business · Accounting. Bookkeeping",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-03-16T08:41:27Z",
+      "created_year": 2026,
+      "created_month": "2026-03",
+      "last_updated": "2026-12-29T13:54:17Z",
+      "website": "https://jamis.ase.ro/",
+      "author_guidelines_url": "https://jamis.ase.ro/index.php/author-guidelines/",
+      "article_records_exposed": null,
+      "search_text": "accounting and management information systems bucharest university of economic studies ro europe business accounting bookkeeping en cc by"
+    },
+    {
+      "id": "55aea27919544cf7b06709ab9dd3b97a",
+      "title": "International Journal of Equine Science",
+      "publisher_name": "Rasayely",
+      "country": "EG",
+      "continent": "Africa",
+      "subjects": [
+        "Veterinary medicine"
+      ],
+      "subject_display": "Veterinary medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "400 USD",
+      "apc_max_eur": 374.64,
+      "apc_max_usd": 400.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Unspecified peer review"
+      ],
+      "peer_review_display": "Unspecified peer review",
+      "pid_schemes": [],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2023-08-30T13:21:27Z",
+      "created_year": 2023,
+      "created_month": "2023-08",
+      "last_updated": "2026-12-29T13:29:55Z",
+      "website": "https://rasayely-journals.com/index.php/ijes/index",
+      "author_guidelines_url": "https://rasayely-journals.com/index.php/ijes/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "international journal of equine science rasayely eg africa veterinary medicine en cc by"
+    },
+    {
+      "id": "a93feb3b9b754fa6a6972d6f9d63f756",
+      "title": "Therapeutic Advances in Vaccines and Immunotherapy",
+      "publisher_name": "SAGE Publishing",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Therapeutics. Pharmacology",
+        "Immunologic diseases. Allergy"
+      ],
+      "subject_display": "Therapeutics. Pharmacology · Immunologic diseases. Allergy",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY, CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "2250 USD",
+      "apc_max_eur": 2107.33,
+      "apc_max_usd": 2250.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PMC",
+        "Portico"
+      ],
+      "created_date": "2019-08-12T13:24:51Z",
+      "created_year": 2019,
+      "created_month": "2019-08",
+      "last_updated": "2026-12-29T13:22:05Z",
+      "website": "https://journals.sagepub.com/home/tav",
+      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/tav",
+      "article_records_exposed": null,
+      "search_text": "therapeutic advances in vaccines and immunotherapy sage publishing gb europe therapeutics pharmacology immunologic diseases allergy en cc by cc by nc"
+    },
+    {
+      "id": "d67810dd470d4b59b2b5d6306aa842f0",
+      "title": "Therapeutic Advances in Rare Disease",
+      "publisher_name": "SAGE Publishing",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Internal medicine"
+      ],
+      "subject_display": "Internal medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY, CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "2250 USD",
+      "apc_max_eur": 2107.33,
+      "apc_max_usd": 2250.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS"
+      ],
+      "created_date": "2022-05-25T06:32:25Z",
+      "created_year": 2022,
+      "created_month": "2022-05",
+      "last_updated": "2026-12-29T13:21:11Z",
+      "website": "https://journals.sagepub.com/home/trd",
+      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/TRD",
+      "article_records_exposed": null,
+      "search_text": "therapeutic advances in rare disease sage publishing gb europe internal medicine en cc by cc by nc"
+    },
+    {
+      "id": "8d5d8ba473ba433bb26439606058630e",
+      "title": "Organization Theory",
+      "publisher_name": "SAGE Publishing",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Social Sciences"
+      ],
+      "subject_display": "Social Sciences",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY, CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1000 USD",
+      "apc_max_eur": 936.59,
+      "apc_max_usd": 1000.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS"
+      ],
+      "created_date": "2023-12-12T10:55:26Z",
+      "created_year": 2023,
+      "created_month": "2023-12",
+      "last_updated": "2026-12-29T13:20:13Z",
+      "website": "https://journals.sagepub.com/home/ott",
+      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/ott",
+      "article_records_exposed": null,
+      "search_text": "organization theory sage publishing gb europe social sciences en cc by cc by nc"
+    },
+    {
+      "id": "3d35b1e2c56443888ce9db09080021b7",
+      "title": "Medicine Access @ Point of Care",
+      "publisher_name": "SAGE Publishing",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Medicine (General)"
+      ],
+      "subject_display": "Medicine (General)",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY, CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1450 USD",
+      "apc_max_eur": 1358.06,
+      "apc_max_usd": 1450.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS"
+      ],
+      "created_date": "2018-04-17T07:31:46Z",
+      "created_year": 2018,
+      "created_month": "2018-04",
+      "last_updated": "2026-12-29T13:19:04Z",
+      "website": "http://journals.sagepub.com/home/map",
+      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/map",
+      "article_records_exposed": null,
+      "search_text": "medicine access point of care sage publishing gb europe medicine general en cc by cc by nc"
+    },
+    {
+      "id": "3076fa5c0906405ca29a70f08195537d",
+      "title": "Sleep Epidemiology",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Neurosciences. Biological psychiatry. Neuropsychiatry"
+      ],
+      "subject_display": "Neurosciences. Biological psychiatry. Neuropsychiatry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1390 USD",
+      "apc_max_eur": 1301.86,
+      "apc_max_usd": 1390.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2022-06-28T10:32:04Z",
+      "created_year": 2022,
+      "created_month": "2022-06",
+      "last_updated": "2026-12-29T13:17:45Z",
+      "website": "https://www.sciencedirect.com/journal/sleep-epidemiology",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/sleep-epidemiology/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "sleep epidemiology elsevier nl europe neurosciences biological psychiatry neuropsychiatry en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "c0d3e44a74694b569fb40db0e3c8ee05",
+      "title": "SLAS Discovery",
+      "publisher_name": "Elsevier",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Medicine (General)",
+        "Biotechnology"
+      ],
+      "subject_display": "Medicine (General) · Biotechnology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2380 USD",
+      "apc_max_eur": 2229.08,
+      "apc_max_usd": 2380.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2022-03-11T09:47:14Z",
+      "created_year": 2022,
+      "created_month": "2022-03",
+      "last_updated": "2026-12-29T13:16:03Z",
+      "website": "https://www.sciencedirect.com/journal/slas-discovery",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/slas-discovery/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "slas discovery elsevier us north america medicine general biotechnology en cc by cc by nc nd"
+    },
+    {
+      "id": "e2bbcaf0b4884e47a5461f11e95816de",
+      "title": "Advanced Pharmaceutical and Biomedical Letters",
+      "publisher_name": "Medicinal Products Research Group, Faculty of Pharmaceutical Sciences, University of Nigeria, Nsukka",
+      "country": "NG",
+      "continent": "Africa",
+      "subjects": [
+        "Pharmaceutical industry",
+        "Therapeutics. Pharmacology",
+        "Biology (General)"
+      ],
+      "subject_display": "Pharmaceutical industry · Therapeutics. Pharmacology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "20 USD / 10000 NGN",
+      "apc_max_eur": 18.73,
+      "apc_max_usd": 20.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2026-12-29T13:15:55Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T13:15:55Z",
+      "website": "https://advpbl.org.ng/index.php/ojs/index",
+      "author_guidelines_url": "https://advpbl.org.ng/index.php/ojs/instruction-for-authors",
+      "article_records_exposed": null,
+      "search_text": "advanced pharmaceutical and biomedical letters medicinal products research group faculty of pharmaceutical sciences university of nigeria nsukka ng africa pharmaceutical industry therapeutics pharmacology biology general en cc by"
+    },
+    {
+      "id": "7eb2608867494565b65486b1c3c38c65",
+      "title": "Revista Portuguesa de Pneumologia (English Edition)",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Diseases of the respiratory system"
+      ],
+      "subject_display": "Diseases of the respiratory system",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2017-11-16T18:08:25Z",
+      "created_year": 2017,
+      "created_month": "2017-11",
+      "last_updated": "2026-12-29T13:12:51Z",
+      "website": "https://www.journals.elsevier.com/revista-portuguesa-de-pneumologia-english-edition",
+      "author_guidelines_url": "https://www.elsevier.com/journals/revista-portuguesa-de-pneumologia-english-edition/2173-5115/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "revista portuguesa de pneumologia english edition elsevier nl europe diseases of the respiratory system en cc by cc by nc nd"
+    },
+    {
+      "id": "c4c8f79c260c40cb8b493e3a553c0d3c",
+      "title": "Next Sustainability",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Environmental sciences",
+        "Technology"
+      ],
+      "subject_display": "Environmental sciences · Technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1570 USD",
+      "apc_max_eur": 1470.45,
+      "apc_max_usd": 1570.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2024-05-14T10:54:16Z",
+      "created_year": 2024,
+      "created_month": "2024-05",
+      "last_updated": "2026-12-29T13:11:04Z",
+      "website": "https://www.sciencedirect.com/journal/next-sustainability",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-sustainability/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "next sustainability elsevier gb europe environmental sciences technology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "597755c595a34df692fdc8aecad95222",
+      "title": "Next Nanotechnology",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Technology"
+      ],
+      "subject_display": "Technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2000 USD",
+      "apc_max_eur": 1873.18,
+      "apc_max_usd": 2000.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2024-02-07T12:29:35Z",
+      "created_year": 2024,
+      "created_month": "2024-02",
+      "last_updated": "2026-12-29T13:10:08Z",
+      "website": "https://www.sciencedirect.com/journal/next-nanotechnology",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-nanotechnology/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "next nanotechnology elsevier gb europe technology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "71f4d375f24b42e7af3b4a2598f4a681",
+      "title": "Next Materials",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Technology"
+      ],
+      "subject_display": "Technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2000 USD",
+      "apc_max_eur": 1873.18,
+      "apc_max_usd": 2000.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2023-12-27T14:27:04Z",
+      "created_year": 2023,
+      "created_month": "2023-12",
+      "last_updated": "2026-12-29T13:09:05Z",
+      "website": "https://www.sciencedirect.com/journal/next-materials",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-materials/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "next materials elsevier gb europe technology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "84cbde2623ce4415b849a03a8728262e",
+      "title": "Next Energy",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Energy industries. Energy policy. Fuel trade",
+        "Renewable energy sources"
+      ],
+      "subject_display": "Energy industries. Energy policy. Fuel trade · Renewable energy sources",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2500 USD",
+      "apc_max_eur": 2341.47,
+      "apc_max_usd": 2500.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2023-12-27T14:28:22Z",
+      "created_year": 2023,
+      "created_month": "2023-12",
+      "last_updated": "2026-12-29T13:08:11Z",
+      "website": "https://www.sciencedirect.com/journal/next-energy",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-energy/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "next energy elsevier gb europe energy industries energy policy fuel trade renewable energy sources en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "9a43426cd4da4208a747dcea7e147b82",
+      "title": "Nano Trends",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Technology"
+      ],
+      "subject_display": "Technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2000 USD",
+      "apc_max_eur": 1873.18,
+      "apc_max_usd": 2000.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2024-03-25T14:13:25Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-29T13:07:06Z",
+      "website": "https://www.sciencedirect.com/journal/nano-trends",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/nano-trends/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "nano trends elsevier gb europe technology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "d9d2388951ef43edbc48f49f7d7cc690",
+      "title": "Journal of Magnetic Resonance Open",
+      "publisher_name": "Elsevier",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Medical physics. Medical radiology. Nuclear medicine",
+        "Physics"
+      ],
+      "subject_display": "Medical physics. Medical radiology. Nuclear medicine · Physics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2520 USD",
+      "apc_max_eur": 2360.21,
+      "apc_max_usd": 2520.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "PMC",
+        "Portico"
+      ],
+      "created_date": "2021-02-15T12:13:11Z",
+      "created_year": 2021,
+      "created_month": "2021-02",
+      "last_updated": "2026-12-29T13:05:06Z",
+      "website": "https://www.sciencedirect.com/journal/journal-of-magnetic-resonance-open",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-magnetic-resonance-open/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "journal of magnetic resonance open elsevier us north america medical physics medical radiology nuclear medicine physics en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "e2fb0948333a4a02a290add96124ab3c",
+      "title": "Journal of Liver Transplantation",
+      "publisher_name": "Elsevier",
+      "country": "FR",
+      "continent": "Europe",
+      "subjects": [
+        "Diseases of the digestive system. Gastroenterology"
+      ],
+      "subject_display": "Diseases of the digestive system. Gastroenterology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1840 USD",
+      "apc_max_eur": 1723.33,
+      "apc_max_usd": 1840.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2021-09-24T10:34:02Z",
+      "created_year": 2021,
+      "created_month": "2021-09",
+      "last_updated": "2026-12-29T13:03:51Z",
+      "website": "https://www.sciencedirect.com/journal/journal-of-liver-transplantation",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-liver-transplantation/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "journal of liver transplantation elsevier fr europe diseases of the digestive system gastroenterology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "2bf30d8d608e48788d9650510bf1c731",
+      "title": "Boletín de la Asociación Internacional de Derecho Cooperativo",
+      "publisher_name": "Universidad de Deusto",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Law",
+        "Law in general. Comparative and uniform law. Jurisprudence",
+        "Cooperation. Cooperative societies"
+      ],
+      "subject_display": "Law · Law in general. Comparative and uniform law. Jurisprudence",
+      "languages": [
+        "ES",
+        "PT",
+        "EN"
+      ],
+      "language_display": "ES, PT, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2013-09-20T14:49:49Z",
+      "created_year": 2013,
+      "created_month": "2013-09",
+      "last_updated": "2026-12-29T13:02:57Z",
+      "website": "http://baidc.deusto.es",
+      "author_guidelines_url": "https://baidc.revistas.deusto.es/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "boletin de la asociacion internacional de derecho cooperativo universidad de deusto es europe law law in general comparative and uniform law jurisprudence cooperation cooperative societies es pt en cc by nc nd"
+    },
+    {
+      "id": "6c45a5aac73b43e8a6cc98a3038f919e",
+      "title": "Journal of Ginseng Research",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Botany"
+      ],
+      "subject_display": "Botany",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2500 USD",
+      "apc_max_eur": 2341.47,
+      "apc_max_usd": 2500.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2016-11-03T11:08:52Z",
+      "created_year": 2016,
+      "created_month": "2016-11",
+      "last_updated": "2026-12-29T12:58:01Z",
+      "website": "https://www.sciencedirect.com/journal/journal-of-ginseng-research",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-ginseng-research/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "journal of ginseng research elsevier nl europe botany en cc by cc by nc nd"
+    },
+    {
+      "id": "c6e5fc4d35fd436a9449323c6491ad57",
+      "title": "Journal of Ayurveda and Integrative Medicine",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Miscellaneous systems and treatments"
+      ],
+      "subject_display": "Miscellaneous systems and treatments",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2070 USD",
+      "apc_max_eur": 1938.74,
+      "apc_max_usd": 2070.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2010-08-31T13:11:53Z",
+      "created_year": 2010,
+      "created_month": "2010-08",
+      "last_updated": "2026-12-29T12:56:08Z",
+      "website": "https://www.sciencedirect.com/journal/journal-of-ayurveda-and-integrative-medicine",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-ayurveda-and-integrative-medicine/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "journal of ayurveda and integrative medicine elsevier nl europe miscellaneous systems and treatments en cc by cc by nc nd"
+    },
+    {
+      "id": "a0733bf940e34e769cdf4d9e094c48df",
+      "title": "JCA Advances",
+      "publisher_name": "Elsevier",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Anesthesiology"
+      ],
+      "subject_display": "Anesthesiology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1100 USD",
+      "apc_max_eur": 1030.25,
+      "apc_max_usd": 1100.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2025-01-08T13:47:37Z",
+      "created_year": 2025,
+      "created_month": "2025-01",
+      "last_updated": "2026-12-29T12:54:35Z",
+      "website": "https://www.sciencedirect.com/journal/jca-advances",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/jca-advances/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "jca advances elsevier us north america anesthesiology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "40066b32f76a4c91963f179654822e35",
+      "title": "JADA Foundational Science",
+      "publisher_name": "Elsevier",
+      "country": "US",
+      "continent": "North America",
+      "subjects": [
+        "Dentistry"
+      ],
+      "subject_display": "Dentistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "2500 USD",
+      "apc_max_eur": 2341.47,
+      "apc_max_usd": 2500.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2024-10-31T08:19:56Z",
+      "created_year": 2024,
+      "created_month": "2024-10",
+      "last_updated": "2026-12-29T12:52:46Z",
+      "website": "https://www.sciencedirect.com/journal/jada-foundational-science",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/jada-foundational-science/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "jada foundational science elsevier us north america dentistry en cc by cc by nc nd"
+    },
+    {
+      "id": "1795012300254d7996b8d2845d1c0133",
+      "title": "In Silico Research in Biomedicine",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Computer applications to medicine. Medical informatics"
+      ],
+      "subject_display": "Computer applications to medicine. Medical informatics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1050 USD",
+      "apc_max_eur": 983.42,
+      "apc_max_usd": 1050.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2025-10-20T13:04:42Z",
+      "created_year": 2025,
+      "created_month": "2025-10",
+      "last_updated": "2026-12-29T12:50:42Z",
+      "website": "https://www.sciencedirect.com/journal/in-silico-research-in-biomedicine",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/in-silico-research-in-biomedicine/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "in silico research in biomedicine elsevier nl europe computer applications to medicine medical informatics en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "5dfb544345d547bd81ad78826062568a",
+      "title": "Fish and Shellfish Immunology Reports",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Zoology"
+      ],
+      "subject_display": "Zoology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1890 USD",
+      "apc_max_eur": 1770.16,
+      "apc_max_usd": 1890.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "PMC",
+        "Portico"
+      ],
+      "created_date": "2021-06-25T08:11:26Z",
+      "created_year": 2021,
+      "created_month": "2021-06",
+      "last_updated": "2026-12-29T12:47:48Z",
+      "website": "https://www.sciencedirect.com/journal/comparative-immunology-reports",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/comparative-immunology-reports/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "fish and shellfish immunology reports elsevier gb europe zoology en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "7b08f74d241346448678868742092a5a",
+      "title": "Comparative Immunology Reports",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Microbiology",
+        "Veterinary medicine"
+      ],
+      "subject_display": "Microbiology · Veterinary medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1890 USD",
+      "apc_max_eur": 1770.16,
+      "apc_max_usd": 1890.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2024-04-10T12:38:36Z",
+      "created_year": 2024,
+      "created_month": "2024-04",
+      "last_updated": "2026-12-29T12:46:53Z",
+      "website": "https://www.sciencedirect.com/journal/comparative-immunology-reports",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/comparative-immunology-reports/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "comparative immunology reports elsevier gb europe microbiology veterinary medicine en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "a7e1ef9dbff341d9bbc61776342a6bb5",
+      "title": "Chemical Thermodynamics and Thermal Analysis",
+      "publisher_name": "Elsevier",
+      "country": "NL",
+      "continent": "Europe",
+      "subjects": [
+        "Thermodynamics"
+      ],
+      "subject_display": "Thermodynamics",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1720 USD",
+      "apc_max_eur": 1610.93,
+      "apc_max_usd": 1720.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2021-10-22T13:28:33Z",
+      "created_year": 2021,
+      "created_month": "2021-10",
+      "last_updated": "2026-12-29T12:44:08Z",
+      "website": "https://www.sciencedirect.com/journal/chemical-thermodynamics-and-thermal-analysis",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/chemical-thermodynamics-and-thermal-analysis/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "chemical thermodynamics and thermal analysis elsevier nl europe thermodynamics en cc by cc by nc cc by nc nd"
+    },
+    {
+      "id": "76de12c3c01e42399c9d418a691f5831",
+      "title": "Blockchain: Research and Applications",
+      "publisher_name": "Elsevier",
+      "country": "GB",
+      "continent": "Europe",
+      "subjects": [
+        "Information technology"
+      ],
+      "subject_display": "Information technology",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY",
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY, CC BY-NC-ND",
+      "apc_has": true,
+      "apc_native_display": "1600 USD",
+      "apc_max_eur": 1498.54,
+      "apc_max_usd": 1600.0,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "Portico"
+      ],
+      "created_date": "2021-10-25T08:14:13Z",
+      "created_year": 2021,
+      "created_month": "2021-10",
+      "last_updated": "2026-12-29T12:41:38Z",
+      "website": "https://www.sciencedirect.com/journal/blockchain-research-and-applications",
+      "author_guidelines_url": "https://www.sciencedirect.com/journal/blockchain-research-and-applications/publish/guide-for-authors",
+      "article_records_exposed": null,
+      "search_text": "blockchain research and applications elsevier gb europe information technology en cc by cc by nc nd"
+    },
+    {
+      "id": "66ba72e9ff6c436fa214fc59d2c7f223",
+      "title": "Cuadernos Europeos de Deusto",
+      "publisher_name": "University of Deusto",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Law of Europe",
+        "Political science",
+        "International relations"
+      ],
+      "subject_display": "Law of Europe · Political science",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2019-11-16T16:57:06Z",
+      "created_year": 2019,
+      "created_month": "2019-11",
+      "last_updated": "2026-12-29T12:38:16Z",
+      "website": "http://ced.revistas.deusto.es/",
+      "author_guidelines_url": "http://ced.revistas.deusto.es/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "cuadernos europeos de deusto university of deusto es europe law of europe political science international relations en es cc by nc nd"
+    },
+    {
+      "id": "b5bbced550cb4a80acb39391095186f5",
+      "title": "Elicit Journal of Economics and Management Studies",
+      "publisher_name": "Elicit Publishing Limited",
+      "country": "NG",
+      "continent": "Africa",
+      "subjects": [
+        "Economics as a science",
+        "Business"
+      ],
+      "subject_display": "Economics as a science · Business",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:31:55Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:31:55Z",
+      "website": "https://journal.elicitpublisher.com/index.php/ejems",
+      "author_guidelines_url": "https://journal.elicitpublisher.com/index.php/ejems/instructions-for-authors",
+      "article_records_exposed": null,
+      "search_text": "elicit journal of economics and management studies elicit publishing limited ng africa economics as a science business en cc by"
+    },
+    {
+      "id": "97bb8b87a01a4232b38526477b0b7382",
+      "title": "Revista Letral",
+      "publisher_name": "Universidad de Granada",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Literature (General)",
+        "French literature - Italian literature - Spanish literature - Portuguese literature"
+      ],
+      "subject_display": "Literature (General) · French literature - Italian literature - Spanish literature - Portuguese literature",
+      "languages": [
+        "ES"
+      ],
+      "language_display": "ES",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2020-03-17T18:25:24Z",
+      "created_year": 2020,
+      "created_month": "2020-03",
+      "last_updated": "2026-12-29T12:20:27Z",
+      "website": "http://revistaseug.ugr.es/index.php/letral",
+      "author_guidelines_url": "https://revistaseug.ugr.es/index.php/letral/pages/view/Guidelines",
+      "article_records_exposed": null,
+      "search_text": "revista letral universidad de granada es europe literature general french literature italian literature spanish literature portuguese literature es cc by nc"
+    },
+    {
+      "id": "b9f081da383946deaf965fcd9325e7ef",
+      "title": "Al-Qarawiyyin",
+      "publisher_name": "Yayasan Albahriah Jamiah Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-29T12:15:49Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:15:49Z",
+      "website": "https://ejournal.albahriah-institut.org/index.php/al-qarawiyyin/",
+      "author_guidelines_url": "https://ejournal.albahriah-institut.org/index.php/al-qarawiyyin/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "al qarawiyyin yayasan albahriah jamiah indonesia id asia islam en cc by nc sa"
+    },
+    {
+      "id": "d9349d329afa42d5a9c4e46b83002a95",
+      "title": "Contemporary Quran",
+      "publisher_name": "Prodi Magister Ilmu Al-qur'an Dan Tafsir, Universitas Islam Negeri Sunan Kalijaga Yogyakarta",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Islam"
+      ],
+      "subject_display": "Islam",
+      "languages": [
+        "AR",
+        "EN",
+        "ID"
+      ],
+      "language_display": "AR, EN, ID",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:15:36Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:15:36Z",
+      "website": "https://ejournal.uin-suka.ac.id/ushuluddin/AJQH/index",
+      "author_guidelines_url": "https://ejournal.uin-suka.ac.id/ushuluddin/AJQH/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "contemporary quran prodi magister ilmu al qur an dan tafsir universitas islam negeri sunan kalijaga yogyakarta id asia islam ar en id cc by nc sa"
+    },
+    {
+      "id": "7592afc2a93145a684aeac86e0c5cb84",
+      "title": "Dalwa Islamic Economic Studies",
+      "publisher_name": "Program Studi Ekonomi Syariah Universitas Islam Internasional Darullughah Wadda'wah",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Economic theory. Demography",
+        "Islam"
+      ],
+      "subject_display": "Economic theory. Demography · Islam",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "750000 IDR",
+      "apc_max_eur": 38.08,
+      "apc_max_usd": 40.65,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:15:18Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:15:18Z",
+      "website": "https://ejournal.uiidalwa.ac.id/index.php/dies/",
+      "author_guidelines_url": "https://ejournal.uiidalwa.ac.id/index.php/dies/Author_Guidelines",
+      "article_records_exposed": null,
+      "search_text": "dalwa islamic economic studies program studi ekonomi syariah universitas islam internasional darullughah wadda wah id asia economic theory demography islam id en cc by sa"
+    },
+    {
+      "id": "6a17596e4907464896419bee80a221f3",
+      "title": "Fikrotuna",
+      "publisher_name": "Lembaga Penelitian dan Pengabdian Masyarakat (LP2M) IAI Al-Khairat",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education",
+        "Islam"
+      ],
+      "subject_display": "Education · Islam",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1700000 IDR / 100 USD",
+      "apc_max_eur": 93.66,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:14:58Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:14:58Z",
+      "website": "https://jurnalalkhairat.org/ojs/index.php/fikrotuna",
+      "author_guidelines_url": "https://jurnalalkhairat.org/ojs/index.php/fikrotuna/Guidelines",
+      "article_records_exposed": null,
+      "search_text": "fikrotuna lembaga penelitian dan pengabdian masyarakat lp2m iai al khairat id asia education islam en cc by nc"
+    },
+    {
+      "id": "93030d4f041249c28f4188509f0c62c6",
+      "title": "Fikrotuna",
+      "publisher_name": "Lembaga Penelitian dan Pengabdian Masyarakat (LP2M) IAI Al-Khairat",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education",
+        "Islam"
+      ],
+      "subject_display": "Education · Islam",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1700000 IDR / 100 USD",
+      "apc_max_eur": 93.66,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:14:58Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:14:58Z",
+      "website": "https://jurnalalkhairat.org/ojs/index.php/fikrotuna",
+      "author_guidelines_url": "https://jurnalalkhairat.org/ojs/index.php/fikrotuna/Guidelines",
+      "article_records_exposed": null,
+      "search_text": "fikrotuna lembaga penelitian dan pengabdian masyarakat lp2m iai al khairat id asia education islam en cc by nc"
+    },
+    {
+      "id": "c8e25f1a08c74f6fb02105241c8fc3b9",
+      "title": "Jurnal Pelita",
+      "publisher_name": "Pustaka Digital Indonesia",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education",
+        "Science"
+      ],
+      "subject_display": "Education · Science",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "500000 IDR",
+      "apc_max_eur": 25.38,
+      "apc_max_usd": 27.1,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2026-12-29T12:14:26Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:14:26Z",
+      "website": "https://pusdig.my.id/pelita",
+      "author_guidelines_url": "https://pusdig.my.id/pelita/AG",
+      "article_records_exposed": null,
+      "search_text": "jurnal pelita pustaka digital indonesia id asia education science en id cc by"
+    },
+    {
+      "id": "120d76e1bc654e3b811d474563e48873",
+      "title": "Indonesian Journal of Islamic Education Studies",
+      "publisher_name": "Fakultas Tarbiyah dan Keguruan Universitas Islam Tribakti Lirboyo Kediri",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education",
+        "Islam"
+      ],
+      "subject_display": "Education · Islam",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "2500000 IDR",
+      "apc_max_eur": 126.92,
+      "apc_max_usd": 135.52,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:14:07Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:14:07Z",
+      "website": "https://ejournal.uit-lirboyo.ac.id/index.php/ijies",
+      "author_guidelines_url": "https://ejournal.uit-lirboyo.ac.id/index.php/ijies/generalguide",
+      "article_records_exposed": null,
+      "search_text": "indonesian journal of islamic education studies fakultas tarbiyah dan keguruan universitas islam tribakti lirboyo kediri id asia education islam en cc by sa"
+    },
+    {
+      "id": "5d79ad4a4abd478ca679597f2a070255",
+      "title": "Helium",
+      "publisher_name": "Universitas Pakuan",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Chemistry"
+      ],
+      "subject_display": "Chemistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": true,
+      "apc_native_display": "1000000 IDR",
+      "apc_max_eur": 50.77,
+      "apc_max_usd": 54.21,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:13:44Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:13:44Z",
+      "website": "https://helium-fmipa.unpak.ac.id/index.php/he_jsac/index",
+      "author_guidelines_url": "https://helium-fmipa.unpak.ac.id/index.php/he_jsac/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "helium universitas pakuan id asia chemistry en cc by nc sa"
+    },
+    {
+      "id": "387859e918b0474ca4f0fc9a348f4885",
+      "title": "Forum Paedagogik",
+      "publisher_name": "Universitas Islam Negeri Syekh Ali Hasan Ahmad Addary Padangsidimpuan",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Education",
+        "Islam"
+      ],
+      "subject_display": "Education · Islam",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:13:28Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:13:28Z",
+      "website": "https://jurnal.uinsyahada.ac.id/index.php/JP/index",
+      "author_guidelines_url": "https://jurnal.uinsyahada.ac.id/index.php/JP/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "forum paedagogik universitas islam negeri syekh ali hasan ahmad addary padangsidimpuan id asia education islam en id cc by sa"
+    },
+    {
+      "id": "71059b2c2b6f4a4f85e26bd073cd4415",
+      "title": "Lumina",
+      "publisher_name": "Universitas Pelita Harapan",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Neurology. Diseases of the nervous system"
+      ],
+      "subject_display": "Neurology. Diseases of the nervous system",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:11:26Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:11:26Z",
+      "website": "https://ojs.uph.edu/index.php/lumina",
+      "author_guidelines_url": "https://ojs.uph.edu/index.php/lumina/Author_Guidelines",
+      "article_records_exposed": null,
+      "search_text": "lumina universitas pelita harapan id asia neurology diseases of the nervous system en cc by sa"
+    },
+    {
+      "id": "f045545afa894dcb9a16cec389d0c52d",
+      "title": "Gotava",
+      "publisher_name": "Yayasan Sumber Daya Manusia Cerdas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Communities. Classes. Races"
+      ],
+      "subject_display": "Communities. Classes. Races",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "650000 IDR",
+      "apc_max_eur": 33.0,
+      "apc_max_usd": 35.23,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:10:13Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:10:13Z",
+      "website": "https://sdmce.net/gotava/index.php/jpm/index",
+      "author_guidelines_url": "https://sdmce.net/gotava/index.php/jpm/Author-Guidelines",
+      "article_records_exposed": null,
+      "search_text": "gotava yayasan sumber daya manusia cerdas id asia communities classes races id en cc by sa"
+    },
+    {
+      "id": "da908192825d4a6a9f3cc1594cb1299b",
+      "title": "Pangripta Sembada",
+      "publisher_name": "Badan Perencanaan Pembangunan Daerah (BAPPEDA) Kabupaten Sleman",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Economic theory. Demography"
+      ],
+      "subject_display": "Economic theory. Demography",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T12:09:30Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T12:09:30Z",
+      "website": "https://journal.slemankab.go.id",
+      "author_guidelines_url": "https://journal.slemankab.go.id/index.php/jps/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "pangripta sembada badan perencanaan pembangunan daerah bappeda kabupaten sleman id asia economic theory demography en id cc by"
+    },
+    {
+      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
+      "title": "Железобетонные конструкции",
+      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
+      "country": "RU",
+      "continent": "Europe",
+      "subjects": [
+        "Materials of engineering and construction. Mechanics of materials"
+      ],
+      "subject_display": "Materials of engineering and construction. Mechanics of materials",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "language_display": "RU, EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2024-03-06T17:10:51Z",
+      "created_year": 2024,
+      "created_month": "2024-03",
+      "last_updated": "2026-12-29T11:55:07Z",
+      "website": "https://www.g-b-k.ru/jour/index",
+      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials ru en cc by"
+    },
+    {
+      "id": "35014908ed88437493b5dc745fd71391",
+      "title": "Oral & Implantology",
+      "publisher_name": "Edikta S.r.L.",
+      "country": "IT",
+      "continent": "Europe",
+      "subjects": [
+        "Dentistry"
+      ],
+      "subject_display": "Dentistry",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "800 EUR",
+      "apc_max_eur": 800.0,
+      "apc_max_usd": 854.16,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2025-10-03T08:19:07Z",
+      "created_year": 2025,
+      "created_month": "2025-10",
+      "last_updated": "2026-12-29T09:55:59Z",
+      "website": "https://oimplantology.com/index.php/oimplantology/index",
+      "author_guidelines_url": "https://oimplantology.com/index.php/oimplantology/Instuctrions-for-Authors",
+      "article_records_exposed": null,
+      "search_text": "oral implantology edikta s r l it europe dentistry en cc by"
+    },
+    {
+      "id": "e19f594a9436490489d52719719f5149",
+      "title": "RGO. Revista Gestão Organizacional",
+      "publisher_name": "Universidade Comunitária da Região de Chapecó",
+      "country": "BR",
+      "continent": "South America",
+      "subjects": [
+        "Social sciences (General)",
+        "Accounting. Bookkeeping"
+      ],
+      "subject_display": "Social sciences (General) · Accounting. Bookkeeping",
+      "languages": [
+        "PT",
+        "ES",
+        "EN"
+      ],
+      "language_display": "PT, ES, EN",
+      "license_types": [
+        "CC BY-NC-ND"
+      ],
+      "license_display": "CC BY-NC-ND",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2021-02-23T13:00:38Z",
+      "created_year": 2021,
+      "created_month": "2021-02",
+      "last_updated": "2026-12-29T08:59:05Z",
+      "website": "http://bell.unochapeco.edu.br/revistas/index.php/rgo/index",
+      "author_guidelines_url": "http://bell.unochapeco.edu.br/revistas/index.php/rgo/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "rgo revista gestao organizacional universidade comunitaria da regiao de chapeco br south america social sciences general accounting bookkeeping pt es en cc by nc nd"
+    },
+    {
+      "id": "e50bfd6dac33409bb8283caf36c2009b",
+      "title": "Archipélies",
+      "publisher_name": "Presses Universitaires des Antilles",
+      "country": "GP",
+      "continent": "North America",
+      "subjects": [
+        "Language and Literature"
+      ],
+      "subject_display": "Language and Literature",
+      "languages": [
+        "ES",
+        "EN",
+        "FR"
+      ],
+      "language_display": "ES, EN, FR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2026-12-29T08:58:41Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T08:58:41Z",
+      "website": "https://journals.openedition.org/archipelies/",
+      "author_guidelines_url": "https://journals.openedition.org/archipelies/79",
+      "article_records_exposed": null,
+      "search_text": "archipelies presses universitaires des antilles gp north america language and literature es en fr cc by nc"
+    },
+    {
+      "id": "24cbce063e9746e1b47d2a860121ced5",
+      "title": "مجلة الأكاديمية الدولية للعلوم النفسية والتربوية والأرطفونيا",
+      "publisher_name": "Académie Nationale des Cadres Jeunes Algériens (ANCJA)",
+      "country": "DZ",
+      "continent": "Africa",
+      "subjects": [
+        "Psychology"
+      ],
+      "subject_display": "Psychology",
+      "languages": [
+        "FR",
+        "EN",
+        "AR"
+      ],
+      "language_display": "FR, EN, AR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [
+        "Internet Archive"
+      ],
+      "created_date": "2026-12-29T08:55:15Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T08:55:15Z",
+      "website": "https://asjp.cerist.dz/en/PresentationRevue/773",
+      "author_guidelines_url": "https://asjp.cerist.dz/en/PresentationRevue/773",
+      "article_records_exposed": null,
+      "search_text": "academie nationale des cadres jeunes algeriens ancja dz africa psychology fr en ar cc by nc"
+    },
+    {
+      "id": "b374da155253462d9f757174920134b1",
+      "title": "Majalah Kedokteran Bandung",
+      "publisher_name": "Universitas Padjajaran",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN",
+        "ID"
+      ],
+      "language_display": "EN, ID",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": true,
+      "apc_native_display": "1500000 IDR",
+      "apc_max_eur": 76.15,
+      "apc_max_usd": 81.31,
+      "author_retains": false,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "ISJD ( Indonesian Scientific Journal Database)"
+      ],
+      "created_date": "2014-10-21T14:48:38Z",
+      "created_year": 2014,
+      "created_month": "2014-10",
+      "last_updated": "2026-12-29T08:53:46Z",
+      "website": "http://journal.fk.unpad.ac.id/index.php/mkb/",
+      "author_guidelines_url": "http://journal.fk.unpad.ac.id/index.php/mkb/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "majalah kedokteran bandung universitas padjajaran id asia medicine en id cc by nc"
+    },
+    {
+      "id": "34da7461ca7e437789b6e067f4caaa6f",
+      "title": "مجلة أبحاث كمية ونوعية في العلوم الاقتصادية والادارية",
+      "publisher_name": "University of Ghardaia",
+      "country": "DZ",
+      "continent": "Africa",
+      "subjects": [
+        "Economic theory. Demography"
+      ],
+      "subject_display": "Economic theory. Demography",
+      "languages": [
+        "FR",
+        "EN",
+        "AR"
+      ],
+      "language_display": "FR, EN, AR",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [],
+      "preservation_services": [],
+      "created_date": "2026-12-29T08:51:56Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T08:51:56Z",
+      "website": "https://asjp.cerist.dz/en/PresentationRevue/756",
+      "author_guidelines_url": "https://asjp.cerist.dz/en/PresentationRevue/756",
+      "article_records_exposed": null,
+      "search_text": "university of ghardaia dz africa economic theory demography fr en ar cc by nc"
+    },
+    {
+      "id": "eea9c259415c4fbdbc80cf8d224074e9",
+      "title": "Veredes, arquitectura y divulgación",
+      "publisher_name": "Veredes, arquitectura y divulgación (Alberto Alonso Oro)",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Architecture"
+      ],
+      "subject_display": "Architecture",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "PKP PN"
+      ],
+      "created_date": "2019-11-22T02:05:05Z",
+      "created_year": 2019,
+      "created_month": "2019-11",
+      "last_updated": "2026-12-29T08:39:25Z",
+      "website": "https://veredes.es/vad/index.php/vad",
+      "author_guidelines_url": "https://veredes.es/vad/index.php/vad/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "veredes arquitectura y divulgacion veredes arquitectura y divulgacion alberto alonso oro es europe architecture en es cc by nc sa"
+    },
+    {
+      "id": "0be7d7e3307b4598a01dbbb0317348f6",
+      "title": "RED. Revista de Educación a Distancia",
+      "publisher_name": "Universidad de Murcia",
+      "country": "ES",
+      "continent": "Europe",
+      "subjects": [
+        "Education",
+        "Special aspects of education"
+      ],
+      "subject_display": "Education · Special aspects of education",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "language_display": "EN, ES",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": false,
+      "peer_review_types": [
+        "Single anonymous peer review"
+      ],
+      "peer_review_display": "Single anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2017-07-03T16:44:04Z",
+      "created_year": 2017,
+      "created_month": "2017-07",
+      "last_updated": "2026-12-29T08:26:13Z",
+      "website": "https://revistas.um.es/red/",
+      "author_guidelines_url": "https://revistas.um.es/red/information/authors",
+      "article_records_exposed": null,
+      "search_text": "red revista de educacion a distancia universidad de murcia es europe education special aspects of education en es cc by"
+    },
+    {
+      "id": "1ee84dbd619647a082bfffe0bb5eed79",
+      "title": "Advances in Engineering and Intelligence Systems",
+      "publisher_name": "Bilijipub publisher",
+      "country": "IR",
+      "continent": "Asia",
+      "subjects": [
+        "Computer software",
+        "Mining engineering. Metallurgy"
+      ],
+      "subject_display": "Computer software · Mining engineering. Metallurgy",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2025-01-17T09:22:54Z",
+      "created_year": 2025,
+      "created_month": "2025-01",
+      "last_updated": "2026-12-29T06:29:27Z",
+      "website": "https://aeis.bilijipub.com/",
+      "author_guidelines_url": "https://aeis.bilijipub.com/journal/authors.note",
+      "article_records_exposed": null,
+      "search_text": "advances in engineering and intelligence systems bilijipub publisher ir asia computer software mining engineering metallurgy en cc by"
+    },
+    {
+      "id": "86f73e9a418e4f8aac39132e6cd193c9",
+      "title": "Egalita",
+      "publisher_name": "Pusat Studi Gender dan Anak UIN Maulana Malik Ibrahim Malang",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "City population. Including children in cities, immigration"
+      ],
+      "subject_display": "City population. Including children in cities, immigration",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "500000 IDR",
+      "apc_max_eur": 25.38,
+      "apc_max_usd": 27.1,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "LOCKSS"
+      ],
+      "created_date": "2026-12-29T05:46:24Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T05:46:24Z",
+      "website": "https://ejournal.uin-malang.ac.id/index.php/egalita/index",
+      "author_guidelines_url": "https://ejournal.uin-malang.ac.id/index.php/egalita/about/submissions#authorGuidelines",
+      "article_records_exposed": null,
+      "search_text": "egalita pusat studi gender dan anak uin maulana malik ibrahim malang id asia city population including children in cities immigration id en cc by sa"
+    },
+    {
+      "id": "da50eaf0147149e1b02478bb0b52f4ad",
+      "title": "Nagari Law Review",
+      "publisher_name": "Faculty of Law, Universitas Andalas",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Law"
+      ],
+      "subject_display": "Law",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2019-05-24T18:25:06Z",
+      "created_year": 2019,
+      "created_month": "2019-05",
+      "last_updated": "2026-12-29T05:44:07Z",
+      "website": "https://nalrev.fhuk.unand.ac.id/index.php/nalrev/index",
+      "author_guidelines_url": "https://nalrev.fhuk.unand.ac.id/index.php/nalrev/guideline",
+      "article_records_exposed": null,
+      "search_text": "nagari law review faculty of law universitas andalas id asia law id en cc by nc sa"
+    },
+    {
+      "id": "6478be6ef4034b0e8abb3e1ae4b4ecc5",
+      "title": "Academic Journal of Islamic Principles and Philosophy",
+      "publisher_name": "Fakultas Ushuluddin dan Dakwah UIN Raden Mas Said Surakarta",
+      "country": "ID",
+      "continent": "Asia",
+      "subjects": [
+        "Religious ethics"
+      ],
+      "subject_display": "Religious ethics",
+      "languages": [
+        "ID",
+        "EN"
+      ],
+      "language_display": "ID, EN",
+      "license_types": [
+        "CC BY-NC"
+      ],
+      "license_display": "CC BY-NC",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2026-12-29T05:23:50Z",
+      "created_year": 2026,
+      "created_month": "2026-12",
+      "last_updated": "2026-12-29T05:23:50Z",
+      "website": "https://ejournal.uinsaid.ac.id/index.php/ajipp/index",
+      "author_guidelines_url": "https://ejournal.uinsaid.ac.id/index.php/ajipp/authorguidelines",
+      "article_records_exposed": null,
+      "search_text": "academic journal of islamic principles and philosophy fakultas ushuluddin dan dakwah uin raden mas said surakarta id asia religious ethics id en cc by nc"
+    },
     {
       "id": "8aef131fbe5c4b54841f9c3f606fdc12",
       "title": "Jurnal Kajian Informasi & Perpustakaan",
@@ -2123,47 +4546,6 @@
       "author_guidelines_url": "https://www.keaipublishing.com/en/journals/environmental-surfaces-and-interfaces/guide-for-authors/",
       "article_records_exposed": null,
       "search_text": "environmental surfaces and interfaces keai communications co ltd cn asia environmental technology sanitary engineering chemistry en cc by cc by nc nd"
-    },
-    {
-      "id": "4fbe1b69533a49dda39cba675cbfd1fd",
-      "title": "Железобетонные конструкции",
-      "publisher_name": "Moscow State University of Civil Engineering (MGSU)",
-      "country": "RU",
-      "continent": "Europe",
-      "subjects": [
-        "Materials of engineering and construction. Mechanics of materials"
-      ],
-      "subject_display": "Materials of engineering and construction. Mechanics of materials",
-      "languages": [
-        "EN",
-        "RU"
-      ],
-      "language_display": "EN, RU",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2024-03-06T17:10:51Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-12-28T10:20:00Z",
-      "website": "https://www.g-b-k.ru/jour/index",
-      "author_guidelines_url": "https://www.g-b-k.ru/jour/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "moscow state university of civil engineering mgsu ru europe materials of engineering and construction mechanics of materials en ru cc by"
     },
     {
       "id": "cfbb73255dd249619a8bc327d2456d74",
@@ -6877,54 +9259,6 @@
       "search_text": "journal of innovative research in management sciences academicians gate for advancement of scholarly research private limited pk asia business en cc by"
     },
     {
-      "id": "f7ecdb2fb1544c65a8cef9d4afad4bd9",
-      "title": "[re]Design",
-      "publisher_name": "Editora IFMA",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Architecture",
-        "Arts in general",
-        "Drawing. Design. Illustration"
-      ],
-      "subject_display": "Architecture · Arts in general",
-      "languages": [
-        "PT",
-        "EN",
-        "ES"
-      ],
-      "language_display": "PT, EN, ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI",
-        "ARK"
-      ],
-      "preservation_services": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2023-06-01T11:23:55Z",
-      "created_year": 2023,
-      "created_month": "2023-06",
-      "last_updated": "2026-12-23T11:42:10Z",
-      "website": "https://periodicos.ifma.edu.br/redesign",
-      "author_guidelines_url": "https://periodicos.ifma.edu.br/index.php/redesign/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "re design editora ifma br south america architecture arts in general drawing design illustration pt en es cc by nc"
-    },
-    {
       "id": "cd93bd017c104c5b83d9835e3c038dc2",
       "title": "Romanian Journal of Internal Medicine",
       "publisher_name": "Sciendo",
@@ -9847,46 +12181,6 @@
       "author_guidelines_url": "http://jitce.fti.unand.ac.id/index.php/JITCE/information/authors",
       "article_records_exposed": null,
       "search_text": "jitce journal of information technology and computer engineering faculty of information technology universitas andalas id asia technology electronic computers computer science id en cc by nc sa"
-    },
-    {
-      "id": "da50eaf0147149e1b02478bb0b52f4ad",
-      "title": "Nagari Law Review",
-      "publisher_name": "Faculty of Law, Universitas Andalas",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Law"
-      ],
-      "subject_display": "Law",
-      "languages": [
-        "ID"
-      ],
-      "language_display": "ID",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-05-24T18:25:06Z",
-      "created_year": 2019,
-      "created_month": "2019-05",
-      "last_updated": "2026-12-20T23:10:15Z",
-      "website": "http://nalrev.fhuk.unand.ac.id/index.php/nalrev",
-      "author_guidelines_url": "http://nalrev.fhuk.unand.ac.id/index.php/nalrev/guideline",
-      "article_records_exposed": null,
-      "search_text": "nagari law review faculty of law universitas andalas id asia law id cc by nc sa"
     },
     {
       "id": "8c19fdef5ae64af88dc9e1c25ee5943d",
@@ -76885,49 +79179,6 @@
       "search_text": "science research annals physical sciences faculty of science adekunle ajasin university akungba akoko ng africa physics en cc by nc nd"
     },
     {
-      "id": "66ba72e9ff6c436fa214fc59d2c7f223",
-      "title": "Cuadernos Europeos de Deusto",
-      "publisher_name": "Universidad de Deusto",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Law of Europe",
-        "Political science",
-        "International relations"
-      ],
-      "subject_display": "Law of Europe · Political science",
-      "languages": [
-        "EN",
-        "ES"
-      ],
-      "language_display": "EN, ES",
-      "license_types": [
-        "Publisher's own license"
-      ],
-      "license_display": "Publisher's own license",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-11-16T16:57:06Z",
-      "created_year": 2019,
-      "created_month": "2019-11",
-      "last_updated": "2026-10-27T10:28:23Z",
-      "website": "http://ced.revistas.deusto.es/",
-      "author_guidelines_url": "http://ced.revistas.deusto.es/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "cuadernos europeos de deusto universidad de deusto es europe law of europe political science international relations en es publisher s own license"
-    },
-    {
       "id": "8494458ca0944fa7b73125eb8c252714",
       "title": "The Anatolian Journal of Anesthesiology and Intensive Care",
       "publisher_name": "Mehmet Gamlı",
@@ -80938,46 +83189,6 @@
       "author_guidelines_url": "https://jiss.aberdeenunipress.org/submissions/",
       "article_records_exposed": null,
       "search_text": "journal of irish and scottish studies aberdeen university press gb europe english literature en ga gd cc by"
-    },
-    {
-      "id": "35014908ed88437493b5dc745fd71391",
-      "title": "Oral & Implantology",
-      "publisher_name": "Edikta S.r.L.",
-      "country": "IT",
-      "continent": "Europe",
-      "subjects": [
-        "Dentistry"
-      ],
-      "subject_display": "Dentistry",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": true,
-      "apc_native_display": "820 EUR",
-      "apc_max_eur": 820.0,
-      "apc_max_usd": 875.51,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-10-03T08:19:07Z",
-      "created_year": 2025,
-      "created_month": "2025-10",
-      "last_updated": "2026-10-21T11:05:31Z",
-      "website": "https://oimplantology.com/index.php/oimplantology/index",
-      "author_guidelines_url": "https://oimplantology.com/index.php/oimplantology/Instuctrions-for-Authors",
-      "article_records_exposed": null,
-      "search_text": "oral implantology edikta s r l it europe dentistry en cc by nc nd"
     },
     {
       "id": "d94b20973d9446da832d10d50e62fba7",
@@ -86230,44 +88441,6 @@
       "author_guidelines_url": "http://aprendeenlinea.udea.edu.co/revistas/index.php/rccp/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "revista colombiana de ciencias pecuarias universidad de antioquia co south america animal culture en cc by nc sa"
-    },
-    {
-      "id": "eea9c259415c4fbdbc80cf8d224074e9",
-      "title": "Veredes, Arquitectura y Divulgación",
-      "publisher_name": "Veredes",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Architecture"
-      ],
-      "subject_display": "Architecture",
-      "languages": [
-        "ES"
-      ],
-      "language_display": "ES",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2019-11-22T02:05:05Z",
-      "created_year": 2019,
-      "created_month": "2019-11",
-      "last_updated": "2026-10-15T16:20:01Z",
-      "website": "http://veredes.es/vad/index.php/vad",
-      "author_guidelines_url": "http://veredes.es/vad/index.php/vad/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "veredes arquitectura y divulgacion veredes es europe architecture es cc by nc sa"
     },
     {
       "id": "1ca08e53431f4d71b76626e34cd6d0a8",
@@ -108438,48 +110611,6 @@
       "author_guidelines_url": "https://iwnw.journals.ekb.eg/journal/authors.note",
       "article_records_exposed": null,
       "search_text": "iwnw ain shams university faculty of archaeology eg africa archaeology en de fr cc by nc"
-    },
-    {
-      "id": "55aea27919544cf7b06709ab9dd3b97a",
-      "title": "International Journal of Equine Science",
-      "publisher_name": "Rasayely",
-      "country": "EG",
-      "continent": "Africa",
-      "subjects": [
-        "Veterinary medicine"
-      ],
-      "subject_display": "Veterinary medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "400 USD",
-      "apc_max_eur": 374.64,
-      "apc_max_usd": 400.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2023-08-30T13:21:27Z",
-      "created_year": 2023,
-      "created_month": "2023-08",
-      "last_updated": "2026-09-17T10:55:37Z",
-      "website": "https://rasayely-journals.com/index.php/ijes/index",
-      "author_guidelines_url": "https://rasayely-journals.com/index.php/ijes/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "international journal of equine science rasayely eg africa veterinary medicine en cc by"
     },
     {
       "id": "777832093dcd46ea96309ad2b0813a88",
@@ -142397,51 +144528,6 @@
       "search_text": "structural heart elsevier us north america diseases of the circulatory cardiovascular system en cc by cc by nc nd"
     },
     {
-      "id": "c0d3e44a74694b569fb40db0e3c8ee05",
-      "title": "SLAS Discovery",
-      "publisher_name": "Elsevier",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Medicine (General)",
-        "Biotechnology"
-      ],
-      "subject_display": "Medicine (General) · Biotechnology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2022-03-11T09:47:14Z",
-      "created_year": 2022,
-      "created_month": "2022-03",
-      "last_updated": "2026-09-17T10:54:58Z",
-      "website": "https://www.sciencedirect.com/journal/slas-discovery",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/slas-discovery/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "slas discovery elsevier us north america medicine general biotechnology en cc by cc by nc nd"
-    },
-    {
       "id": "464d2ccfe13b40cead093656da8c3f77",
       "title": "Science of Remote Sensing",
       "publisher_name": "Elsevier",
@@ -159228,50 +161314,6 @@
       "search_text": "brain and spine elsevier nl europe neurology diseases of the nervous system en cc by cc by nc nd"
     },
     {
-      "id": "76de12c3c01e42399c9d418a691f5831",
-      "title": "Blockchain: Research and Applications",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Information technology"
-      ],
-      "subject_display": "Information technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2021-10-25T08:14:13Z",
-      "created_year": 2021,
-      "created_month": "2021-10",
-      "last_updated": "2026-09-17T10:54:45Z",
-      "website": "https://www.sciencedirect.com/journal/blockchain-research-and-applications",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/blockchain-research-and-applications/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "blockchain research and applications elsevier gb europe information technology en cc by cc by nc nd"
-    },
-    {
       "id": "3014fc4bef2645bcb5494a313aa9dda2",
       "title": "Advances in Cancer Biology - Metastasis",
       "publisher_name": "Elsevier",
@@ -164905,49 +166947,6 @@
       "author_guidelines_url": "https://www.cambridge.org/core/journals/journal-of-nutritional-science/information/instructions-contributors",
       "article_records_exposed": null,
       "search_text": "journal of nutritional science cambridge university press gb europe nutrition foods and food supply medicine en cc by cc by nc sa cc by nc nd"
-    },
-    {
-      "id": "2bf30d8d608e48788d9650510bf1c731",
-      "title": "Boletín de la Asociación Internacional de Derecho Cooperativo",
-      "publisher_name": "Universidad de Deusto",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Law",
-        "Law in general. Comparative and uniform law. Jurisprudence"
-      ],
-      "subject_display": "Law · Law in general. Comparative and uniform law. Jurisprudence",
-      "languages": [
-        "ES",
-        "PT",
-        "EN"
-      ],
-      "language_display": "ES, PT, EN",
-      "license_types": [
-        "Publisher's own license"
-      ],
-      "license_display": "Publisher's own license",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2013-09-20T14:49:49Z",
-      "created_year": 2013,
-      "created_month": "2013-09",
-      "last_updated": "2026-09-17T10:54:41Z",
-      "website": "http://baidc.deusto.es",
-      "author_guidelines_url": "https://baidc.revistas.deusto.es/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "boletin de la asociacion internacional de derecho cooperativo universidad de deusto es europe law law in general comparative and uniform law jurisprudence es pt en publisher s own license"
     },
     {
       "id": "a25eb593d6f140ea8c574a28204f9943",
@@ -177546,51 +179545,6 @@
       "author_guidelines_url": "https://e-journal.uingusdur.ac.id/Penelitian/AuthorGuidelines",
       "article_records_exposed": null,
       "search_text": "jurnal penelitian universitas islam negeri k h abdurrahman wahid pekalongan id asia religious ethics by religion en id cc by"
-    },
-    {
-      "id": "a93feb3b9b754fa6a6972d6f9d63f756",
-      "title": "Therapeutic Advances in Vaccines and Immunotherapy",
-      "publisher_name": "SAGE Publishing",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Therapeutics. Pharmacology",
-        "Immunologic diseases. Allergy"
-      ],
-      "subject_display": "Therapeutics. Pharmacology · Immunologic diseases. Allergy",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY, CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "PMC",
-        "Portico"
-      ],
-      "created_date": "2019-08-12T13:24:51Z",
-      "created_year": 2019,
-      "created_month": "2019-08",
-      "last_updated": "2026-09-17T10:54:29Z",
-      "website": "https://journals.sagepub.com/home/tav",
-      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/tav",
-      "article_records_exposed": null,
-      "search_text": "therapeutic advances in vaccines and immunotherapy sage publishing gb europe therapeutics pharmacology immunologic diseases allergy en cc by cc by nc"
     },
     {
       "id": "0172a38967194633a60c0b2fdca581f5",
@@ -221219,47 +223173,6 @@
       "search_text": "muzikologija serbian academy of sciences and arts institute of musicology of serbian academy of sciences and arts rs europe musical instruction and study en sr cc by nc nd"
     },
     {
-      "id": "a76ad089046643d795afcb02888d6745",
-      "title": "Accounting and Management Information Systems",
-      "publisher_name": "Bucharest University of Economic Studies",
-      "country": "RO",
-      "continent": "Europe",
-      "subjects": [
-        "Business",
-        "Accounting. Bookkeeping"
-      ],
-      "subject_display": "Business · Accounting. Bookkeeping",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2026-03-16T08:41:27Z",
-      "created_year": 2026,
-      "created_month": "2026-03",
-      "last_updated": "2026-09-17T10:53:48Z",
-      "website": "https://jamis.ase.ro/",
-      "author_guidelines_url": "https://jamis.ase.ro/index.php/author-guidelines/",
-      "article_records_exposed": null,
-      "search_text": "accounting and management information systems bucharest university of economic studies ro europe business accounting bookkeeping en cc by"
-    },
-    {
       "id": "7bae10591d7d416984a38c6a676f3a73",
       "title": "پژوهش در آموزش شیمی",
       "publisher_name": "Farhangian University",
@@ -224543,45 +226456,6 @@
       "author_guidelines_url": "https://ojs.uma.ac.id/index.php/analitika/about/authorGuidelines",
       "article_records_exposed": null,
       "search_text": "analitika universitas medan area id asia neurosciences biological psychiatry neuropsychiatry psychology id cc by nc"
-    },
-    {
-      "id": "0be7d7e3307b4598a01dbbb0317348f6",
-      "title": "RED. Revista de Educación a Distancia",
-      "publisher_name": "Universidad de Murcia",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Education",
-        "Special aspects of education"
-      ],
-      "subject_display": "Education · Special aspects of education",
-      "languages": [
-        "ES"
-      ],
-      "language_display": "ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Unspecified peer review"
-      ],
-      "peer_review_display": "Unspecified peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2017-07-03T16:44:04Z",
-      "created_year": 2017,
-      "created_month": "2017-07",
-      "last_updated": "2026-09-17T10:53:46Z",
-      "website": "https://revistas.um.es/red/",
-      "author_guidelines_url": "http://www.um.es/ead/red/normasRED.htm#_Toc481505686",
-      "article_records_exposed": null,
-      "search_text": "red revista de educacion a distancia universidad de murcia es europe education special aspects of education es cc by nc"
     },
     {
       "id": "7d489e70c2db42dfaa8f78a60250ff49",
@@ -282498,49 +284372,6 @@
       "search_text": "inferensi jurnal penelitian sosial keagamaan institut agama islam negeri iain salatiga id asia religion general social sciences general id en cc by sa"
     },
     {
-      "id": "b374da155253462d9f757174920134b1",
-      "title": "Majalah Kedokteran Bandung",
-      "publisher_name": "Universitas Padjajaran",
-      "country": "ID",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "EN",
-        "ID"
-      ],
-      "language_display": "EN, ID",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": true,
-      "apc_native_display": "1500000 IDR",
-      "apc_max_eur": 76.15,
-      "apc_max_usd": 81.31,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "ISJD ( Indonesian Scientific Journal Database)"
-      ],
-      "created_date": "2014-10-21T14:48:38Z",
-      "created_year": 2014,
-      "created_month": "2014-10",
-      "last_updated": "2026-09-17T10:52:46Z",
-      "website": "http://journal.fk.unpad.ac.id/index.php/mkb/",
-      "author_guidelines_url": "http://journal.fk.unpad.ac.id/index.php/mkb/about/submissions#authorGuidelines",
-      "article_records_exposed": null,
-      "search_text": "majalah kedokteran bandung universitas padjajaran id asia medicine en id cc by nc"
-    },
-    {
       "id": "8c7ddd048fa04b65b9d235c78273896e",
       "title": "Revista Digital de Derecho Administrativo",
       "publisher_name": "Universidad Externado de Colombia",
@@ -306871,51 +308702,6 @@
       "search_text": "natural language processing journal elsevier nl europe computational linguistics natural language processing en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "71f4d375f24b42e7af3b4a2598f4a681",
-      "title": "Next Materials",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Technology"
-      ],
-      "subject_display": "Technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2023-12-27T14:27:04Z",
-      "created_year": 2023,
-      "created_month": "2023-12",
-      "last_updated": "2026-09-17T10:52:21Z",
-      "website": "https://www.sciencedirect.com/journal/next-materials",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-materials/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "next materials elsevier gb europe technology en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "989187e9f74e4ea69b08fcbd3092d86d",
       "title": "Journal of Umm Al-Qura University for Engineering and Architecture",
       "publisher_name": "Springer",
@@ -311506,53 +313292,6 @@
       "search_text": "journal of migration and health elsevier gb europe public aspects of medicine colonies and colonization emigration and immigration international migration en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "d9d2388951ef43edbc48f49f7d7cc690",
-      "title": "Journal of Magnetic Resonance Open",
-      "publisher_name": "Elsevier",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Medical physics. Medical radiology. Nuclear medicine",
-        "Physics"
-      ],
-      "subject_display": "Medical physics. Medical radiology. Nuclear medicine · Physics",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "PMC",
-        "Portico"
-      ],
-      "created_date": "2021-02-15T12:13:11Z",
-      "created_year": 2021,
-      "created_month": "2021-02",
-      "last_updated": "2026-09-17T10:52:17Z",
-      "website": "https://www.sciencedirect.com/journal/journal-of-magnetic-resonance-open",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-magnetic-resonance-open/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "journal of magnetic resonance open elsevier us north america medical physics medical radiology nuclear medicine physics en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "2c67ffef1a3447059b54f02b2a9b4b68",
       "title": "The Egyptian Journal of Bronchology",
       "publisher_name": "SpringerOpen",
@@ -312505,51 +314244,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/intestinal-failure/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "intestinal failure elsevier us north america diseases of the digestive system gastroenterology surgery en cc by cc by nc nd"
-    },
-    {
-      "id": "a0733bf940e34e769cdf4d9e094c48df",
-      "title": "JCA Advances",
-      "publisher_name": "Elsevier",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Anesthesiology"
-      ],
-      "subject_display": "Anesthesiology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2025-01-08T13:47:37Z",
-      "created_year": 2025,
-      "created_month": "2025-01",
-      "last_updated": "2026-09-17T10:52:16Z",
-      "website": "https://www.sciencedirect.com/journal/jca-advances",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/jca-advances/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "jca advances elsevier us north america anesthesiology en cc by cc by nc cc by nc nd"
     },
     {
       "id": "c854989fd4b74a3c8344cc55fcdd4b84",
@@ -313807,50 +315501,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/immunoinformatics/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "immunoinformatics elsevier nl europe computer applications to medicine medical informatics en cc by cc by nc cc by nc nd"
-    },
-    {
-      "id": "40066b32f76a4c91963f179654822e35",
-      "title": "JADA Foundational Science",
-      "publisher_name": "Elsevier",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Dentistry"
-      ],
-      "subject_display": "Dentistry",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2024-10-31T08:19:56Z",
-      "created_year": 2024,
-      "created_month": "2024-10",
-      "last_updated": "2026-09-17T10:52:15Z",
-      "website": "https://www.sciencedirect.com/journal/jada-foundational-science",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/jada-foundational-science/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "jada foundational science elsevier us north america dentistry en cc by cc by nc nd"
     },
     {
       "id": "cda2a4b035974d1485b88a4097390122",
@@ -317715,52 +319365,6 @@
       "search_text": "examples and counterexamples elsevier nl europe mathematics en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "5dfb544345d547bd81ad78826062568a",
-      "title": "Fish and Shellfish Immunology Reports",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Zoology"
-      ],
-      "subject_display": "Zoology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "PMC",
-        "Portico"
-      ],
-      "created_date": "2021-06-25T08:11:26Z",
-      "created_year": 2021,
-      "created_month": "2021-06",
-      "last_updated": "2026-09-17T10:52:12Z",
-      "website": "https://www.sciencedirect.com/journal/comparative-immunology-reports",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/comparative-immunology-reports/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "fish and shellfish immunology reports elsevier gb europe zoology en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "b37cc10562614faabd273aa71605cf07",
       "title": "Rivista di Storia dell'Università di Torino",
       "publisher_name": "Università degli Studi di Torino",
@@ -321613,51 +323217,6 @@
       "author_guidelines_url": "https://www.cambridge.org/core/journals/antimicrobial-stewardship-and-healthcare-epidemiology/information/instructions-contributors",
       "article_records_exposed": null,
       "search_text": "antimicrobial stewardship healthcare epidemiology cambridge university press gb europe infectious and parasitic diseases public aspects of medicine en cc by cc by nc sa cc by nc nd"
-    },
-    {
-      "id": "a7e1ef9dbff341d9bbc61776342a6bb5",
-      "title": "Chemical Thermodynamics and Thermal Analysis",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Thermodynamics"
-      ],
-      "subject_display": "Thermodynamics",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2021-10-22T13:28:33Z",
-      "created_year": 2021,
-      "created_month": "2021-10",
-      "last_updated": "2026-09-17T10:52:09Z",
-      "website": "https://www.sciencedirect.com/journal/chemical-thermodynamics-and-thermal-analysis",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/chemical-thermodynamics-and-thermal-analysis/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "chemical thermodynamics and thermal analysis elsevier nl europe thermodynamics en cc by cc by nc cc by nc nd"
     },
     {
       "id": "9bb2776a4a434cf2b44bfa455b958ff5",
@@ -330109,51 +331668,6 @@
       "search_text": "neuroscience applied elsevier nl europe neurosciences biological psychiatry neuropsychiatry en cc by cc by nc nd"
     },
     {
-      "id": "9a43426cd4da4208a747dcea7e147b82",
-      "title": "Nano Trends",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Technology"
-      ],
-      "subject_display": "Technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2024-03-25T14:13:25Z",
-      "created_year": 2024,
-      "created_month": "2024-03",
-      "last_updated": "2026-09-17T10:52:00Z",
-      "website": "https://www.sciencedirect.com/journal/nano-trends",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/nano-trends/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "nano trends elsevier gb europe technology en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "ddbe5d5c2cd04fad808b0f1e6aff16ee",
       "title": "Journal of Experimental Pharmacology",
       "publisher_name": "Dove Medical Press",
@@ -332646,51 +334160,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/immuno-oncology-and-technology/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "immuno oncology and technology elsevier gb europe neoplasms tumors oncology including cancer and carcinogens en cc by nc nd"
-    },
-    {
-      "id": "e2fb0948333a4a02a290add96124ab3c",
-      "title": "Journal of Liver Transplantation",
-      "publisher_name": "Elsevier",
-      "country": "FR",
-      "continent": "Europe",
-      "subjects": [
-        "Diseases of the digestive system. Gastroenterology"
-      ],
-      "subject_display": "Diseases of the digestive system. Gastroenterology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2021-09-24T10:34:02Z",
-      "created_year": 2021,
-      "created_month": "2021-09",
-      "last_updated": "2026-09-17T10:51:57Z",
-      "website": "https://www.sciencedirect.com/journal/journal-of-liver-transplantation",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-liver-transplantation/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "journal of liver transplantation elsevier fr europe diseases of the digestive system gastroenterology en cc by cc by nc cc by nc nd"
     },
     {
       "id": "406e08acca584b59a5a51efdd654d47b",
@@ -338436,52 +339905,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/continence-reports/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "continence reports elsevier nl europe medicine en cc by cc by nc nd"
-    },
-    {
-      "id": "7b08f74d241346448678868742092a5a",
-      "title": "Comparative Immunology Reports",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Microbiology",
-        "Veterinary medicine"
-      ],
-      "subject_display": "Microbiology · Veterinary medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2024-04-10T12:38:36Z",
-      "created_year": 2024,
-      "created_month": "2024-04",
-      "last_updated": "2026-09-17T10:51:52Z",
-      "website": "https://www.sciencedirect.com/journal/comparative-immunology-reports",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/comparative-immunology-reports/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "comparative immunology reports elsevier gb europe microbiology veterinary medicine en cc by cc by nc cc by nc nd"
     },
     {
       "id": "7455213a21354eca99c612bbd3bf20be",
@@ -455302,51 +456725,6 @@
       "search_text": "inspira institut agama islam negeri langsa id asia philosophy psychology religion en cc by nc"
     },
     {
-      "id": "3076fa5c0906405ca29a70f08195537d",
-      "title": "Sleep Epidemiology",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Neurosciences. Biological psychiatry. Neuropsychiatry"
-      ],
-      "subject_display": "Neurosciences. Biological psychiatry. Neuropsychiatry",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2022-06-28T10:32:04Z",
-      "created_year": 2022,
-      "created_month": "2022-06",
-      "last_updated": "2026-09-17T10:49:51Z",
-      "website": "https://www.sciencedirect.com/journal/sleep-epidemiology",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/sleep-epidemiology/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "sleep epidemiology elsevier nl europe neurosciences biological psychiatry neuropsychiatry en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "7ab9c236ec8f4f3aa139f387f3cb96b8",
       "title": "SSM - Mental Health",
       "publisher_name": "Elsevier",
@@ -457890,52 +459268,6 @@
       "search_text": "mechanobiology in medicine elsevier nl europe medical technology en cc by cc by nc nd"
     },
     {
-      "id": "84cbde2623ce4415b849a03a8728262e",
-      "title": "Next Energy",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Energy industries. Energy policy. Fuel trade",
-        "Renewable energy sources"
-      ],
-      "subject_display": "Energy industries. Energy policy. Fuel trade · Renewable energy sources",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2023-12-27T14:28:22Z",
-      "created_year": 2023,
-      "created_month": "2023-12",
-      "last_updated": "2026-09-17T10:49:48Z",
-      "website": "https://www.sciencedirect.com/journal/next-energy",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-energy/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "next energy elsevier gb europe energy industries energy policy fuel trade renewable energy sources en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "66ea2db51cc2429d8f7a758f0ad868c3",
       "title": "Güncel Hemşirelik Araştırmaları Dergisi",
       "publisher_name": "Selcuk University Press",
@@ -458831,52 +460163,6 @@
       "search_text": "neuroscience research elsevier nl europe neurosciences biological psychiatry neuropsychiatry en cc by cc by nc cc by nc nd"
     },
     {
-      "id": "c4c8f79c260c40cb8b493e3a553c0d3c",
-      "title": "Next Sustainability",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Environmental sciences",
-        "Technology"
-      ],
-      "subject_display": "Environmental sciences · Technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2024-05-14T10:54:16Z",
-      "created_year": 2024,
-      "created_month": "2024-05",
-      "last_updated": "2026-09-17T10:49:47Z",
-      "website": "https://www.sciencedirect.com/journal/next-sustainability",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-sustainability/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "next sustainability elsevier gb europe environmental sciences technology en cc by cc by nc cc by nc nd"
-    },
-    {
       "id": "d12ce29f30da42f5a9d7542b9b94f5f8",
       "title": "شیمی کاربردی روز",
       "publisher_name": "Semnan University",
@@ -459005,51 +460291,6 @@
       "author_guidelines_url": "https://rhetorical.semnan.ac.ir/journal/authors.note?lang=en",
       "article_records_exposed": null,
       "search_text": "semnan university ir asia language and literature fa cc by"
-    },
-    {
-      "id": "597755c595a34df692fdc8aecad95222",
-      "title": "Next Nanotechnology",
-      "publisher_name": "Elsevier",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Technology"
-      ],
-      "subject_display": "Technology",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2024-02-07T12:29:35Z",
-      "created_year": 2024,
-      "created_month": "2024-02",
-      "last_updated": "2026-09-17T10:49:47Z",
-      "website": "https://www.sciencedirect.com/journal/next-nanotechnology",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/next-nanotechnology/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "next nanotechnology elsevier gb europe technology en cc by cc by nc cc by nc nd"
     },
     {
       "id": "ab16a60656744234bf596188fffbd32d",
@@ -461994,50 +463235,6 @@
       "search_text": "odonto dental journal universitas islam sultan agung id asia dentistry en id cc by sa"
     },
     {
-      "id": "6c45a5aac73b43e8a6cc98a3038f919e",
-      "title": "Journal of Ginseng Research",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Botany"
-      ],
-      "subject_display": "Botany",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2016-11-03T11:08:52Z",
-      "created_year": 2016,
-      "created_month": "2016-11",
-      "last_updated": "2026-09-17T10:49:44Z",
-      "website": "https://www.sciencedirect.com/journal/journal-of-ginseng-research",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-ginseng-research/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "journal of ginseng research elsevier nl europe botany en cc by cc by nc nd"
-    },
-    {
       "id": "8e2c791147d54871ad1e52a04ad4ce93",
       "title": "Journal of Bone Oncology",
       "publisher_name": "Elsevier",
@@ -462124,50 +463321,6 @@
       "author_guidelines_url": "http://web.usm.my/km/guidelines.html",
       "article_records_exposed": null,
       "search_text": "kajian malaysia universiti sains malaysia my asia geography general en ms cc by"
-    },
-    {
-      "id": "c6e5fc4d35fd436a9449323c6491ad57",
-      "title": "Journal of Ayurveda and Integrative Medicine",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Miscellaneous systems and treatments"
-      ],
-      "subject_display": "Miscellaneous systems and treatments",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2010-08-31T13:11:53Z",
-      "created_year": 2010,
-      "created_month": "2010-08",
-      "last_updated": "2026-09-17T10:49:44Z",
-      "website": "https://www.sciencedirect.com/journal/journal-of-ayurveda-and-integrative-medicine",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/journal-of-ayurveda-and-integrative-medicine/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "journal of ayurveda and integrative medicine elsevier nl europe miscellaneous systems and treatments en cc by cc by nc nd"
     },
     {
       "id": "a1f49b5ae5564bb3b58a1c984b85c1ce",
@@ -464140,51 +465293,6 @@
       "author_guidelines_url": "https://www.scielo.br/journal/rca/about/#instructions",
       "article_records_exposed": null,
       "search_text": "revista ciencia agronomica universidade federal do ceara br south america agriculture general es pt en cc by"
-    },
-    {
-      "id": "1795012300254d7996b8d2845d1c0133",
-      "title": "In Silico Research in Biomedicine",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Computer applications to medicine. Medical informatics"
-      ],
-      "subject_display": "Computer applications to medicine. Medical informatics",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2025-10-20T13:04:42Z",
-      "created_year": 2025,
-      "created_month": "2025-10",
-      "last_updated": "2026-09-17T10:49:41Z",
-      "website": "https://www.sciencedirect.com/journal/in-silico-research-in-biomedicine",
-      "author_guidelines_url": "https://www.sciencedirect.com/journal/in-silico-research-in-biomedicine/publish/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "in silico research in biomedicine elsevier nl europe computer applications to medicine medical informatics en cc by cc by nc cc by nc nd"
     },
     {
       "id": "5e6f8a83e95443a694b7eb24586ff219",
@@ -557591,50 +558699,6 @@
       "search_text": "majallah i pizishki i urumiyyah urmia university medical sciences ir asia medicine medicine general fa cc by nc"
     },
     {
-      "id": "7eb2608867494565b65486b1c3c38c65",
-      "title": "Revista Portuguesa de Pneumologia (English Edition)",
-      "publisher_name": "Elsevier",
-      "country": "NL",
-      "continent": "Europe",
-      "subjects": [
-        "Diseases of the respiratory system"
-      ],
-      "subject_display": "Diseases of the respiratory system",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY, CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "Portico"
-      ],
-      "created_date": "2017-11-16T18:08:25Z",
-      "created_year": 2017,
-      "created_month": "2017-11",
-      "last_updated": "2026-09-17T10:48:00Z",
-      "website": "https://www.journals.elsevier.com/revista-portuguesa-de-pneumologia-english-edition",
-      "author_guidelines_url": "https://www.elsevier.com/journals/revista-portuguesa-de-pneumologia-english-edition/2173-5115/guide-for-authors",
-      "article_records_exposed": null,
-      "search_text": "revista portuguesa de pneumologia english edition elsevier nl europe diseases of the respiratory system en cc by cc by nc nd"
-    },
-    {
       "id": "51926d3d19a942269cd0f3acea2a875d",
       "title": "Revista Ibero-Americana de Estudos em Educação",
       "publisher_name": "Universidade Estadual Paulista Júlio de Mesquita Filho",
@@ -598304,47 +599368,6 @@
       "search_text": "studies in digital heritage indiana university office of scholarly publishing us north america anthropology history general en cc by nc"
     },
     {
-      "id": "6ffdf35373004b528c07da24370759e1",
-      "title": "Journal of Occupational Therapy Education",
-      "publisher_name": "Eastern Kentucky University",
-      "country": "US",
-      "continent": "North America",
-      "subjects": [
-        "Special aspects of education",
-        "Medicine (General)"
-      ],
-      "subject_display": "Special aspects of education · Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2019-01-21T10:15:14Z",
-      "created_year": 2019,
-      "created_month": "2019-01",
-      "last_updated": "2026-09-17T10:47:01Z",
-      "website": "http://encompass.eku.edu/jote",
-      "author_guidelines_url": "https://encompass.eku.edu/jote/styleguide.html",
-      "article_records_exposed": null,
-      "search_text": "journal of occupational therapy education eastern kentucky university us north america special aspects of education medicine general en cc by nc nd"
-    },
-    {
       "id": "40b6b63af223456e8f506b8d5424c217",
       "title": "Signos do Consumo",
       "publisher_name": "Universidade de São Paulo",
@@ -613463,49 +614486,6 @@
       "author_guidelines_url": "https://ojs.austral.edu.ar/index.php/revistapoliticaaustral/about/submissions",
       "article_records_exposed": null,
       "search_text": "revista politica austral universidad austral ar south america political science general international relations es cc by nc nd"
-    },
-    {
-      "id": "d67810dd470d4b59b2b5d6306aa842f0",
-      "title": "Therapeutic Advances in Rare Disease",
-      "publisher_name": "SAGE Publishing",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Internal medicine"
-      ],
-      "subject_display": "Internal medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY, CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS"
-      ],
-      "created_date": "2022-05-25T06:32:25Z",
-      "created_year": 2022,
-      "created_month": "2022-05",
-      "last_updated": "2026-09-17T10:46:37Z",
-      "website": "https://journals.sagepub.com/home/trd",
-      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/TRD",
-      "article_records_exposed": null,
-      "search_text": "therapeutic advances in rare disease sage publishing gb europe internal medicine en cc by cc by nc"
     },
     {
       "id": "fc83cd345f80452e9f4a9b14ab7a7102",
@@ -675524,45 +676504,6 @@
       "author_guidelines_url": "https://www.elsevier.com/journals/diabetes-epidemiology-and-management/2666-9706/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "diabetes epidemiology and management elsevier fr europe diseases of the endocrine glands clinical endocrinology en cc by cc by nc cc by nc nd"
-    },
-    {
-      "id": "97bb8b87a01a4232b38526477b0b7382",
-      "title": "Revista Letral",
-      "publisher_name": "Universidad de Granada",
-      "country": "ES",
-      "continent": "Europe",
-      "subjects": [
-        "Literature (General)",
-        "French literature - Italian literature - Spanish literature - Portuguese literature"
-      ],
-      "subject_display": "Literature (General) · French literature - Italian literature - Spanish literature - Portuguese literature",
-      "languages": [
-        "ES"
-      ],
-      "language_display": "ES",
-      "license_types": [
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [],
-      "preservation_services": [],
-      "created_date": "2020-03-17T18:25:24Z",
-      "created_year": 2020,
-      "created_month": "2020-03",
-      "last_updated": "2026-09-17T10:45:13Z",
-      "website": "http://revistaseug.ugr.es/index.php/letral",
-      "author_guidelines_url": "https://revistaseug.ugr.es/index.php/letral/pages/view/Guidelines",
-      "article_records_exposed": null,
-      "search_text": "revista letral universidad de granada es europe literature general french literature italian literature spanish literature portuguese literature es cc by nc"
     },
     {
       "id": "59814300fd69423eb1c441d8c0eb1196",
@@ -858238,49 +859179,6 @@
       "search_text": "inmedsur centro provincial de informacion de ciencias medicas cienfuegos cu north america public aspects of medicine medicine general en es cc by nc"
     },
     {
-      "id": "8d5d8ba473ba433bb26439606058630e",
-      "title": "Organization Theory",
-      "publisher_name": "SAGE Publishing",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Social Sciences"
-      ],
-      "subject_display": "Social Sciences",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY, CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS"
-      ],
-      "created_date": "2023-12-12T10:55:26Z",
-      "created_year": 2023,
-      "created_month": "2023-12",
-      "last_updated": "2026-09-17T10:41:22Z",
-      "website": "https://journals.sagepub.com/home/ott",
-      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/ott",
-      "article_records_exposed": null,
-      "search_text": "organization theory sage publishing gb europe social sciences en cc by cc by nc"
-    },
-    {
       "id": "2c126c93396444ecadbdd79433757c2d",
       "title": "Swiss Journal of Sociocultural Anthropology",
       "publisher_name": "Bern Open Publishing",
@@ -876840,50 +877738,6 @@
       "author_guidelines_url": "https://periodicos.ufsc.br/index.php/economia/about/submissions#authorGuidelines",
       "article_records_exposed": null,
       "search_text": "textos de economia universidade federal de santa catarina br south america economic history and conditions economics as a science pt cc by nc nd"
-    },
-    {
-      "id": "3d35b1e2c56443888ce9db09080021b7",
-      "title": "Medicine Access @ Point of Care",
-      "publisher_name": "SAGE Publishing",
-      "country": "GB",
-      "continent": "Europe",
-      "subjects": [
-        "Medicine (General)"
-      ],
-      "subject_display": "Medicine (General)",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY",
-        "CC BY-NC"
-      ],
-      "license_display": "CC BY, CC BY-NC",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Single anonymous peer review"
-      ],
-      "peer_review_display": "Single anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS"
-      ],
-      "created_date": "2018-04-17T07:31:46Z",
-      "created_year": 2018,
-      "created_month": "2018-04",
-      "last_updated": "2026-09-17T10:40:54Z",
-      "website": "http://journals.sagepub.com/home/map",
-      "author_guidelines_url": "https://journals.sagepub.com/author-instructions/map",
-      "article_records_exposed": null,
-      "search_text": "medicine access point of care sage publishing gb europe medicine general en cc by cc by nc"
     },
     {
       "id": "656577ac4a2644e4aec3e26be4c36814",
@@ -901399,49 +902253,6 @@
       "search_text": "geochimica brasiliensis sociedade brasileira de geoquimica br south america geology chemistry pt en cc by"
     },
     {
-      "id": "e19f594a9436490489d52719719f5149",
-      "title": "RGO. Revista Gestão Organizacional",
-      "publisher_name": "Universidade Comunitária da Região de Chapecó",
-      "country": "BR",
-      "continent": "South America",
-      "subjects": [
-        "Social sciences (General)",
-        "Accounting. Bookkeeping"
-      ],
-      "subject_display": "Social sciences (General) · Accounting. Bookkeeping",
-      "languages": [
-        "EN",
-        "ES",
-        "PT"
-      ],
-      "language_display": "EN, ES, PT",
-      "license_types": [
-        "CC BY-NC-ND"
-      ],
-      "license_display": "CC BY-NC-ND",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": false,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2021-02-23T13:00:38Z",
-      "created_year": 2021,
-      "created_month": "2021-02",
-      "last_updated": "2026-09-17T10:40:26Z",
-      "website": "http://bell.unochapeco.edu.br/revistas/index.php/rgo/index",
-      "author_guidelines_url": "http://bell.unochapeco.edu.br/revistas/index.php/rgo/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "rgo revista gestao organizacional universidade comunitaria da regiao de chapeco br south america social sciences general accounting bookkeeping en es pt cc by nc nd"
-    },
-    {
       "id": "92db0e062f254bee8ef42f2e991fcfd0",
       "title": "Инженерно-строительный журнал",
       "publisher_name": "Peter the Great St. Petersburg Polytechnic University",
@@ -916699,47 +917510,6 @@
       "author_guidelines_url": "https://cuhso.uct.cl/index.php/CUHSO/directrices",
       "article_records_exposed": null,
       "search_text": "cuhso universidad catolica de temuco in chile cl south america social sciences general anthropology es en pt cc by"
-    },
-    {
-      "id": "1ee84dbd619647a082bfffe0bb5eed79",
-      "title": "Advances in Engineering and Intelligence Systems",
-      "publisher_name": "Bilijipub publisher",
-      "country": "IR",
-      "continent": "Asia",
-      "subjects": [
-        "Computer software",
-        "Mining engineering. Metallurgy"
-      ],
-      "subject_display": "Computer software · Mining engineering. Metallurgy",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2025-01-17T09:22:54Z",
-      "created_year": 2025,
-      "created_month": "2025-01",
-      "last_updated": "2026-09-17T10:39:59Z",
-      "website": "https://aeis.bilijipub.com/",
-      "author_guidelines_url": "https://aeis.bilijipub.com/journal/authors.note",
-      "article_records_exposed": null,
-      "search_text": "advances in engineering and intelligence systems bilijipub publisher ir asia computer software mining engineering metallurgy en cc by"
     },
     {
       "id": "f5a409def5844bbc995d64659f8a49ca",
