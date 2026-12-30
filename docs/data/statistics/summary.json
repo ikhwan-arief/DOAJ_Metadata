@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T04:01:47.927882+00:00",
+  "generated_at": "2026-12-30T21:00:02.084976+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23586,
-  "article_total": 14265795,
+  "journal_total": 23584,
+  "article_total": 14269385,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23586
+      "value": 23584
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14265795,
+      "value": 14269385,
       "detail": "Global DOAJ article total"
     },
     {
@@ -872,7 +872,7 @@
       "items": [
         {
           "name": "No",
-          "value": 14661
+          "value": 14659
         },
         {
           "name": "Yes",
@@ -886,11 +886,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15352
+          "value": 15351
         },
         {
           "name": "No",
-          "value": 8234
+          "value": 8233
         }
       ]
     },
@@ -950,7 +950,7 @@
         },
         {
           "name": "Asia",
-          "value": 7087
+          "value": 7086
         },
         {
           "name": "South America",
@@ -962,7 +962,7 @@
         },
         {
           "name": "Africa",
-          "value": 958
+          "value": 957
         },
         {
           "name": "Oceania",
@@ -976,7 +976,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19881
+          "value": 19879
         },
         {
           "name": "ES",
@@ -1058,7 +1058,7 @@
         },
         {
           "name": "Biology (General)",
-          "value": 472
+          "value": 471
         }
       ]
     },
@@ -1068,7 +1068,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12245
+          "value": 12244
         },
         {
           "name": "CC BY-NC",
@@ -1076,7 +1076,7 @@
         },
         {
           "name": "CC BY-NC-ND",
-          "value": 5185
+          "value": 5184
         },
         {
           "name": "CC BY-NC-SA",
@@ -1110,11 +1110,11 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15580
+          "value": 15579
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6400
+          "value": 6399
         },
         {
           "name": "Unspecified peer review",
@@ -1136,11 +1136,11 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20271
+          "value": 20270
         },
         {
           "name": "Handles",
-          "value": 367
+          "value": 366
         },
         {
           "name": "ARK",
@@ -1735,7 +1735,7 @@
             140,
             168,
             192,
-            160,
+            159,
             75,
             174,
             186,
@@ -1780,7 +1780,7 @@
             159,
             168,
             189,
-            191,
+            190,
             144,
             166,
             142,
@@ -1875,7 +1875,7 @@
         },
         {
           "name": "IN",
-          "value": 472
+          "value": 471
         },
         {
           "name": "CO",
@@ -1895,7 +1895,7 @@
         },
         {
           "name": "EG",
-          "value": 405
+          "value": 404
         },
         {
           "name": "RO",
@@ -2393,7 +2393,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-30T04:01:46.538150+00:00",
+    "fetched_at": "2026-12-30T21:00:00.716941+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
