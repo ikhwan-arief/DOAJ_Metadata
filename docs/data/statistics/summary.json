@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T21:41:30.096564+00:00",
+  "generated_at": "2026-12-30T04:01:47.927882+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
   "journal_total": 23586,
-  "article_total": 14262500,
+  "article_total": 14265795,
   "kpis": [
     {
       "label": "Journals",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14262500,
+      "value": 14265795,
       "detail": "Global DOAJ article total"
     },
     {
@@ -872,11 +872,11 @@
       "items": [
         {
           "name": "No",
-          "value": 14663
+          "value": 14661
         },
         {
           "name": "Yes",
-          "value": 8923
+          "value": 8925
         }
       ]
     },
@@ -886,11 +886,11 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15353
+          "value": 15352
         },
         {
           "name": "No",
-          "value": 8233
+          "value": 8234
         }
       ]
     },
@@ -988,7 +988,7 @@
         },
         {
           "name": "FR",
-          "value": 1958
+          "value": 1957
         },
         {
           "name": "ID",
@@ -996,11 +996,11 @@
         },
         {
           "name": "RU",
-          "value": 951
+          "value": 950
         },
         {
           "name": "DE",
-          "value": 916
+          "value": 915
         },
         {
           "name": "IT",
@@ -1068,7 +1068,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12242
+          "value": 12245
         },
         {
           "name": "CC BY-NC",
@@ -1076,15 +1076,15 @@
         },
         {
           "name": "CC BY-NC-ND",
-          "value": 5189
+          "value": 5185
         },
         {
           "name": "CC BY-NC-SA",
-          "value": 2184
+          "value": 2183
         },
         {
           "name": "CC BY-SA",
-          "value": 2066
+          "value": 2068
         },
         {
           "name": "CC BY-ND",
@@ -1110,19 +1110,19 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15576
+          "value": 15580
         },
         {
           "name": "Single anonymous peer review",
-          "value": 6399
+          "value": 6400
         },
         {
           "name": "Unspecified peer review",
-          "value": 1694
+          "value": 1689
         },
         {
           "name": "Editorial review",
-          "value": 484
+          "value": 485
         },
         {
           "name": "Open peer review",
@@ -1174,7 +1174,7 @@
         },
         {
           "name": "PKP PN",
-          "value": 2000
+          "value": 2001
         },
         {
           "name": "PMC",
@@ -2393,7 +2393,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2026-12-29T21:41:28.562889+00:00",
+    "fetched_at": "2026-12-30T04:01:46.538150+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
