@@ -1,8 +1,135 @@
 {
-  "generated_at": "2027-01-01T01:46:55.594245+00:00",
+  "generated_at": "2027-01-01T10:28:40.333983+00:00",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "item_count": 23589,
   "items": [
+    {
+      "id": "d6d09dcf650a4efc9557f8a7b8334ed4",
+      "title": "Arta Medica",
+      "publisher_name": "Association of Surgeons of the Republic of Moldova",
+      "country": "MD",
+      "continent": "Europe",
+      "subjects": [
+        "Medicine",
+        "Surgery"
+      ],
+      "subject_display": "Medicine · Surgery",
+      "languages": [
+        "RO",
+        "EN"
+      ],
+      "language_display": "RO, EN",
+      "license_types": [
+        "CC BY-SA"
+      ],
+      "license_display": "CC BY-SA",
+      "apc_has": true,
+      "apc_native_display": "120 EUR",
+      "apc_max_eur": 120.0,
+      "apc_max_usd": 127.02,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI",
+        "UDC"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-09-10T09:10:10Z",
+      "created_year": 2020,
+      "created_month": "2020-09",
+      "last_updated": "2027-01-01T09:46:55Z",
+      "website": "https://artamedica.md",
+      "author_guidelines_url": "https://artamedica.md/index.php/artamedica/guide_for_authors",
+      "article_records_exposed": null,
+      "search_text": "arta medica association of surgeons of the republic of moldova md europe medicine surgery ro en cc by sa"
+    },
+    {
+      "id": "c933250b17c74d67affa91d5530817ca",
+      "title": "Mesopotamia Journal of Agriculture",
+      "publisher_name": "College of Agriculture and Forestry",
+      "country": "IQ",
+      "continent": "Asia",
+      "subjects": [
+        "Agriculture"
+      ],
+      "subject_display": "Agriculture",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY"
+      ],
+      "license_display": "CC BY",
+      "apc_has": true,
+      "apc_native_display": "150000 IQD / 100 USD",
+      "apc_max_eur": 94.47,
+      "apc_max_usd": 100.0,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [],
+      "created_date": "2020-04-01T10:42:01Z",
+      "created_year": 2020,
+      "created_month": "2020-04",
+      "last_updated": "2027-01-01T08:23:21Z",
+      "website": "https://magrj.uomosul.edu.iq/",
+      "author_guidelines_url": "https://magrj.uomosul.edu.iq/index.php/magrj/Guide-for-Authors",
+      "article_records_exposed": null,
+      "search_text": "mesopotamia journal of agriculture college of agriculture and forestry iq asia agriculture en cc by"
+    },
+    {
+      "id": "7ba4e25d101848a497c9481ca0f7bbe3",
+      "title": "Journal of Public and Clinical Health Research",
+      "publisher_name": "Anviksha Publisher",
+      "country": "IN",
+      "continent": "Asia",
+      "subjects": [
+        "Medicine"
+      ],
+      "subject_display": "Medicine",
+      "languages": [
+        "EN"
+      ],
+      "language_display": "EN",
+      "license_types": [
+        "CC BY-NC-SA"
+      ],
+      "license_display": "CC BY-NC-SA",
+      "apc_has": false,
+      "apc_native_display": "",
+      "apc_max_eur": null,
+      "apc_max_usd": null,
+      "author_retains": true,
+      "peer_review_types": [
+        "Double anonymous peer review"
+      ],
+      "peer_review_display": "Double anonymous peer review",
+      "pid_schemes": [
+        "DOI"
+      ],
+      "preservation_services": [
+        "CLOCKSS",
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "created_date": "2026-09-17T06:51:33Z",
+      "created_year": 2026,
+      "created_month": "2026-09",
+      "last_updated": "2027-01-01T05:26:37Z",
+      "website": "https://jpchr.com/",
+      "author_guidelines_url": "https://jpchr.com/jpchr/about/submissions",
+      "article_records_exposed": null,
+      "search_text": "journal of public and clinical health research anviksha publisher in asia medicine en cc by nc sa"
+    },
     {
       "id": "9ce7977e7482436da4b50a63043797f4",
       "title": "Mechanical Engineering for Society and Industry",
@@ -129715,50 +129842,6 @@
       "search_text": "virtual archaeology review universitat politecnica de valencia es europe museums collectors and collecting archaeology es en cc by nc nd"
     },
     {
-      "id": "7ba4e25d101848a497c9481ca0f7bbe3",
-      "title": "Journal of Public and Clinical Health Research",
-      "publisher_name": "Anviksha Publisher",
-      "country": "IN",
-      "continent": "Asia",
-      "subjects": [
-        "Medicine"
-      ],
-      "subject_display": "Medicine",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY-NC-SA"
-      ],
-      "license_display": "CC BY-NC-SA",
-      "apc_has": false,
-      "apc_native_display": "",
-      "apc_max_eur": null,
-      "apc_max_usd": null,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [
-        "CLOCKSS",
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "created_date": "2026-09-17T06:51:33Z",
-      "created_year": 2026,
-      "created_month": "2026-09",
-      "last_updated": "2026-09-17T10:55:16Z",
-      "website": "https://jpchr.com/",
-      "author_guidelines_url": "https://jpchr.com/jpchr/about/submissions",
-      "article_records_exposed": null,
-      "search_text": "journal of public and clinical health research anviksha publisher in asia medicine en cc by nc sa"
-    },
-    {
       "id": "605fd827040a47ab93fc378ae3199427",
       "title": "Edinburgh Journal of Botany",
       "publisher_name": "Royal Botanic Garden Edinburgh",
@@ -181691,46 +181774,6 @@
       "author_guidelines_url": "https://www.sciencedirect.com/journal/current-research-in-structural-biology/publish/guide-for-authors",
       "article_records_exposed": null,
       "search_text": "current research in structural biology elsevier nl europe biology general en cc by cc by nc cc by nc nd"
-    },
-    {
-      "id": "c933250b17c74d67affa91d5530817ca",
-      "title": "Mesopotamia Journal of Agriculture",
-      "publisher_name": "College of Agriculture and Forestry",
-      "country": "IQ",
-      "continent": "Asia",
-      "subjects": [
-        "Agriculture"
-      ],
-      "subject_display": "Agriculture",
-      "languages": [
-        "EN"
-      ],
-      "language_display": "EN",
-      "license_types": [
-        "CC BY"
-      ],
-      "license_display": "CC BY",
-      "apc_has": true,
-      "apc_native_display": "150000 IQD / 100 USD",
-      "apc_max_eur": 94.47,
-      "apc_max_usd": 100.0,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-04-01T10:42:01Z",
-      "created_year": 2020,
-      "created_month": "2020-04",
-      "last_updated": "2026-09-17T10:54:28Z",
-      "website": "https://magrj.uomosul.edu.iq/",
-      "author_guidelines_url": "https://magrj.uomosul.edu.iq/index.php/magrj/Guide-for-Authors",
-      "article_records_exposed": null,
-      "search_text": "mesopotamia journal of agriculture college of agriculture and forestry iq asia agriculture en cc by"
     },
     {
       "id": "1ab8111800784d18bfc2dc58249924da",
@@ -439973,49 +440016,6 @@
       "author_guidelines_url": "https://journal.fi/vakki/about/submissions",
       "article_records_exposed": null,
       "search_text": "vakki publications vakki communication research association fi europe communication mass media en de sv fi cc by nc cc0"
-    },
-    {
-      "id": "d6d09dcf650a4efc9557f8a7b8334ed4",
-      "title": "Arta Medica",
-      "publisher_name": "Association of Surgeons of the Republic of Moldova",
-      "country": "MD",
-      "continent": "Europe",
-      "subjects": [
-        "Medicine",
-        "Surgery"
-      ],
-      "subject_display": "Medicine · Surgery",
-      "languages": [
-        "RO",
-        "EN"
-      ],
-      "language_display": "RO, EN",
-      "license_types": [
-        "CC BY-SA"
-      ],
-      "license_display": "CC BY-SA",
-      "apc_has": true,
-      "apc_native_display": "120 EUR",
-      "apc_max_eur": 120.0,
-      "apc_max_usd": 127.02,
-      "author_retains": true,
-      "peer_review_types": [
-        "Double anonymous peer review"
-      ],
-      "peer_review_display": "Double anonymous peer review",
-      "pid_schemes": [
-        "DOI",
-        "UDC"
-      ],
-      "preservation_services": [],
-      "created_date": "2020-09-10T09:10:10Z",
-      "created_year": 2020,
-      "created_month": "2020-09",
-      "last_updated": "2026-09-17T10:50:13Z",
-      "website": "https://artamedica.md",
-      "author_guidelines_url": "https://artamedica.md/index.php/artamedica/guide_for_authors",
-      "article_records_exposed": null,
-      "search_text": "arta medica association of surgeons of the republic of moldova md europe medicine surgery ro en cc by sa"
     },
     {
       "id": "c7af24a8052a4907a4976024ee63a21d",
