@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T10:28:40.333983+00:00",
+  "generated_at": "2027-01-01T19:13:49.349024+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23589,
-  "article_total": 14278578,
+  "journal_total": 23590,
+  "article_total": 14279280,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23589
+      "value": 23590
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14278578,
+      "value": 14279280,
       "detail": "Global DOAJ article total"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "No APC",
-      "value": 62.2,
+      "value": 62.1,
       "detail": "Share of journals"
     }
   ],
@@ -858,7 +858,7 @@
     ],
     "created_year": {
       "min": 2002,
-      "max": 2026
+      "max": 2027
     },
     "apc_currencies": [
       "EUR",
@@ -876,7 +876,7 @@
         },
         {
           "name": "Yes",
-          "value": 8928
+          "value": 8929
         }
       ]
     },
@@ -886,7 +886,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15356
+          "value": 15357
         },
         {
           "name": "No",
@@ -900,7 +900,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2744
+          "value": 2745
         },
         {
           "name": "GB",
@@ -950,7 +950,7 @@
         },
         {
           "name": "Asia",
-          "value": 7087
+          "value": 7088
         },
         {
           "name": "South America",
@@ -976,7 +976,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19883
+          "value": 19884
         },
         {
           "name": "ES",
@@ -992,7 +992,7 @@
         },
         {
           "name": "ID",
-          "value": 1794
+          "value": 1795
         },
         {
           "name": "RU",
@@ -1054,7 +1054,7 @@
         },
         {
           "name": "Business",
-          "value": 482
+          "value": 483
         },
         {
           "name": "Biology (General)",
@@ -1068,7 +1068,7 @@
       "items": [
         {
           "name": "CC BY",
-          "value": 12247
+          "value": 12248
         },
         {
           "name": "CC BY-NC",
@@ -1110,7 +1110,7 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15583
+          "value": 15584
         },
         {
           "name": "Single anonymous peer review",
@@ -1136,7 +1136,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20276
+          "value": 20277
         },
         {
           "name": "Handles",
@@ -1162,7 +1162,7 @@
       "items": [
         {
           "name": "CLOCKSS",
-          "value": 4761
+          "value": 4762
         },
         {
           "name": "Portico",
@@ -1170,7 +1170,7 @@
         },
         {
           "name": "LOCKSS",
-          "value": 2068
+          "value": 2069
         },
         {
           "name": "PKP PN",
@@ -1517,7 +1517,8 @@
         "2026-09",
         "2026-10",
         "2026-11",
-        "2026-12"
+        "2026-12",
+        "2027-01"
       ],
       "series": [
         {
@@ -1808,7 +1809,8 @@
             245,
             158,
             215,
-            253
+            253,
+            1
           ]
         }
       ]
@@ -1819,7 +1821,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2744
+          "value": 2745
         },
         {
           "name": "GB",
@@ -1970,11 +1972,11 @@
           "value": 117
         },
         {
-          "name": "SG",
+          "name": "BG",
           "value": 107
         },
         {
-          "name": "BG",
+          "name": "SG",
           "value": 107
         },
         {
@@ -2393,7 +2395,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2027-01-01T10:28:39.118774+00:00",
+    "fetched_at": "2027-01-01T19:13:48.366278+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
