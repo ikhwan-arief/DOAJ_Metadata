@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T01:46:55.037096+00:00",
+  "generated_at": "2027-01-02T09:46:27.132597+00:00",
   "source_scope": "doaj_api_statistics",
   "query": "created_date:[1900-01-01 TO 2100-12-31]",
   "refresh_interval_hours": 3,
-  "journal_total": 23590,
-  "article_total": 14280345,
+  "journal_total": 23591,
+  "article_total": 14281523,
   "kpis": [
     {
       "label": "Journals",
-      "value": 23590
+      "value": 23591
     },
     {
       "label": "Countries",
@@ -16,7 +16,7 @@
     },
     {
       "label": "Article records",
-      "value": 14280345,
+      "value": 14281523,
       "detail": "Global DOAJ article total"
     },
     {
@@ -876,7 +876,7 @@
         },
         {
           "name": "Yes",
-          "value": 8929
+          "value": 8930
         }
       ]
     },
@@ -886,7 +886,7 @@
       "items": [
         {
           "name": "Yes",
-          "value": 15357
+          "value": 15358
         },
         {
           "name": "No",
@@ -900,7 +900,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2745
+          "value": 2746
         },
         {
           "name": "GB",
@@ -950,7 +950,7 @@
         },
         {
           "name": "Asia",
-          "value": 7088
+          "value": 7089
         },
         {
           "name": "South America",
@@ -976,7 +976,7 @@
       "items": [
         {
           "name": "EN",
-          "value": 19884
+          "value": 19885
         },
         {
           "name": "ES",
@@ -1080,7 +1080,7 @@
         },
         {
           "name": "CC BY-NC-SA",
-          "value": 2183
+          "value": 2184
         },
         {
           "name": "CC BY-SA",
@@ -1110,7 +1110,7 @@
       "items": [
         {
           "name": "Double anonymous peer review",
-          "value": 15584
+          "value": 15585
         },
         {
           "name": "Single anonymous peer review",
@@ -1136,7 +1136,7 @@
       "items": [
         {
           "name": "DOI",
-          "value": 20277
+          "value": 20278
         },
         {
           "name": "Handles",
@@ -1810,7 +1810,7 @@
             158,
             215,
             253,
-            1
+            2
           ]
         }
       ]
@@ -1821,7 +1821,7 @@
       "items": [
         {
           "name": "ID",
-          "value": 2745
+          "value": 2746
         },
         {
           "name": "GB",
@@ -2395,7 +2395,7 @@
     }
   },
   "fx": {
-    "fetched_at": "2027-01-02T01:46:53.850274+00:00",
+    "fetched_at": "2027-01-02T09:46:25.960424+00:00",
     "providers": {
       "open.er-api.com": 31,
       "Frankfurter API": 24
